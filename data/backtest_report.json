@@ -1,57 +1,57 @@
 {
  "nota": "Retornos medidos en ruedas de histórico (días con dato), no días calendario. Los buckets agrupan: compra=Strong Buy/Buy, neutral=Hold, venta=Caution/Avoid. Una señal 'neutral' se considera acierto si el activo se movió menos de ±3%.",
- "n_senales": 822,
- "n_evaluadas_10d": 678,
+ "n_senales": 978,
+ "n_evaluadas_10d": 900,
  "precision": {
   "5d": {
    "compra": {
-    "n": 36,
-    "precision_pct": 47.2,
-    "ret_promedio_pct": -0.0
+    "n": 41,
+    "precision_pct": 48.8,
+    "ret_promedio_pct": 0.21
    },
    "venta": {
-    "n": 434,
-    "precision_pct": 57.4,
-    "ret_promedio_pct": -0.86
+    "n": 547,
+    "precision_pct": 59.2,
+    "ret_promedio_pct": -1.37
    },
    "neutral": {
-    "n": 280,
-    "precision_pct": 47.9,
-    "ret_promedio_pct": -1.18
+    "n": 351,
+    "precision_pct": 43.6,
+    "ret_promedio_pct": -1.71
    }
   },
   "10d": {
    "compra": {
-    "n": 34,
-    "precision_pct": 41.2,
-    "ret_promedio_pct": 0.11
+    "n": 40,
+    "precision_pct": 42.5,
+    "ret_promedio_pct": 0.33
    },
    "venta": {
-    "n": 393,
-    "precision_pct": 60.8,
-    "ret_promedio_pct": -2.13
+    "n": 525,
+    "precision_pct": 64.2,
+    "ret_promedio_pct": -3.46
    },
    "neutral": {
-    "n": 251,
-    "precision_pct": 35.1,
-    "ret_promedio_pct": -1.87
+    "n": 335,
+    "precision_pct": 30.4,
+    "ret_promedio_pct": -3.35
    }
   },
   "20d": {
    "compra": {
-    "n": 29,
-    "precision_pct": 51.7,
-    "ret_promedio_pct": 1.0
+    "n": 36,
+    "precision_pct": 55.6,
+    "ret_promedio_pct": 1.15
    },
    "venta": {
-    "n": 284,
-    "precision_pct": 61.3,
-    "ret_promedio_pct": -3.35
+    "n": 434,
+    "precision_pct": 66.8,
+    "ret_promedio_pct": -5.47
    },
    "neutral": {
-    "n": 185,
-    "precision_pct": 28.1,
-    "ret_promedio_pct": -2.98
+    "n": 280,
+    "precision_pct": 25.4,
+    "ret_promedio_pct": -5.56
    }
   }
  },
@@ -307,7 +307,7 @@
    "close_en_senal": 341.27,
    "ret_5d": 0.64,
    "ret_10d": 1.89,
-   "ret_20d": null
+   "ret_20d": -0.86
   },
   {
    "asset": "AAPL",
@@ -318,7 +318,7 @@
    "close_en_senal": 342.96,
    "ret_5d": -0.01,
    "ret_10d": 1.39,
-   "ret_20d": null
+   "ret_20d": -3.22
   },
   {
    "asset": "AAPL",
@@ -329,7 +329,7 @@
    "close_en_senal": 343.46,
    "ret_5d": 0.15,
    "ret_10d": 0.13,
-   "ret_20d": null
+   "ret_20d": -0.32
   },
   {
    "asset": "AAPL",
@@ -340,7 +340,7 @@
    "close_en_senal": 342.94,
    "ret_5d": 1.4,
    "ret_10d": 1.74,
-   "ret_20d": null
+   "ret_20d": 2.26
   },
   {
    "asset": "AAPL",
@@ -351,7 +351,7 @@
    "close_en_senal": 343.99,
    "ret_5d": -0.02,
    "ret_10d": 0.19,
-   "ret_20d": null
+   "ret_20d": 3.17
   },
   {
    "asset": "AAPL",
@@ -361,8 +361,8 @@
    "bucket": "venta",
    "close_en_senal": 347.725,
    "ret_5d": -1.12,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -2.7,
+   "ret_20d": 2.46
   },
   {
    "asset": "AAPL",
@@ -372,8 +372,8 @@
    "bucket": "venta",
    "close_en_senal": 343.91,
    "ret_5d": 0.21,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -0.45,
+   "ret_20d": 2.93
   },
   {
    "asset": "AAPL",
@@ -382,8 +382,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 343.83,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -1.6,
+   "ret_10d": -0.42,
    "ret_20d": null
   },
   {
@@ -393,6 +393,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 344.63,
+   "ret_5d": 1.42,
+   "ret_10d": 1.13,
+   "ret_20d": null
+  },
+  {
+   "asset": "AAPL",
+   "date": "2026-11-04",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 349.51,
+   "ret_5d": -0.29,
+   "ret_10d": 1.74,
+   "ret_20d": null
+  },
+  {
+   "asset": "AAPL",
+   "date": "2026-11-06",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 342.37,
+   "ret_5d": 3.65,
+   "ret_10d": 3.4,
+   "ret_20d": null
+  },
+  {
+   "asset": "AAPL",
+   "date": "2026-11-12",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 354.88,
+   "ret_5d": -0.25,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "AAPL",
+   "date": "2026-11-13",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 356.27,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -648,7 +692,7 @@
    "close_en_senal": 258.58,
    "ret_5d": -3.32,
    "ret_10d": -4.09,
-   "ret_20d": null
+   "ret_20d": -5.01
   },
   {
    "asset": "AMZN",
@@ -659,7 +703,7 @@
    "close_en_senal": 254.08,
    "ret_5d": 3.29,
    "ret_10d": -2.39,
-   "ret_20d": null
+   "ret_20d": -1.33
   },
   {
    "asset": "AMZN",
@@ -670,7 +714,7 @@
    "close_en_senal": 250,
    "ret_5d": 4.95,
    "ret_10d": -0.36,
-   "ret_20d": null
+   "ret_20d": 3.72
   },
   {
    "asset": "AMZN",
@@ -681,7 +725,7 @@
    "close_en_senal": 262.45,
    "ret_5d": -5.51,
    "ret_10d": -7.11,
-   "ret_20d": null
+   "ret_20d": 1.71
   },
   {
    "asset": "AMZN",
@@ -692,7 +736,7 @@
    "close_en_senal": 262.37,
    "ret_5d": -5.06,
    "ret_10d": -8.39,
-   "ret_20d": null
+   "ret_20d": 1.93
   },
   {
    "asset": "AMZN",
@@ -702,8 +746,8 @@
    "bucket": "compra",
    "close_en_senal": 248,
    "ret_5d": 2.66,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -0.96,
+   "ret_20d": 7.52
   },
   {
    "asset": "AMZN",
@@ -713,8 +757,8 @@
    "bucket": "compra",
    "close_en_senal": 249.09,
    "ret_5d": -3.51,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 4.1,
+   "ret_20d": 3.87
   },
   {
    "asset": "AMZN",
@@ -723,8 +767,8 @@
    "signal": "Buy",
    "bucket": "compra",
    "close_en_senal": 254.6,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -3.52,
+   "ret_10d": 1.85,
    "ret_20d": null
   },
   {
@@ -734,6 +778,50 @@
    "signal": "Buy",
    "bucket": "compra",
    "close_en_senal": 240.35,
+   "ret_5d": 10.68,
+   "ret_10d": 12.7,
+   "ret_20d": null
+  },
+  {
+   "asset": "AMZN",
+   "date": "2026-11-04",
+   "score": 74,
+   "signal": "Buy",
+   "bucket": "compra",
+   "close_en_senal": 266.03,
+   "ret_5d": 1.82,
+   "ret_10d": -8.12,
+   "ret_20d": null
+  },
+  {
+   "asset": "AMZN",
+   "date": "2026-11-06",
+   "score": 74,
+   "signal": "Buy",
+   "bucket": "compra",
+   "close_en_senal": 259.3,
+   "ret_5d": 3.14,
+   "ret_10d": -0.22,
+   "ret_20d": null
+  },
+  {
+   "asset": "AMZN",
+   "date": "2026-11-12",
+   "score": 74,
+   "signal": "Buy",
+   "bucket": "compra",
+   "close_en_senal": 267.44,
+   "ret_5d": -3.25,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "AMZN",
+   "date": "2026-11-13",
+   "score": 74,
+   "signal": "Buy",
+   "bucket": "compra",
+   "close_en_senal": 266.66,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -912,7 +1000,7 @@
    "close_en_senal": 1717.76,
    "ret_5d": -4.44,
    "ret_10d": -8.5,
-   "ret_20d": null
+   "ret_20d": -11.16
   },
   {
    "asset": "ASML",
@@ -923,7 +1011,7 @@
    "close_en_senal": 1650,
    "ret_5d": -0.17,
    "ret_10d": -4.74,
-   "ret_20d": null
+   "ret_20d": -5.93
   },
   {
    "asset": "ASML",
@@ -934,7 +1022,7 @@
    "close_en_senal": 1641.52,
    "ret_5d": 2.14,
    "ret_10d": -3.08,
-   "ret_20d": null
+   "ret_20d": -13.21
   },
   {
    "asset": "ASML",
@@ -945,7 +1033,7 @@
    "close_en_senal": 1647.12,
    "ret_5d": -4.57,
    "ret_10d": 1.74,
-   "ret_20d": null
+   "ret_20d": -8.13
   },
   {
    "asset": "ASML",
@@ -956,7 +1044,7 @@
    "close_en_senal": 1676.69,
    "ret_5d": -5.12,
    "ret_10d": -6.61,
-   "ret_20d": null
+   "ret_20d": -10.71
   },
   {
    "asset": "ASML",
@@ -966,8 +1054,8 @@
    "bucket": "neutral",
    "close_en_senal": 1571.8,
    "ret_5d": 5.79,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -2.9,
+   "ret_20d": -4.88
   },
   {
    "asset": "ASML",
@@ -977,8 +1065,8 @@
    "bucket": "neutral",
    "close_en_senal": 1590.9,
    "ret_5d": -1.57,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -10.44,
+   "ret_20d": -17.27
   },
   {
    "asset": "ASML",
@@ -987,8 +1075,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 1662.85,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -8.22,
+   "ret_10d": -14.32,
    "ret_20d": null
   },
   {
@@ -998,6 +1086,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 1565.9,
+   "ret_5d": -4.44,
+   "ret_10d": -3.71,
+   "ret_20d": null
+  },
+  {
+   "asset": "ASML",
+   "date": "2026-11-04",
+   "score": 63,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1496.3,
+   "ret_5d": 0.77,
+   "ret_10d": -12.91,
+   "ret_20d": null
+  },
+  {
+   "asset": "ASML",
+   "date": "2026-11-06",
+   "score": 63,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1424.75,
+   "ret_5d": 5.08,
+   "ret_10d": -7.62,
+   "ret_20d": null
+  },
+  {
+   "asset": "ASML",
+   "date": "2026-11-12",
+   "score": 63,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1497.12,
+   "ret_5d": -12.09,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "ASML",
+   "date": "2026-11-13",
+   "score": 63,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1495.16,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -1253,7 +1385,7 @@
    "close_en_senal": 5221,
    "ret_5d": 2.64,
    "ret_10d": -0.69,
-   "ret_20d": null
+   "ret_20d": -3.28
   },
   {
    "asset": "CCU",
@@ -1264,7 +1396,7 @@
    "close_en_senal": 5141,
    "ret_5d": 4.07,
    "ret_10d": 0.86,
-   "ret_20d": null
+   "ret_20d": 0.76
   },
   {
    "asset": "CCU",
@@ -1275,7 +1407,7 @@
    "close_en_senal": 5359,
    "ret_5d": -1.47,
    "ret_10d": -3.9,
-   "ret_20d": null
+   "ret_20d": -1.79
   },
   {
    "asset": "CCU",
@@ -1286,7 +1418,7 @@
    "close_en_senal": 5350,
    "ret_5d": -3.08,
    "ret_10d": -3.03,
-   "ret_20d": null
+   "ret_20d": -2.75
   },
   {
    "asset": "CCU",
@@ -1297,7 +1429,7 @@
    "close_en_senal": 5280,
    "ret_5d": -2.46,
    "ret_10d": -2.65,
-   "ret_20d": null
+   "ret_20d": 1.99
   },
   {
    "asset": "CCU",
@@ -1307,8 +1439,8 @@
    "bucket": "neutral",
    "close_en_senal": 5185,
    "ret_5d": 1.83,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -2.6,
+   "ret_20d": 3.38
   },
   {
    "asset": "CCU",
@@ -1318,8 +1450,8 @@
    "bucket": "neutral",
    "close_en_senal": 5150,
    "ret_5d": -0.19,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 2.19,
+   "ret_20d": -0.99
   },
   {
    "asset": "CCU",
@@ -1328,8 +1460,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 5280,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -4.36,
+   "ret_10d": -0.32,
    "ret_20d": null
   },
   {
@@ -1339,6 +1471,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 5140,
+   "ret_5d": 3.27,
+   "ret_10d": 2.55,
+   "ret_20d": null
+  },
+  {
+   "asset": "CCU",
+   "date": "2026-11-04",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 5308,
+   "ret_5d": -0.7,
+   "ret_10d": -4.48,
+   "ret_20d": null
+  },
+  {
+   "asset": "CCU",
+   "date": "2026-11-06",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 5263,
+   "ret_5d": 2.32,
+   "ret_10d": -3.12,
+   "ret_20d": null
+  },
+  {
+   "asset": "CCU",
+   "date": "2026-11-12",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 5385,
+   "ret_5d": -5.31,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "CCU",
+   "date": "2026-11-13",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 5360,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -1539,7 +1715,7 @@
    "close_en_senal": 1885,
    "ret_5d": -0.72,
    "ret_10d": -1.75,
-   "ret_20d": null
+   "ret_20d": -11.46
   },
   {
    "asset": "CENCOSUD",
@@ -1550,7 +1726,7 @@
    "close_en_senal": 1850.1,
    "ret_5d": 0.37,
    "ret_10d": 0.1,
-   "ret_20d": null
+   "ret_20d": -8.17
   },
   {
    "asset": "CENCOSUD",
@@ -1561,7 +1737,7 @@
    "close_en_senal": 1871.4,
    "ret_5d": -0.23,
    "ret_10d": -2.75,
-   "ret_20d": null
+   "ret_20d": -10.76
   },
   {
    "asset": "CENCOSUD",
@@ -1572,7 +1748,7 @@
    "close_en_senal": 1857,
    "ret_5d": -0.27,
    "ret_10d": -2.64,
-   "ret_20d": null
+   "ret_20d": -8.45
   },
   {
    "asset": "CENCOSUD",
@@ -1583,7 +1759,7 @@
    "close_en_senal": 1867.1,
    "ret_5d": -2.52,
    "ret_10d": -8.14,
-   "ret_20d": null
+   "ret_20d": -4.87
   },
   {
    "asset": "CENCOSUD",
@@ -1593,8 +1769,8 @@
    "bucket": "venta",
    "close_en_senal": 1852,
    "ret_5d": -1.84,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -9.88,
+   "ret_20d": -0.17
   },
   {
    "asset": "CENCOSUD",
@@ -1604,8 +1780,8 @@
    "bucket": "venta",
    "close_en_senal": 1820,
    "ret_5d": -5.76,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -8.24,
+   "ret_20d": -5.0
   },
   {
    "asset": "CENCOSUD",
@@ -1614,8 +1790,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 1818,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -8.2,
+   "ret_10d": -8.14,
    "ret_20d": null
   },
   {
@@ -1625,6 +1801,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 1715.1,
+   "ret_5d": -1.28,
+   "ret_10d": 1.74,
+   "ret_20d": null
+  },
+  {
+   "asset": "CENCOSUD",
+   "date": "2026-11-04",
+   "score": 47,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1693.1,
+   "ret_5d": 3.07,
+   "ret_10d": -4.91,
+   "ret_20d": null
+  },
+  {
+   "asset": "CENCOSUD",
+   "date": "2026-11-06",
+   "score": 44,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1670,
+   "ret_5d": 6.35,
+   "ret_10d": 3.53,
+   "ret_20d": null
+  },
+  {
+   "asset": "CENCOSUD",
+   "date": "2026-11-12",
+   "score": 48,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1776.1,
+   "ret_5d": -2.65,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "CENCOSUD",
+   "date": "2026-11-13",
+   "score": 48,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1848.9,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -1880,7 +2100,7 @@
    "close_en_senal": 10.15,
    "ret_5d": -17.24,
    "ret_10d": -22.36,
-   "ret_20d": null
+   "ret_20d": -29.56
   },
   {
    "asset": "CLSK",
@@ -1891,7 +2111,7 @@
    "close_en_senal": 9.225,
    "ret_5d": -8.29,
    "ret_10d": -14.58,
-   "ret_20d": null
+   "ret_20d": -11.65
   },
   {
    "asset": "CLSK",
@@ -1902,7 +2122,7 @@
    "close_en_senal": 8.4,
    "ret_5d": 4.17,
    "ret_10d": -7.5,
-   "ret_20d": null
+   "ret_20d": -26.67
   },
   {
    "asset": "CLSK",
@@ -1913,7 +2133,7 @@
    "close_en_senal": 8.46,
    "ret_5d": -6.86,
    "ret_10d": -3.07,
-   "ret_20d": null
+   "ret_20d": -18.32
   },
   {
    "asset": "CLSK",
@@ -1924,7 +2144,7 @@
    "close_en_senal": 8.75,
    "ret_5d": -11.2,
    "ret_10d": -12.34,
-   "ret_20d": null
+   "ret_20d": -21.83
   },
   {
    "asset": "CLSK",
@@ -1934,8 +2154,8 @@
    "bucket": "venta",
    "close_en_senal": 7.88,
    "ret_5d": 8.88,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -9.26,
+   "ret_20d": -15.61
   },
   {
    "asset": "CLSK",
@@ -1945,8 +2165,8 @@
    "bucket": "venta",
    "close_en_senal": 7.77,
    "ret_5d": -1.29,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -20.72,
+   "ret_20d": -34.36
   },
   {
    "asset": "CLSK",
@@ -1955,8 +2175,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 8.58,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -16.67,
+   "ret_10d": -28.21,
    "ret_20d": null
   },
   {
@@ -1966,6 +2186,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 7.67,
+   "ret_5d": -11.34,
+   "ret_10d": -14.34,
+   "ret_20d": null
+  },
+  {
+   "asset": "CLSK",
+   "date": "2026-11-04",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 6.8,
+   "ret_5d": -3.38,
+   "ret_10d": -23.82,
+   "ret_20d": null
+  },
+  {
+   "asset": "CLSK",
+   "date": "2026-11-06",
+   "score": 53,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 6.16,
+   "ret_5d": 11.04,
+   "ret_10d": -17.21,
+   "ret_20d": null
+  },
+  {
+   "asset": "CLSK",
+   "date": "2026-11-12",
+   "score": 44,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 6.84,
+   "ret_5d": -25.44,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "CLSK",
+   "date": "2026-11-13",
+   "score": 44,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 6.65,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -2221,7 +2485,7 @@
    "close_en_senal": 965,
    "ret_5d": 0.1,
    "ret_10d": -0.73,
-   "ret_20d": null
+   "ret_20d": -2.9
   },
   {
    "asset": "CMPC",
@@ -2232,7 +2496,7 @@
    "close_en_senal": 965,
    "ret_5d": -0.52,
    "ret_10d": -0.73,
-   "ret_20d": null
+   "ret_20d": -3.94
   },
   {
    "asset": "CMPC",
@@ -2243,7 +2507,7 @@
    "close_en_senal": 966,
    "ret_5d": -2.1,
    "ret_10d": -2.7,
-   "ret_20d": null
+   "ret_20d": -7.04
   },
   {
    "asset": "CMPC",
@@ -2254,7 +2518,7 @@
    "close_en_senal": 960,
    "ret_5d": -0.21,
    "ret_10d": -1.56,
-   "ret_20d": null
+   "ret_20d": -7.91
   },
   {
    "asset": "CMPC",
@@ -2265,7 +2529,7 @@
    "close_en_senal": 945.7,
    "ret_5d": -0.61,
    "ret_10d": -0.6,
-   "ret_20d": null
+   "ret_20d": -4.83
   },
   {
    "asset": "CMPC",
@@ -2275,8 +2539,8 @@
    "bucket": "venta",
    "close_en_senal": 958,
    "ret_5d": -0.94,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -2.19,
+   "ret_20d": -7.1
   },
   {
    "asset": "CMPC",
@@ -2286,8 +2550,8 @@
    "bucket": "venta",
    "close_en_senal": 939.9,
    "ret_5d": 0.01,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -4.46,
+   "ret_20d": 0.76
   },
   {
    "asset": "CMPC",
@@ -2296,8 +2560,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 949,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -1.26,
+   "ret_10d": -5.37,
    "ret_20d": null
   },
   {
@@ -2307,6 +2571,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 940,
+   "ret_5d": -3.83,
+   "ret_10d": -5.32,
+   "ret_20d": null
+  },
+  {
+   "asset": "CMPC",
+   "date": "2026-11-04",
+   "score": 46,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 904,
+   "ret_5d": -1.55,
+   "ret_10d": 3.6,
+   "ret_20d": null
+  },
+  {
+   "asset": "CMPC",
+   "date": "2026-11-06",
+   "score": 43,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 898,
+   "ret_5d": 0.22,
+   "ret_10d": 5.46,
+   "ret_20d": null
+  },
+  {
+   "asset": "CMPC",
+   "date": "2026-11-12",
+   "score": 51,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 900,
+   "ret_5d": 5.22,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "CMPC",
+   "date": "2026-11-13",
+   "score": 51,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 890,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -2375,7 +2683,7 @@
    "close_en_senal": 0.11958,
    "ret_5d": -7.16,
    "ret_10d": -11.87,
-   "ret_20d": null
+   "ret_20d": -23.83
   },
   {
    "asset": "FX-ALGOUSD",
@@ -2386,7 +2694,7 @@
    "close_en_senal": 0.11436,
    "ret_5d": -3.93,
    "ret_10d": -8.65,
-   "ret_20d": null
+   "ret_20d": -20.59
   },
   {
    "asset": "FX-ALGOUSD",
@@ -2397,7 +2705,7 @@
    "close_en_senal": 0.11446,
    "ret_5d": -0.79,
    "ret_10d": -8.86,
-   "ret_20d": null
+   "ret_20d": -15.86
   },
   {
    "asset": "FX-ALGOUSD",
@@ -2408,7 +2716,7 @@
    "close_en_senal": 0.10987,
    "ret_5d": -4.91,
    "ret_10d": -16.67,
-   "ret_20d": null
+   "ret_20d": -15.8
   },
   {
    "asset": "FX-ALGOUSD",
@@ -2419,7 +2727,7 @@
    "close_en_senal": 0.11356,
    "ret_5d": -8.14,
    "ret_10d": -16.3,
-   "ret_20d": null
+   "ret_20d": -23.7
   },
   {
    "asset": "FX-ALGOUSD",
@@ -2429,8 +2737,8 @@
    "bucket": "venta",
    "close_en_senal": 0.10539,
    "ret_5d": -6.18,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -13.58,
+   "ret_20d": -27.45
   },
   {
    "asset": "FX-ALGOUSD",
@@ -2440,8 +2748,8 @@
    "bucket": "venta",
    "close_en_senal": 0.10432,
    "ret_5d": -8.89,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -7.69,
+   "ret_20d": -24.13
   },
   {
    "asset": "FX-ALGOUSD",
@@ -2450,8 +2758,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.09888,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -7.89,
+   "ret_10d": -5.87,
    "ret_20d": null
   },
   {
@@ -2461,6 +2769,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.095285,
+   "ret_5d": 5.7,
+   "ret_10d": -5.27,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ALGOUSD",
+   "date": "2026-11-04",
+   "score": 41,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.10072,
+   "ret_5d": -10.38,
+   "ret_10d": -21.99,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ALGOUSD",
+   "date": "2026-11-06",
+   "score": 41,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.096303,
+   "ret_5d": -10.03,
+   "ret_10d": -17.81,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ALGOUSD",
+   "date": "2026-11-12",
+   "score": 41,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.086641,
+   "ret_5d": -8.64,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ALGOUSD",
+   "date": "2026-11-13",
+   "score": 41,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.084125,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -2529,7 +2881,7 @@
    "close_en_senal": 83256.49,
    "ret_5d": -1.44,
    "ret_10d": -3.21,
-   "ret_20d": null
+   "ret_20d": -7.39
   },
   {
    "asset": "FX-BTCUSD",
@@ -2540,7 +2892,7 @@
    "close_en_senal": 81701.65,
    "ret_5d": -0.07,
    "ret_10d": -1.15,
-   "ret_20d": null
+   "ret_20d": -6.2
   },
   {
    "asset": "FX-BTCUSD",
@@ -2551,7 +2903,7 @@
    "close_en_senal": 81485.92,
    "ret_5d": 3.4,
    "ret_10d": -1.92,
-   "ret_20d": null
+   "ret_20d": -6.77
   },
   {
    "asset": "FX-BTCUSD",
@@ -2562,7 +2914,7 @@
    "close_en_senal": 81644.86,
    "ret_5d": -1.08,
    "ret_10d": -6.47,
-   "ret_20d": null
+   "ret_20d": -7.9
   },
   {
    "asset": "FX-BTCUSD",
@@ -2573,7 +2925,7 @@
    "close_en_senal": 84253.33,
    "ret_5d": -5.15,
    "ret_10d": -7.89,
-   "ret_20d": null
+   "ret_20d": -16.69
   },
   {
    "asset": "FX-BTCUSD",
@@ -2583,8 +2935,8 @@
    "bucket": "venta",
    "close_en_senal": 80585.38,
    "ret_5d": -1.17,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -4.32,
+   "ret_20d": -22.06
   },
   {
    "asset": "FX-BTCUSD",
@@ -2594,8 +2946,8 @@
    "bucket": "neutral",
    "close_en_senal": 79917.55,
    "ret_5d": -2.89,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -4.94,
+   "ret_20d": -25.82
   },
   {
    "asset": "FX-BTCUSD",
@@ -2604,8 +2956,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 79641.91,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -3.19,
+   "ret_10d": -5.67,
    "ret_20d": null
   },
   {
@@ -2615,6 +2967,94 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 77340.74,
+   "ret_5d": 4.18,
+   "ret_10d": -5.06,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-BTCUSD",
+   "date": "2026-11-04",
+   "score": 53,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 80572.6,
+   "ret_5d": -8.87,
+   "ret_10d": -24.73,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-BTCUSD",
+   "date": "2026-11-06",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 75968.82,
+   "ret_5d": -7.6,
+   "ret_10d": -21.96,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-BTCUSD",
+   "date": "2026-11-12",
+   "score": 60,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 70192.14,
+   "ret_5d": -15.54,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-BTCUSD",
+   "date": "2026-11-13",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 67642.22,
+   "ret_5d": null,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-COPPERUSD",
+   "date": "2026-11-04",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 6.429,
+   "ret_5d": -2.01,
+   "ret_10d": -14.6,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-COPPERUSD",
+   "date": "2026-11-06",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 6.2375,
+   "ret_5d": -0.14,
+   "ret_10d": -11.09,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-COPPERUSD",
+   "date": "2026-11-12",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 6.229,
+   "ret_5d": -10.97,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-COPPERUSD",
+   "date": "2026-11-13",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 6.0905,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -2683,7 +3123,7 @@
    "close_en_senal": 2501.43,
    "ret_5d": -3.82,
    "ret_10d": -5.15,
-   "ret_20d": null
+   "ret_20d": -9.73
   },
   {
    "asset": "FX-ETHUSD",
@@ -2694,7 +3134,7 @@
    "close_en_senal": 2418.15,
    "ret_5d": -1.01,
    "ret_10d": -2.49,
-   "ret_20d": null
+   "ret_20d": -6.87
   },
   {
    "asset": "FX-ETHUSD",
@@ -2705,7 +3145,7 @@
    "close_en_senal": 2418.61,
    "ret_5d": 2.37,
    "ret_10d": -4.22,
-   "ret_20d": null
+   "ret_20d": -7.15
   },
   {
    "asset": "FX-ETHUSD",
@@ -2716,7 +3156,7 @@
    "close_en_senal": 2393.72,
    "ret_5d": -1.5,
    "ret_10d": -8.84,
-   "ret_20d": null
+   "ret_20d": -10.83
   },
   {
    "asset": "FX-ETHUSD",
@@ -2727,7 +3167,7 @@
    "close_en_senal": 2476.01,
    "ret_5d": -6.44,
    "ret_10d": -8.59,
-   "ret_20d": null
+   "ret_20d": -19.66
   },
   {
    "asset": "FX-ETHUSD",
@@ -2737,8 +3177,8 @@
    "bucket": "venta",
    "close_en_senal": 2372.58,
    "ret_5d": -3.13,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -4.82,
+   "ret_20d": -26.92
   },
   {
    "asset": "FX-ETHUSD",
@@ -2748,8 +3188,8 @@
    "bucket": "venta",
    "close_en_senal": 2316.49,
    "ret_5d": -2.3,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -3.05,
+   "ret_20d": -28.48
   },
   {
    "asset": "FX-ETHUSD",
@@ -2758,8 +3198,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 2298.34,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -1.75,
+   "ret_10d": -6.84,
    "ret_20d": null
   },
   {
@@ -2769,6 +3209,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 2243.71,
+   "ret_5d": 8.25,
+   "ret_10d": -8.62,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ETHUSD",
+   "date": "2026-11-04",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 2428.92,
+   "ret_5d": -15.59,
+   "ret_10d": -30.04,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ETHUSD",
+   "date": "2026-11-06",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 2245.74,
+   "ret_5d": -11.42,
+   "ret_10d": -26.23,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ETHUSD",
+   "date": "2026-11-12",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1989.21,
+   "ret_5d": -16.71,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ETHUSD",
+   "date": "2026-11-13",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1911.63,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -3024,7 +3508,7 @@
    "close_en_senal": 1.1203,
    "ret_5d": 0.19,
    "ret_10d": 0.0,
-   "ret_20d": null
+   "ret_20d": -0.16
   },
   {
    "asset": "FX-EURUSD",
@@ -3035,7 +3519,7 @@
    "close_en_senal": 1.12092,
    "ret_5d": 0.08,
    "ret_10d": -0.05,
-   "ret_20d": null
+   "ret_20d": 0.36
   },
   {
    "asset": "FX-EURUSD",
@@ -3046,7 +3530,7 @@
    "close_en_senal": 1.12389,
    "ret_5d": -0.05,
    "ret_10d": -0.6,
-   "ret_20d": null
+   "ret_20d": -0.91
   },
   {
    "asset": "FX-EURUSD",
@@ -3057,7 +3541,7 @@
    "close_en_senal": 1.12184,
    "ret_5d": -0.14,
    "ret_10d": -0.2,
-   "ret_20d": null
+   "ret_20d": 0.01
   },
   {
    "asset": "FX-EURUSD",
@@ -3068,7 +3552,7 @@
    "close_en_senal": 1.12335,
    "ret_5d": -0.55,
    "ret_10d": -0.68,
-   "ret_20d": null
+   "ret_20d": -1.56
   },
   {
    "asset": "FX-EURUSD",
@@ -3078,8 +3562,8 @@
    "bucket": "venta",
    "close_en_senal": 1.12031,
    "ret_5d": -0.47,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -0.16,
+   "ret_20d": -1.62
   },
   {
    "asset": "FX-EURUSD",
@@ -3089,8 +3573,8 @@
    "bucket": "venta",
    "close_en_senal": 1.11717,
    "ret_5d": -0.13,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -0.31,
+   "ret_20d": -2.53
   },
   {
    "asset": "FX-EURUSD",
@@ -3099,8 +3583,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 1.11508,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": 0.31,
+   "ret_10d": 0.03,
    "ret_20d": null
   },
   {
@@ -3110,6 +3594,94 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 1.11574,
+   "ret_5d": 0.86,
+   "ret_10d": 0.11,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-EURUSD",
+   "date": "2026-11-04",
+   "score": 46,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1.12528,
+   "ret_5d": -0.74,
+   "ret_10d": -2.51,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-EURUSD",
+   "date": "2026-11-06",
+   "score": 46,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1.11368,
+   "ret_5d": -0.7,
+   "ret_10d": -2.23,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-EURUSD",
+   "date": "2026-11-12",
+   "score": 46,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1.10585,
+   "ret_5d": -1.54,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-EURUSD",
+   "date": "2026-11-13",
+   "score": 46,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 1.10216,
+   "ret_5d": null,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-GOLDUSD",
+   "date": "2026-11-04",
+   "score": 53,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 4136.1,
+   "ret_5d": -2.0,
+   "ret_10d": -12.93,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-GOLDUSD",
+   "date": "2026-11-06",
+   "score": 53,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 4074.9,
+   "ret_5d": -3.88,
+   "ret_10d": -10.79,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-GOLDUSD",
+   "date": "2026-11-12",
+   "score": 53,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 3916.6,
+   "ret_5d": -7.18,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-GOLDUSD",
+   "date": "2026-11-13",
+   "score": 53,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 3886.3,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -3178,7 +3750,7 @@
    "close_en_senal": 0.087417,
    "ret_5d": -3.11,
    "ret_10d": -11.5,
-   "ret_20d": null
+   "ret_20d": -20.23
   },
   {
    "asset": "FX-HBARUSD",
@@ -3189,7 +3761,7 @@
    "close_en_senal": 0.083878,
    "ret_5d": -1.33,
    "ret_10d": -6.95,
-   "ret_20d": null
+   "ret_20d": -18.66
   },
   {
    "asset": "FX-HBARUSD",
@@ -3200,7 +3772,7 @@
    "close_en_senal": 0.083363,
    "ret_5d": 0.81,
    "ret_10d": -8.03,
-   "ret_20d": null
+   "ret_20d": -18.83
   },
   {
    "asset": "FX-HBARUSD",
@@ -3211,7 +3783,7 @@
    "close_en_senal": 0.08276,
    "ret_5d": -5.69,
    "ret_10d": -17.4,
-   "ret_20d": null
+   "ret_20d": -18.73
   },
   {
    "asset": "FX-HBARUSD",
@@ -3222,7 +3794,7 @@
    "close_en_senal": 0.084042,
    "ret_5d": -8.78,
    "ret_10d": -14.21,
-   "ret_20d": null
+   "ret_20d": -25.63
   },
   {
    "asset": "FX-HBARUSD",
@@ -3232,8 +3804,8 @@
    "bucket": "venta",
    "close_en_senal": 0.077367,
    "ret_5d": -5.42,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -9.87,
+   "ret_20d": -28.07
   },
   {
    "asset": "FX-HBARUSD",
@@ -3243,8 +3815,8 @@
    "bucket": "venta",
    "close_en_senal": 0.076665,
    "ret_5d": -5.95,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -11.74,
+   "ret_20d": -32.69
   },
   {
    "asset": "FX-HBARUSD",
@@ -3253,8 +3825,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.073172,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -4.7,
+   "ret_10d": -8.58,
    "ret_20d": null
   },
   {
@@ -3264,6 +3836,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.072132,
+   "ret_5d": 1.13,
+   "ret_10d": -8.43,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-HBARUSD",
+   "date": "2026-11-04",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.072949,
+   "ret_5d": -9.46,
+   "ret_10d": -27.87,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-HBARUSD",
+   "date": "2026-11-06",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.067662,
+   "ret_5d": -7.62,
+   "ret_10d": -23.73,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-HBARUSD",
+   "date": "2026-11-12",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.062503,
+   "ret_5d": -17.44,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-HBARUSD",
+   "date": "2026-11-13",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.060617,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -3332,7 +3948,7 @@
    "close_en_senal": 0.049278,
    "ret_5d": -9.31,
    "ret_10d": -10.15,
-   "ret_20d": null
+   "ret_20d": -20.99
   },
   {
    "asset": "FX-IOTAUSD",
@@ -3343,7 +3959,7 @@
    "close_en_senal": 0.047154,
    "ret_5d": -4.09,
    "ret_10d": -6.57,
-   "ret_20d": null
+   "ret_20d": -17.19
   },
   {
    "asset": "FX-IOTAUSD",
@@ -3354,7 +3970,7 @@
    "close_en_senal": 0.04749,
    "ret_5d": 0.03,
    "ret_10d": -11.1,
-   "ret_20d": null
+   "ret_20d": -20.83
   },
   {
    "asset": "FX-IOTAUSD",
@@ -3365,7 +3981,7 @@
    "close_en_senal": 0.045227,
    "ret_5d": -2.58,
    "ret_10d": -18.43,
-   "ret_20d": null
+   "ret_20d": -23.68
   },
   {
    "asset": "FX-IOTAUSD",
@@ -3376,7 +3992,7 @@
    "close_en_senal": 0.047505,
    "ret_5d": -11.13,
    "ret_10d": -16.45,
-   "ret_20d": null
+   "ret_20d": -27.53
   },
   {
    "asset": "FX-IOTAUSD",
@@ -3386,8 +4002,8 @@
    "bucket": "venta",
    "close_en_senal": 0.044275,
    "ret_5d": -10.1,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -12.07,
+   "ret_20d": -31.37
   },
   {
    "asset": "FX-IOTAUSD",
@@ -3397,8 +4013,8 @@
    "bucket": "venta",
    "close_en_senal": 0.04222,
    "ret_5d": -5.99,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -10.95,
+   "ret_20d": -26.37
   },
   {
    "asset": "FX-IOTAUSD",
@@ -3407,8 +4023,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.039803,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -2.19,
+   "ret_10d": -13.75,
    "ret_20d": null
   },
   {
@@ -3418,6 +4034,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.04015,
+   "ret_5d": 1.36,
+   "ret_10d": -14.19,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-IOTAUSD",
+   "date": "2026-11-04",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.040697,
+   "ret_5d": -15.35,
+   "ret_10d": -21.48,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-IOTAUSD",
+   "date": "2026-11-06",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.037598,
+   "ret_5d": -8.44,
+   "ret_10d": -17.31,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-IOTAUSD",
+   "date": "2026-11-12",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.034425,
+   "ret_5d": -9.69,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-IOTAUSD",
+   "date": "2026-11-13",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.034223,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -3486,7 +4146,7 @@
    "close_en_senal": 12.934,
    "ret_5d": -7.0,
    "ret_10d": -9.24,
-   "ret_20d": null
+   "ret_20d": -14.1
   },
   {
    "asset": "FX-LINKUSD",
@@ -3497,7 +4157,7 @@
    "close_en_senal": 12.371,
    "ret_5d": -3.38,
    "ret_10d": -6.09,
-   "ret_20d": null
+   "ret_20d": -12.73
   },
   {
    "asset": "FX-LINKUSD",
@@ -3508,7 +4168,7 @@
    "close_en_senal": 12.294,
    "ret_5d": 2.33,
    "ret_10d": -7.96,
-   "ret_20d": null
+   "ret_20d": -11.61
   },
   {
    "asset": "FX-LINKUSD",
@@ -3519,7 +4179,7 @@
    "close_en_senal": 11.953,
    "ret_5d": -2.81,
    "ret_10d": -12.25,
-   "ret_20d": null
+   "ret_20d": -10.55
   },
   {
    "asset": "FX-LINKUSD",
@@ -3530,7 +4190,7 @@
    "close_en_senal": 12.58,
    "ret_5d": -10.05,
    "ret_10d": -7.35,
-   "ret_20d": null
+   "ret_20d": -21.14
   },
   {
    "asset": "FX-LINKUSD",
@@ -3540,8 +4200,8 @@
    "bucket": "neutral",
    "close_en_senal": 11.739,
    "ret_5d": -3.78,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -5.36,
+   "ret_20d": -25.7
   },
   {
    "asset": "FX-LINKUSD",
@@ -3551,8 +4211,8 @@
    "bucket": "neutral",
    "close_en_senal": 11.316,
    "ret_5d": 3.0,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -3.97,
+   "ret_20d": -19.26
   },
   {
    "asset": "FX-LINKUSD",
@@ -3561,8 +4221,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 11.295,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -1.64,
+   "ret_10d": -6.27,
    "ret_20d": null
   },
   {
@@ -3572,6 +4232,94 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 11.562,
+   "ret_5d": -0.65,
+   "ret_10d": -10.72,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-LINKUSD",
+   "date": "2026-11-04",
+   "score": 57,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 11.487,
+   "ret_5d": -10.13,
+   "ret_10d": -20.74,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-LINKUSD",
+   "date": "2026-11-06",
+   "score": 57,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 10.867,
+   "ret_5d": -8.71,
+   "ret_10d": -15.92,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-LINKUSD",
+   "date": "2026-11-12",
+   "score": 57,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 9.921,
+   "ret_5d": -7.9,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-LINKUSD",
+   "date": "2026-11-13",
+   "score": 57,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 9.714,
+   "ret_5d": null,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-OILUSD",
+   "date": "2026-11-04",
+   "score": 50,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 87.43,
+   "ret_5d": -1.4,
+   "ret_10d": -3.89,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-OILUSD",
+   "date": "2026-11-06",
+   "score": 50,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 90.83,
+   "ret_5d": -2.48,
+   "ret_10d": -9.12,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-OILUSD",
+   "date": "2026-11-12",
+   "score": 50,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 88.58,
+   "ret_5d": -6.81,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-OILUSD",
+   "date": "2026-11-13",
+   "score": 50,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 88.56,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -3640,7 +4388,7 @@
    "close_en_senal": 0.46954,
    "ret_5d": -7.5,
    "ret_10d": -12.24,
-   "ret_20d": null
+   "ret_20d": -18.08
   },
   {
    "asset": "FX-ONDOUSD",
@@ -3651,7 +4399,7 @@
    "close_en_senal": 0.44305,
    "ret_5d": -2.17,
    "ret_10d": -6.82,
-   "ret_20d": null
+   "ret_20d": -13.74
   },
   {
    "asset": "FX-ONDOUSD",
@@ -3662,7 +4410,7 @@
    "close_en_senal": 0.45013,
    "ret_5d": 2.31,
    "ret_10d": -9.24,
-   "ret_20d": null
+   "ret_20d": -17.38
   },
   {
    "asset": "FX-ONDOUSD",
@@ -3673,7 +4421,7 @@
    "close_en_senal": 0.43345,
    "ret_5d": -4.76,
    "ret_10d": -14.47,
-   "ret_20d": null
+   "ret_20d": -12.98
   },
   {
    "asset": "FX-ONDOUSD",
@@ -3684,7 +4432,7 @@
    "close_en_senal": 0.46052,
    "ret_5d": -11.29,
    "ret_10d": -10.86,
-   "ret_20d": null
+   "ret_20d": -24.99
   },
   {
    "asset": "FX-ONDOUSD",
@@ -3694,8 +4442,8 @@
    "bucket": "venta",
    "close_en_senal": 0.41208,
    "ret_5d": -2.23,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -6.65,
+   "ret_20d": -29.43
   },
   {
    "asset": "FX-ONDOUSD",
@@ -3705,8 +4453,8 @@
    "bucket": "venta",
    "close_en_senal": 0.40854,
    "ret_5d": 0.48,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -8.97,
+   "ret_20d": -32.22
   },
   {
    "asset": "FX-ONDOUSD",
@@ -3715,8 +4463,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.40289,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -4.52,
+   "ret_10d": -11.62,
    "ret_20d": null
   },
   {
@@ -3726,6 +4474,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.41796,
+   "ret_5d": -1.53,
+   "ret_10d": -11.82,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ONDOUSD",
+   "date": "2026-11-04",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.41158,
+   "ret_5d": -10.45,
+   "ret_10d": -31.05,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ONDOUSD",
+   "date": "2026-11-06",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.37188,
+   "ret_5d": -7.12,
+   "ret_10d": -25.54,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ONDOUSD",
+   "date": "2026-11-12",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.34542,
+   "ret_5d": -19.84,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-ONDOUSD",
+   "date": "2026-11-13",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.33352,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -3794,7 +4586,7 @@
    "close_en_senal": 210.37,
    "ret_5d": -9.02,
    "ret_10d": -14.87,
-   "ret_20d": null
+   "ret_20d": -7.67
   },
   {
    "asset": "FX-QNTUSD",
@@ -3805,7 +4597,7 @@
    "close_en_senal": 203.89,
    "ret_5d": -4.68,
    "ret_10d": -11.07,
-   "ret_20d": null
+   "ret_20d": -7.74
   },
   {
    "asset": "FX-QNTUSD",
@@ -3816,7 +4608,7 @@
    "close_en_senal": 200.4,
    "ret_5d": 2.48,
    "ret_10d": 1.22,
-   "ret_20d": null
+   "ret_20d": -3.54
   },
   {
    "asset": "FX-QNTUSD",
@@ -3827,7 +4619,7 @@
    "close_en_senal": 194.35,
    "ret_5d": -6.71,
    "ret_10d": -9.62,
-   "ret_20d": null
+   "ret_20d": 0.85
   },
   {
    "asset": "FX-QNTUSD",
@@ -3838,7 +4630,7 @@
    "close_en_senal": 205.37,
    "ret_5d": -1.23,
    "ret_10d": -2.45,
-   "ret_20d": null
+   "ret_20d": -20.84
   },
   {
    "asset": "FX-QNTUSD",
@@ -3848,8 +4640,8 @@
    "bucket": "venta",
    "close_en_senal": 179.08,
    "ret_5d": 6.61,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 8.46,
+   "ret_20d": -20.53
   },
   {
    "asset": "FX-QNTUSD",
@@ -3859,8 +4651,8 @@
    "bucket": "venta",
    "close_en_senal": 202.85,
    "ret_5d": -1.24,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -4.7,
+   "ret_20d": -31.6
   },
   {
    "asset": "FX-QNTUSD",
@@ -3869,8 +4661,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 190.91,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": 1.74,
+   "ret_10d": 4.47,
    "ret_20d": null
   },
   {
@@ -3880,6 +4672,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 196.36,
+   "ret_5d": 3.74,
+   "ret_10d": -7.67,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-QNTUSD",
+   "date": "2026-11-04",
+   "score": 47,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 203.7,
+   "ret_5d": -11.0,
+   "ret_10d": -29.04,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-QNTUSD",
+   "date": "2026-11-06",
+   "score": 47,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 193.31,
+   "ret_5d": -15.9,
+   "ret_10d": -28.23,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-QNTUSD",
+   "date": "2026-11-12",
+   "score": 47,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 162.57,
+   "ret_5d": -14.66,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-QNTUSD",
+   "date": "2026-11-13",
+   "score": 47,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 157.73,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -3948,7 +4784,7 @@
    "close_en_senal": 107.15,
    "ret_5d": -3.03,
    "ret_10d": -4.6,
-   "ret_20d": null
+   "ret_20d": -13.77
   },
   {
    "asset": "FX-SOLUSD",
@@ -3959,7 +4795,7 @@
    "close_en_senal": 104.4,
    "ret_5d": 0.2,
    "ret_10d": -1.94,
-   "ret_20d": null
+   "ret_20d": -12.43
   },
   {
    "asset": "FX-SOLUSD",
@@ -3970,7 +4806,7 @@
    "close_en_senal": 104.23,
    "ret_5d": 3.01,
    "ret_10d": -3.68,
-   "ret_20d": null
+   "ret_20d": -13.15
   },
   {
    "asset": "FX-SOLUSD",
@@ -3981,7 +4817,7 @@
    "close_en_senal": 104.61,
    "ret_5d": -2.14,
    "ret_10d": -10.66,
-   "ret_20d": null
+   "ret_20d": -16.94
   },
   {
    "asset": "FX-SOLUSD",
@@ -3992,7 +4828,7 @@
    "close_en_senal": 107.37,
    "ret_5d": -6.5,
    "ret_10d": -10.87,
-   "ret_20d": null
+   "ret_20d": -25.43
   },
   {
    "asset": "FX-SOLUSD",
@@ -4002,8 +4838,8 @@
    "bucket": "neutral",
    "close_en_senal": 102.22,
    "ret_5d": -2.71,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -9.61,
+   "ret_20d": -33.35
   },
   {
    "asset": "FX-SOLUSD",
@@ -4013,8 +4849,8 @@
    "bucket": "neutral",
    "close_en_senal": 100.39,
    "ret_5d": -4.68,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -9.82,
+   "ret_20d": -28.28
   },
   {
    "asset": "FX-SOLUSD",
@@ -4023,8 +4859,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 99.447,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -7.09,
+   "ret_10d": -11.53,
    "ret_20d": null
   },
   {
@@ -4034,6 +4870,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 96.775,
+   "ret_5d": -0.34,
+   "ret_10d": -14.11,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-SOLUSD",
+   "date": "2026-11-04",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 96.448,
+   "ret_5d": -13.81,
+   "ret_10d": -26.53,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-SOLUSD",
+   "date": "2026-11-06",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 90.527,
+   "ret_5d": -11.56,
+   "ret_10d": -20.47,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-SOLUSD",
+   "date": "2026-11-12",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 80.066,
+   "ret_5d": -10.08,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-SOLUSD",
+   "date": "2026-11-13",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 76.208,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -4289,7 +5169,7 @@
    "close_en_senal": 982.05,
    "ret_5d": 0.14,
    "ret_10d": 1.11,
-   "ret_20d": null
+   "ret_20d": -0.64
   },
   {
    "asset": "FX-USDCLP",
@@ -4300,7 +5180,7 @@
    "close_en_senal": 984.34,
    "ret_5d": -0.31,
    "ret_10d": 0.87,
-   "ret_20d": null
+   "ret_20d": -0.4
   },
   {
    "asset": "FX-USDCLP",
@@ -4311,7 +5191,7 @@
    "close_en_senal": 983.43,
    "ret_5d": -0.47,
    "ret_10d": 0.92,
-   "ret_20d": null
+   "ret_20d": -0.71
   },
   {
    "asset": "FX-USDCLP",
@@ -4322,7 +5202,7 @@
    "close_en_senal": 981.24,
    "ret_5d": 1.19,
    "ret_10d": 1.07,
-   "ret_20d": null
+   "ret_20d": -1.19
   },
   {
    "asset": "FX-USDCLP",
@@ -4333,7 +5213,7 @@
    "close_en_senal": 978.79,
    "ret_5d": 1.4,
    "ret_10d": 1.26,
-   "ret_20d": null
+   "ret_20d": 1.39
   },
   {
    "asset": "FX-USDCLP",
@@ -4343,8 +5223,8 @@
    "bucket": "venta",
    "close_en_senal": 992.92,
    "ret_5d": -0.85,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -1.72,
+   "ret_20d": 0.09
   },
   {
    "asset": "FX-USDCLP",
@@ -4354,8 +5234,8 @@
    "bucket": "venta",
    "close_en_senal": 992.47,
    "ret_5d": -0.13,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -1.61,
+   "ret_20d": 3.88
   },
   {
    "asset": "FX-USDCLP",
@@ -4364,8 +5244,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 984.44,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -0.88,
+   "ret_10d": -0.81,
    "ret_20d": null
   },
   {
@@ -4375,6 +5255,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 991.16,
+   "ret_5d": -2.68,
+   "ret_10d": -0.84,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDCLP",
+   "date": "2026-11-04",
+   "score": 46,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 964.62,
+   "ret_5d": 1.88,
+   "ret_10d": 7.69,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDCLP",
+   "date": "2026-11-06",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 976.48,
+   "ret_5d": 1.63,
+   "ret_10d": 5.58,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDCLP",
+   "date": "2026-11-12",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 992.36,
+   "ret_5d": 3.89,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDCLP",
+   "date": "2026-11-13",
+   "score": 48,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 993.83,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -4630,7 +5554,7 @@
    "close_en_senal": 158.481,
    "ret_5d": -0.4,
    "ret_10d": -1.04,
-   "ret_20d": null
+   "ret_20d": -0.35
   },
   {
    "asset": "FX-USDJPY",
@@ -4641,7 +5565,7 @@
    "close_en_senal": 157.617,
    "ret_5d": 0.59,
    "ret_10d": -0.5,
-   "ret_20d": null
+   "ret_20d": 0.0
   },
   {
    "asset": "FX-USDJPY",
@@ -4652,7 +5576,7 @@
    "close_en_senal": 157.976,
    "ret_5d": 0.14,
    "ret_10d": -0.22,
-   "ret_20d": null
+   "ret_20d": 0.35
   },
   {
    "asset": "FX-USDJPY",
@@ -4663,7 +5587,7 @@
    "close_en_senal": 158.545,
    "ret_5d": -1.08,
    "ret_10d": -0.67,
-   "ret_20d": null
+   "ret_20d": -0.42
   },
   {
    "asset": "FX-USDJPY",
@@ -4674,7 +5598,7 @@
    "close_en_senal": 158.20499999999998,
    "ret_5d": -0.37,
    "ret_10d": -0.4,
-   "ret_20d": null
+   "ret_20d": 1.09
   },
   {
    "asset": "FX-USDJPY",
@@ -4684,8 +5608,8 @@
    "bucket": "venta",
    "close_en_senal": 156.831,
    "ret_5d": 0.57,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 0.7,
+   "ret_20d": 1.84
   },
   {
    "asset": "FX-USDJPY",
@@ -4695,8 +5619,8 @@
    "bucket": "venta",
    "close_en_senal": 157.626,
    "ret_5d": -0.04,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 0.57,
+   "ret_20d": 1.26
   },
   {
    "asset": "FX-USDJPY",
@@ -4705,8 +5629,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 157.72299999999998,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": 0.13,
+   "ret_10d": 0.29,
    "ret_20d": null
   },
   {
@@ -4716,6 +5640,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 157.56699999999998,
+   "ret_5d": 0.27,
+   "ret_10d": 0.81,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDJPY",
+   "date": "2026-11-04",
+   "score": 39,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 157.99099999999999,
+   "ret_5d": 0.54,
+   "ret_10d": 0.69,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDJPY",
+   "date": "2026-11-06",
+   "score": 39,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 158.53199999999998,
+   "ret_5d": 0.88,
+   "ret_10d": 0.68,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDJPY",
+   "date": "2026-11-12",
+   "score": 39,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 159.92499999999998,
+   "ret_5d": -0.2,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-USDJPY",
+   "date": "2026-11-13",
+   "score": 39,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 159.713,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -4784,7 +5752,7 @@
    "close_en_senal": 0.035049,
    "ret_5d": -6.81,
    "ret_10d": -4.61,
-   "ret_20d": null
+   "ret_20d": -12.31
   },
   {
    "asset": "FX-XDCUSD",
@@ -4795,7 +5763,7 @@
    "close_en_senal": 0.034098,
    "ret_5d": -4.59,
    "ret_10d": -3.36,
-   "ret_20d": null
+   "ret_20d": -9.73
   },
   {
    "asset": "FX-XDCUSD",
@@ -4806,7 +5774,7 @@
    "close_en_senal": 0.03374,
    "ret_5d": 3.24,
    "ret_10d": 0.13,
-   "ret_20d": null
+   "ret_20d": -7.76
   },
   {
    "asset": "FX-XDCUSD",
@@ -4817,7 +5785,7 @@
    "close_en_senal": 0.032534,
    "ret_5d": 1.29,
    "ret_10d": -2.74,
-   "ret_20d": null
+   "ret_20d": -8.57
   },
   {
    "asset": "FX-XDCUSD",
@@ -4828,7 +5796,7 @@
    "close_en_senal": 0.034833,
    "ret_5d": -3.01,
    "ret_10d": -10.11,
-   "ret_20d": null
+   "ret_20d": -16.68
   },
   {
    "asset": "FX-XDCUSD",
@@ -4838,8 +5806,8 @@
    "bucket": "venta",
    "close_en_senal": 0.033433,
    "ret_5d": -3.19,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -8.08,
+   "ret_20d": -17.73
   },
   {
    "asset": "FX-XDCUSD",
@@ -4849,8 +5817,8 @@
    "bucket": "venta",
    "close_en_senal": 0.033785,
    "ret_5d": -7.32,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -7.88,
+   "ret_20d": -26.15
   },
   {
    "asset": "FX-XDCUSD",
@@ -4859,8 +5827,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.032366,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -5.05,
+   "ret_10d": -6.36,
    "ret_20d": null
   },
   {
@@ -4870,6 +5838,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 0.031652,
+   "ret_5d": 0.53,
+   "ret_10d": -5.1,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XDCUSD",
+   "date": "2026-11-04",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.031819,
+   "ret_5d": -5.6,
+   "ret_10d": -17.78,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XDCUSD",
+   "date": "2026-11-06",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.031123,
+   "ret_5d": -6.74,
+   "ret_10d": -19.83,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XDCUSD",
+   "date": "2026-11-12",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.029024,
+   "ret_5d": -14.03,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XDCUSD",
+   "date": "2026-11-13",
+   "score": 49,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 0.02883,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -4938,7 +5950,7 @@
    "close_en_senal": 0.19024,
    "ret_5d": -6.65,
    "ret_10d": -9.52,
-   "ret_20d": null
+   "ret_20d": -14.94
   },
   {
    "asset": "FX-XLMUSD",
@@ -4949,7 +5961,7 @@
    "close_en_senal": 0.18226,
    "ret_5d": -3.07,
    "ret_10d": -5.71,
-   "ret_20d": null
+   "ret_20d": -12.63
   },
   {
    "asset": "FX-XLMUSD",
@@ -4960,7 +5972,7 @@
    "close_en_senal": 0.18051,
    "ret_5d": 1.93,
    "ret_10d": -6.59,
-   "ret_20d": null
+   "ret_20d": -14.76
   },
   {
    "asset": "FX-XLMUSD",
@@ -4971,7 +5983,7 @@
    "close_en_senal": 0.17667,
    "ret_5d": -2.73,
    "ret_10d": -9.45,
-   "ret_20d": null
+   "ret_20d": -16.24
   },
   {
    "asset": "FX-XLMUSD",
@@ -4982,7 +5994,7 @@
    "close_en_senal": 0.184,
    "ret_5d": -8.36,
    "ret_10d": -8.19,
-   "ret_20d": null
+   "ret_20d": -20.98
   },
   {
    "asset": "FX-XLMUSD",
@@ -4992,8 +6004,8 @@
    "bucket": "neutral",
    "close_en_senal": 0.17212,
    "ret_5d": -2.94,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -5.98,
+   "ret_20d": -23.27
   },
   {
    "asset": "FX-XLMUSD",
@@ -5003,8 +6015,8 @@
    "bucket": "neutral",
    "close_en_senal": 0.16862,
    "ret_5d": 0.18,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -8.75,
+   "ret_20d": -26.89
   },
   {
    "asset": "FX-XLMUSD",
@@ -5013,8 +6025,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 0.16706,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -3.14,
+   "ret_10d": -11.35,
    "ret_20d": null
   },
   {
@@ -5024,6 +6036,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 0.16953,
+   "ret_5d": -0.44,
+   "ret_10d": -14.89,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XLMUSD",
+   "date": "2026-11-04",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 0.16878,
+   "ret_5d": -14.52,
+   "ret_10d": -23.64,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XLMUSD",
+   "date": "2026-11-06",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 0.15386,
+   "ret_5d": -5.5,
+   "ret_10d": -19.88,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XLMUSD",
+   "date": "2026-11-12",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 0.1454,
+   "ret_5d": -15.21,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XLMUSD",
+   "date": "2026-11-13",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 0.14408,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -5092,7 +6148,7 @@
    "close_en_senal": 1.3679,
    "ret_5d": -4.66,
    "ret_10d": -6.04,
-   "ret_20d": null
+   "ret_20d": -8.66
   },
   {
    "asset": "FX-XRPUSD",
@@ -5103,7 +6159,7 @@
    "close_en_senal": 1.3258,
    "ret_5d": -2.04,
    "ret_10d": -1.69,
-   "ret_20d": null
+   "ret_20d": -5.56
   },
   {
    "asset": "FX-XRPUSD",
@@ -5114,7 +6170,7 @@
    "close_en_senal": 1.3042,
    "ret_5d": 4.65,
    "ret_10d": -0.3,
-   "ret_20d": null
+   "ret_20d": -9.79
   },
   {
    "asset": "FX-XRPUSD",
@@ -5125,7 +6181,7 @@
    "close_en_senal": 1.2988,
    "ret_5d": 0.35,
    "ret_10d": -7.14,
-   "ret_20d": null
+   "ret_20d": -14.87
   },
   {
    "asset": "FX-XRPUSD",
@@ -5136,7 +6192,7 @@
    "close_en_senal": 1.3648,
    "ret_5d": -4.73,
    "ret_10d": -8.11,
-   "ret_20d": null
+   "ret_20d": -25.35
   },
   {
    "asset": "FX-XRPUSD",
@@ -5146,8 +6202,8 @@
    "bucket": "neutral",
    "close_en_senal": 1.2853,
    "ret_5d": 0.27,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -2.79,
+   "ret_20d": -29.28
   },
   {
    "asset": "FX-XRPUSD",
@@ -5157,8 +6213,8 @@
    "bucket": "neutral",
    "close_en_senal": 1.3003,
    "ret_5d": -3.55,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -9.52,
+   "ret_20d": -27.92
   },
   {
    "asset": "FX-XRPUSD",
@@ -5167,8 +6223,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 1.2888,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -3.05,
+   "ret_10d": -13.31,
    "ret_20d": null
   },
   {
@@ -5178,6 +6234,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 1.2551,
+   "ret_5d": 4.14,
+   "ret_10d": -16.26,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XRPUSD",
+   "date": "2026-11-04",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1.307,
+   "ret_5d": -19.59,
+   "ret_10d": -28.11,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XRPUSD",
+   "date": "2026-11-06",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1.1765,
+   "ret_5d": -13.4,
+   "ret_10d": -20.33,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XRPUSD",
+   "date": "2026-11-12",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1.0188,
+   "ret_5d": -8.0,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "FX-XRPUSD",
+   "date": "2026-11-13",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 1.0054,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -5433,7 +6533,7 @@
    "close_en_senal": 353.78,
    "ret_5d": -3.73,
    "ret_10d": -9.49,
-   "ret_20d": null
+   "ret_20d": -21.14
   },
   {
    "asset": "GOOGL",
@@ -5444,7 +6544,7 @@
    "close_en_senal": 347.64,
    "ret_5d": -1.0,
    "ret_10d": -7.89,
-   "ret_20d": null
+   "ret_20d": -19.45
   },
   {
    "asset": "GOOGL",
@@ -5455,7 +6555,7 @@
    "close_en_senal": 340.59,
    "ret_5d": -1.71,
    "ret_10d": -6.98,
-   "ret_20d": null
+   "ret_20d": -16.39
   },
   {
    "asset": "GOOGL",
@@ -5466,7 +6566,7 @@
    "close_en_senal": 344.18,
    "ret_5d": -6.96,
    "ret_10d": -17.54,
-   "ret_20d": null
+   "ret_20d": -16.28
   },
   {
    "asset": "GOOGL",
@@ -5477,7 +6577,7 @@
    "close_en_senal": 334.76,
    "ret_5d": -5.37,
    "ret_10d": -16.41,
-   "ret_20d": null
+   "ret_20d": -10.77
   },
   {
    "asset": "GOOGL",
@@ -5487,8 +6587,8 @@
    "bucket": "neutral",
    "close_en_senal": 320.21,
    "ret_5d": 1.46,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -12.87,
+   "ret_20d": -7.63
   },
   {
    "asset": "GOOGL",
@@ -5498,8 +6598,8 @@
    "bucket": "neutral",
    "close_en_senal": 316.8,
    "ret_5d": -11.67,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -10.11,
+   "ret_20d": -6.83
   },
   {
    "asset": "GOOGL",
@@ -5508,8 +6608,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 324.89,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -14.13,
+   "ret_10d": -12.35,
    "ret_20d": null
   },
   {
@@ -5519,6 +6619,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 279.84,
+   "ret_5d": 3.25,
+   "ret_10d": 2.69,
+   "ret_20d": null
+  },
+  {
+   "asset": "GOOGL",
+   "date": "2026-11-04",
+   "score": 66,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 288.93,
+   "ret_5d": -0.54,
+   "ret_10d": -5.48,
+   "ret_20d": null
+  },
+  {
+   "asset": "GOOGL",
+   "date": "2026-11-06",
+   "score": 66,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 284.78,
+   "ret_5d": 4.89,
+   "ret_10d": 3.64,
+   "ret_20d": null
+  },
+  {
+   "asset": "GOOGL",
+   "date": "2026-11-12",
+   "score": 66,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 298.7,
+   "ret_5d": -1.19,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "GOOGL",
+   "date": "2026-11-13",
+   "score": 66,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 295.77,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -5774,7 +6918,7 @@
    "close_en_senal": 5940,
    "ret_5d": -9.93,
    "ret_10d": -17.59,
-   "ret_20d": null
+   "ret_20d": -12.39
   },
   {
    "asset": "HDSY",
@@ -5785,7 +6929,7 @@
    "close_en_senal": 5210,
    "ret_5d": 0.38,
    "ret_10d": -6.05,
-   "ret_20d": null
+   "ret_20d": -8.58
   },
   {
    "asset": "HDSY",
@@ -5796,7 +6940,7 @@
    "close_en_senal": 5350,
    "ret_5d": -1.87,
    "ret_10d": -0.56,
-   "ret_20d": null
+   "ret_20d": -20.28
   },
   {
    "asset": "HDSY",
@@ -5807,7 +6951,7 @@
    "close_en_senal": 5230,
    "ret_5d": -6.41,
    "ret_10d": -0.06,
-   "ret_20d": null
+   "ret_20d": -15.93
   },
   {
    "asset": "HDSY",
@@ -5818,7 +6962,7 @@
    "close_en_senal": 5250,
    "ret_5d": 1.33,
    "ret_10d": -1.66,
-   "ret_20d": null
+   "ret_20d": -6.53
   },
   {
    "asset": "HDSY",
@@ -5828,8 +6972,8 @@
    "bucket": "venta",
    "close_en_senal": 4895,
    "ret_5d": 8.68,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 6.31,
+   "ret_20d": -2.45
   },
   {
    "asset": "HDSY",
@@ -5839,8 +6983,8 @@
    "bucket": "neutral",
    "close_en_senal": 5320,
    "ret_5d": -2.95,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -19.83,
+   "ret_20d": -15.02
   },
   {
    "asset": "HDSY",
@@ -5849,8 +6993,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 5320,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -2.18,
+   "ret_10d": -14.19,
    "ret_20d": null
   },
   {
@@ -5860,6 +7004,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 5163,
+   "ret_5d": -9.22,
+   "ret_10d": -3.41,
+   "ret_20d": null
+  },
+  {
+   "asset": "HDSY",
+   "date": "2026-11-04",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 4687,
+   "ret_5d": 6.4,
+   "ret_10d": -20.89,
+   "ret_20d": null
+  },
+  {
+   "asset": "HDSY",
+   "date": "2026-11-06",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 4265,
+   "ret_5d": 15.05,
+   "ret_10d": 6.0,
+   "ret_20d": null
+  },
+  {
+   "asset": "HDSY",
+   "date": "2026-11-12",
+   "score": 57,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 4907,
+   "ret_5d": -7.87,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "HDSY",
+   "date": "2026-11-13",
+   "score": 54,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 4775,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -5961,7 +7149,7 @@
    "close_en_senal": 24.09,
    "ret_5d": -3.11,
    "ret_10d": -4.82,
-   "ret_20d": null
+   "ret_20d": -8.68
   },
   {
    "asset": "LATAM",
@@ -5972,7 +7160,7 @@
    "close_en_senal": 23.3,
    "ret_5d": 0.43,
    "ret_10d": -1.59,
-   "ret_20d": null
+   "ret_20d": -6.91
   },
   {
    "asset": "LATAM",
@@ -5983,7 +7171,7 @@
    "close_en_senal": 23.34,
    "ret_5d": 1.54,
    "ret_10d": -7.46,
-   "ret_20d": null
+   "ret_20d": 0.09
   },
   {
    "asset": "LATAM",
@@ -5994,7 +7182,7 @@
    "close_en_senal": 23.4,
    "ret_5d": -2.01,
    "ret_10d": -7.61,
-   "ret_20d": null
+   "ret_20d": 2.99
   },
   {
    "asset": "LATAM",
@@ -6005,7 +7193,7 @@
    "close_en_senal": 23.7,
    "ret_5d": -8.86,
    "ret_10d": -13.46,
-   "ret_20d": null
+   "ret_20d": 1.31
   },
   {
    "asset": "LATAM",
@@ -6015,8 +7203,8 @@
    "bucket": "neutral",
    "close_en_senal": 22.93,
    "ret_5d": -5.58,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -4.06,
+   "ret_20d": 3.27
   },
   {
    "asset": "LATAM",
@@ -6026,8 +7214,8 @@
    "bucket": "neutral",
    "close_en_senal": 21.6,
    "ret_5d": -5.05,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 8.15,
+   "ret_20d": 20.37
   },
   {
    "asset": "LATAM",
@@ -6036,8 +7224,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 21.65,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": 1.62,
+   "ret_10d": 7.9,
    "ret_20d": null
   },
   {
@@ -6047,6 +7235,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 20.51,
+   "ret_5d": 13.9,
+   "ret_10d": 19.5,
+   "ret_20d": null
+  },
+  {
+   "asset": "LATAM",
+   "date": "2026-11-04",
+   "score": 48,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 23.36,
+   "ret_5d": 4.92,
+   "ret_10d": 3.17,
+   "ret_20d": null
+  },
+  {
+   "asset": "LATAM",
+   "date": "2026-11-06",
+   "score": 48,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 23.36,
+   "ret_5d": 2.78,
+   "ret_10d": 11.3,
+   "ret_20d": null
+  },
+  {
+   "asset": "LATAM",
+   "date": "2026-11-12",
+   "score": 48,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 24.01,
+   "ret_5d": 8.29,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "LATAM",
+   "date": "2026-11-13",
+   "score": 48,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 23.68,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -6225,7 +7457,7 @@
    "close_en_senal": 42.43,
    "ret_5d": -5.33,
    "ret_10d": -9.73,
-   "ret_20d": null
+   "ret_20d": -9.62
   },
   {
    "asset": "MP",
@@ -6236,7 +7468,7 @@
    "close_en_senal": 39.95,
    "ret_5d": -2.5,
    "ret_10d": -4.13,
-   "ret_20d": null
+   "ret_20d": -5.31
   },
   {
    "asset": "MP",
@@ -6247,7 +7479,7 @@
    "close_en_senal": 40.17,
    "ret_5d": -1.67,
    "ret_10d": -6.72,
-   "ret_20d": null
+   "ret_20d": -11.85
   },
   {
    "asset": "MP",
@@ -6258,7 +7490,7 @@
    "close_en_senal": 38.95,
    "ret_5d": -1.67,
    "ret_10d": 6.91,
-   "ret_20d": null
+   "ret_20d": -3.08
   },
   {
    "asset": "MP",
@@ -6269,7 +7501,7 @@
    "close_en_senal": 39.5,
    "ret_5d": -5.14,
    "ret_10d": 0.18,
-   "ret_20d": null
+   "ret_20d": -5.19
   },
   {
    "asset": "MP",
@@ -6279,8 +7511,8 @@
    "bucket": "neutral",
    "close_en_senal": 38.3,
    "ret_5d": 7.21,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 0.13,
+   "ret_20d": 1.2
   },
   {
    "asset": "MP",
@@ -6290,8 +7522,8 @@
    "bucket": "neutral",
    "close_en_senal": 37.47,
    "ret_5d": 5.6,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -5.5,
+   "ret_20d": -0.88
   },
   {
    "asset": "MP",
@@ -6300,8 +7532,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 41.06,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -6.6,
+   "ret_10d": -13.76,
    "ret_20d": null
   },
   {
@@ -6311,6 +7543,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 39.57,
+   "ret_5d": -9.25,
+   "ret_10d": -7.86,
+   "ret_20d": null
+  },
+  {
+   "asset": "MP",
+   "date": "2026-11-04",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 35.91,
+   "ret_5d": 1.53,
+   "ret_10d": -1.7,
+   "ret_20d": null
+  },
+  {
+   "asset": "MP",
+   "date": "2026-11-06",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 35.41,
+   "ret_5d": 5.76,
+   "ret_10d": 4.89,
+   "ret_20d": null
+  },
+  {
+   "asset": "MP",
+   "date": "2026-11-12",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 37.45,
+   "ret_5d": -0.83,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "MP",
+   "date": "2026-11-13",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 38.76,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -6566,7 +7842,7 @@
    "close_en_senal": 543.45,
    "ret_5d": -2.65,
    "ret_10d": -3.49,
-   "ret_20d": null
+   "ret_20d": -6.69
   },
   {
    "asset": "MSFT",
@@ -6577,7 +7853,7 @@
    "close_en_senal": 533.69,
    "ret_5d": -0.03,
    "ret_10d": -1.72,
-   "ret_20d": null
+   "ret_20d": -2.38
   },
   {
    "asset": "MSFT",
@@ -6588,7 +7864,7 @@
    "close_en_senal": 529.05,
    "ret_5d": 0.74,
    "ret_10d": 0.67,
-   "ret_20d": null
+   "ret_20d": 0.29
   },
   {
    "asset": "MSFT",
@@ -6599,7 +7875,7 @@
    "close_en_senal": 533.52,
    "ret_5d": -1.69,
    "ret_10d": -0.63,
-   "ret_20d": null
+   "ret_20d": 2.19
   },
   {
    "asset": "MSFT",
@@ -6610,7 +7886,7 @@
    "close_en_senal": 532.95,
    "ret_5d": -0.07,
    "ret_10d": -2.07,
-   "ret_20d": null
+   "ret_20d": -1.87
   },
   {
    "asset": "MSFT",
@@ -6620,8 +7896,8 @@
    "bucket": "neutral",
    "close_en_senal": 524.51,
    "ret_5d": 1.24,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -3.32,
+   "ret_20d": -0.12
   },
   {
    "asset": "MSFT",
@@ -6631,8 +7907,8 @@
    "bucket": "neutral",
    "close_en_senal": 532.6,
    "ret_5d": -2.01,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -0.37,
+   "ret_20d": -8.52
   },
   {
    "asset": "MSFT",
@@ -6641,8 +7917,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 531.01,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -4.5,
+   "ret_10d": -0.08,
    "ret_20d": null
   },
   {
@@ -6652,6 +7928,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 521.91,
+   "ret_5d": 6.49,
+   "ret_10d": 2.16,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSFT",
+   "date": "2026-11-04",
+   "score": 62,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 555.8,
+   "ret_5d": -4.07,
+   "ret_10d": -11.85,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSFT",
+   "date": "2026-11-06",
+   "score": 62,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 530.61,
+   "ret_5d": -1.43,
+   "ret_10d": -8.18,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSFT",
+   "date": "2026-11-12",
+   "score": 62,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 523,
+   "ret_5d": -6.85,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSFT",
+   "date": "2026-11-13",
+   "score": 62,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 523.88,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -6852,7 +8172,7 @@
    "close_en_senal": 152.18,
    "ret_5d": -10.09,
    "ret_10d": -4.05,
-   "ret_20d": null
+   "ret_20d": -14.08
   },
   {
    "asset": "MSTR",
@@ -6863,7 +8183,7 @@
    "close_en_senal": 143.24,
    "ret_5d": -5.04,
    "ret_10d": 1.93,
-   "ret_20d": null
+   "ret_20d": -5.31
   },
   {
    "asset": "MSTR",
@@ -6874,7 +8194,7 @@
    "close_en_senal": 136.83,
    "ret_5d": 12.17,
    "ret_10d": 2.19,
-   "ret_20d": null
+   "ret_20d": -5.77
   },
   {
    "asset": "MSTR",
@@ -6885,7 +8205,7 @@
    "close_en_senal": 136.02,
    "ret_5d": 7.34,
    "ret_10d": 4.12,
-   "ret_20d": null
+   "ret_20d": -7.67
   },
   {
    "asset": "MSTR",
@@ -6896,7 +8216,7 @@
    "close_en_senal": 153.48,
    "ret_5d": -8.9,
    "ret_10d": -14.97,
-   "ret_20d": null
+   "ret_20d": -25.46
   },
   {
    "asset": "MSTR",
@@ -6906,8 +8226,8 @@
    "bucket": "venta",
    "close_en_senal": 146.01,
    "ret_5d": -0.58,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -10.44,
+   "ret_20d": -23.55
   },
   {
    "asset": "MSTR",
@@ -6917,8 +8237,8 @@
    "bucket": "venta",
    "close_en_senal": 139.82,
    "ret_5d": -6.66,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -7.79,
+   "ret_20d": -43.11
   },
   {
    "asset": "MSTR",
@@ -6927,8 +8247,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 145.16,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -9.92,
+   "ret_10d": -11.18,
    "ret_20d": null
   },
   {
@@ -6938,6 +8258,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 130.51,
+   "ret_5d": 9.22,
+   "ret_10d": -7.23,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSTR",
+   "date": "2026-11-04",
+   "score": 58,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 142.54,
+   "ret_5d": -15.06,
+   "ret_10d": -43.9,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSTR",
+   "date": "2026-11-06",
+   "score": 51,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 128.93,
+   "ret_5d": -11.26,
+   "ret_10d": -38.3,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSTR",
+   "date": "2026-11-12",
+   "score": 37,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 114.41,
+   "ret_5d": -30.47,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "MSTR",
+   "date": "2026-11-13",
+   "score": 35,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 111.62,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -7149,7 +8513,7 @@
    "close_en_senal": 953.19,
    "ret_5d": -7.8,
    "ret_10d": -7.94,
-   "ret_20d": null
+   "ret_20d": -12.55
   },
   {
    "asset": "MU",
@@ -7160,7 +8524,7 @@
    "close_en_senal": 914.13,
    "ret_5d": -1.01,
    "ret_10d": -4.0,
-   "ret_20d": null
+   "ret_20d": -6.46
   },
   {
    "asset": "MU",
@@ -7171,7 +8535,7 @@
    "close_en_senal": 878.84,
    "ret_5d": 3.96,
    "ret_10d": 2.83,
-   "ret_20d": null
+   "ret_20d": -21.49
   },
   {
    "asset": "MU",
@@ -7182,7 +8546,7 @@
    "close_en_senal": 904.9,
    "ret_5d": -3.02,
    "ret_10d": 3.25,
-   "ret_20d": null
+   "ret_20d": -18.98
   },
   {
    "asset": "MU",
@@ -7193,7 +8557,7 @@
    "close_en_senal": 913.67,
    "ret_5d": -1.09,
    "ret_10d": -3.17,
-   "ret_20d": null
+   "ret_20d": -12.61
   },
   {
    "asset": "MU",
@@ -7203,8 +8567,8 @@
    "bucket": "venta",
    "close_en_senal": 877.55,
    "ret_5d": 12.04,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -5.01,
+   "ret_20d": -11.31
   },
   {
    "asset": "MU",
@@ -7214,8 +8578,8 @@
    "bucket": "neutral",
    "close_en_senal": 903.7,
    "ret_5d": -2.1,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -23.65,
+   "ret_20d": -23.6
   },
   {
    "asset": "MU",
@@ -7224,8 +8588,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 983.23,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -15.22,
+   "ret_10d": -29.82,
    "ret_20d": null
   },
   {
@@ -7235,6 +8599,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 884.74,
+   "ret_5d": -10.12,
+   "ret_10d": -18.04,
+   "ret_20d": null
+  },
+  {
+   "asset": "MU",
+   "date": "2026-11-04",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 795.23,
+   "ret_5d": -8.82,
+   "ret_10d": -24.39,
+   "ret_20d": null
+  },
+  {
+   "asset": "MU",
+   "date": "2026-11-06",
+   "score": 50,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 690,
+   "ret_5d": 15.72,
+   "ret_10d": 0.07,
+   "ret_20d": null
+  },
+  {
+   "asset": "MU",
+   "date": "2026-11-12",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 798.44,
+   "ret_5d": -13.52,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "MU",
+   "date": "2026-11-13",
+   "score": 55,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 778.31,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -7336,7 +8744,7 @@
    "close_en_senal": 35.33,
    "ret_5d": 5.09,
    "ret_10d": 5.58,
-   "ret_20d": null
+   "ret_20d": 10.73
   },
   {
    "asset": "NIKE",
@@ -7347,7 +8755,7 @@
    "close_en_senal": 35.3,
    "ret_5d": 5.41,
    "ret_10d": 5.67,
-   "ret_20d": null
+   "ret_20d": 9.01
   },
   {
    "asset": "NIKE",
@@ -7358,7 +8766,7 @@
    "close_en_senal": 37.13,
    "ret_5d": 1.08,
    "ret_10d": 2.1,
-   "ret_20d": null
+   "ret_20d": 3.93
   },
   {
    "asset": "NIKE",
@@ -7369,7 +8777,7 @@
    "close_en_senal": 37.21,
    "ret_5d": 0.24,
    "ret_10d": 3.25,
-   "ret_20d": null
+   "ret_20d": 7.18
   },
   {
    "asset": "NIKE",
@@ -7380,7 +8788,7 @@
    "close_en_senal": 37.53,
    "ret_5d": 1.01,
    "ret_10d": 3.04,
-   "ret_20d": null
+   "ret_20d": 0.61
   },
   {
    "asset": "NIKE",
@@ -7390,8 +8798,8 @@
    "bucket": "venta",
    "close_en_senal": 37.3,
    "ret_5d": -0.4,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 4.88,
+   "ret_20d": 1.85
   },
   {
    "asset": "NIKE",
@@ -7401,8 +8809,8 @@
    "bucket": "venta",
    "close_en_senal": 37.91,
    "ret_5d": 2.0,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 1.79,
+   "ret_20d": -4.33
   },
   {
    "asset": "NIKE",
@@ -7411,8 +8819,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 37.15,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": 5.3,
+   "ret_10d": 3.88,
    "ret_20d": null
   },
   {
@@ -7422,6 +8830,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 38.67,
+   "ret_5d": 4.71,
+   "ret_10d": 0.0,
+   "ret_20d": null
+  },
+  {
+   "asset": "NIKE",
+   "date": "2026-11-04",
+   "score": 44,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 40.49,
+   "ret_5d": -4.49,
+   "ret_10d": -9.46,
+   "ret_20d": null
+  },
+  {
+   "asset": "NIKE",
+   "date": "2026-11-06",
+   "score": 44,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 38.59,
+   "ret_5d": -2.15,
+   "ret_10d": -6.01,
+   "ret_20d": null
+  },
+  {
+   "asset": "NIKE",
+   "date": "2026-11-12",
+   "score": 44,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 37.76,
+   "ret_5d": -3.95,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "NIKE",
+   "date": "2026-11-13",
+   "score": 44,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 37.99,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -7677,7 +9129,7 @@
    "close_en_senal": 228.52,
    "ret_5d": -6.3,
    "ret_10d": -7.68,
-   "ret_20d": null
+   "ret_20d": -11.58
   },
   {
    "asset": "NVDA",
@@ -7688,7 +9140,7 @@
    "close_en_senal": 221.3,
    "ret_5d": -1.9,
    "ret_10d": -4.67,
-   "ret_20d": null
+   "ret_20d": -6.6
   },
   {
    "asset": "NVDA",
@@ -7699,7 +9151,7 @@
    "close_en_senal": 214.13,
    "ret_5d": 3.66,
    "ret_10d": 0.87,
-   "ret_20d": null
+   "ret_20d": -12.84
   },
   {
    "asset": "NVDA",
@@ -7710,7 +9162,7 @@
    "close_en_senal": 217.09,
    "ret_5d": -2.82,
    "ret_10d": -1.58,
-   "ret_20d": null
+   "ret_20d": -17.7
   },
   {
    "asset": "NVDA",
@@ -7721,7 +9173,7 @@
    "close_en_senal": 221.97,
    "ret_5d": -2.69,
    "ret_10d": -7.81,
-   "ret_20d": null
+   "ret_20d": -25.13
   },
   {
    "asset": "NVDA",
@@ -7731,8 +9183,8 @@
    "bucket": "neutral",
    "close_en_senal": 210.96,
    "ret_5d": 2.1,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -4.22,
+   "ret_20d": -22.81
   },
   {
    "asset": "NVDA",
@@ -7742,8 +9194,8 @@
    "bucket": "neutral",
    "close_en_senal": 216,
    "ret_5d": -5.26,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -13.59,
+   "ret_20d": -29.37
   },
   {
    "asset": "NVDA",
@@ -7752,8 +9204,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 215.38,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -6.18,
+   "ret_10d": -13.34,
    "ret_20d": null
   },
   {
@@ -7763,6 +9215,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 204.64,
+   "ret_5d": -2.2,
+   "ret_10d": -17.47,
+   "ret_20d": null
+  },
+  {
+   "asset": "NVDA",
+   "date": "2026-11-04",
+   "score": 60,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 200.13,
+   "ret_5d": -15.61,
+   "ret_10d": -25.4,
+   "ret_20d": null
+  },
+  {
+   "asset": "NVDA",
+   "date": "2026-11-06",
+   "score": 60,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 186.64,
+   "ret_5d": -10.96,
+   "ret_10d": -18.27,
+   "ret_20d": null
+  },
+  {
+   "asset": "NVDA",
+   "date": "2026-11-12",
+   "score": 60,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 166.19,
+   "ret_5d": -8.21,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "NVDA",
+   "date": "2026-11-13",
+   "score": 60,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 162.85,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -7941,7 +9437,7 @@
    "close_en_senal": 143.2,
    "ret_5d": -10.45,
    "ret_10d": -11.9,
-   "ret_20d": null
+   "ret_20d": -16.75
   },
   {
    "asset": "ORCL",
@@ -7952,7 +9448,7 @@
    "close_en_senal": 130.55,
    "ret_5d": -0.74,
    "ret_10d": -3.36,
-   "ret_20d": null
+   "ret_20d": -3.34
   },
   {
    "asset": "ORCL",
@@ -7963,7 +9459,7 @@
    "close_en_senal": 128.23,
    "ret_5d": 0.7,
    "ret_10d": -1.69,
-   "ret_20d": null
+   "ret_20d": -9.46
   },
   {
    "asset": "ORCL",
@@ -7974,7 +9470,7 @@
    "close_en_senal": 129.59,
    "ret_5d": -2.65,
    "ret_10d": 7.69,
-   "ret_20d": null
+   "ret_20d": -7.56
   },
   {
    "asset": "ORCL",
@@ -7985,7 +9481,7 @@
    "close_en_senal": 129.13,
    "ret_5d": -2.38,
    "ret_10d": 1.19,
-   "ret_20d": null
+   "ret_20d": -1.56
   },
   {
    "asset": "ORCL",
@@ -7995,8 +9491,8 @@
    "bucket": "venta",
    "close_en_senal": 126.16,
    "ret_5d": 14.57,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -5.5,
+   "ret_20d": -0.64
   },
   {
    "asset": "ORCL",
@@ -8006,8 +9502,8 @@
    "bucket": "venta",
    "close_en_senal": 126.06,
    "ret_5d": 3.66,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -7.9,
+   "ret_20d": -12.39
   },
   {
    "asset": "ORCL",
@@ -8016,8 +9512,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 144.54,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -17.52,
+   "ret_10d": -19.68,
    "ret_20d": null
   },
   {
@@ -8027,6 +9523,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 130.67,
+   "ret_5d": -5.31,
+   "ret_10d": -9.71,
+   "ret_20d": null
+  },
+  {
+   "asset": "ORCL",
+   "date": "2026-11-04",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 123.73,
+   "ret_5d": -4.65,
+   "ret_10d": -16.04,
+   "ret_20d": null
+  },
+  {
+   "asset": "ORCL",
+   "date": "2026-11-06",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 116.1,
+   "ret_5d": 9.48,
+   "ret_10d": -4.88,
+   "ret_20d": null
+  },
+  {
+   "asset": "ORCL",
+   "date": "2026-11-12",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 127.11,
+   "ret_5d": -13.11,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "ORCL",
+   "date": "2026-11-13",
+   "score": 45,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 125.35,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -8282,7 +9822,7 @@
    "close_en_senal": 156.54,
    "ret_5d": -6.71,
    "ret_10d": -5.78,
-   "ret_20d": null
+   "ret_20d": -12.88
   },
   {
    "asset": "SPCX",
@@ -8293,7 +9833,7 @@
    "close_en_senal": 152.16,
    "ret_5d": -2.76,
    "ret_10d": -3.07,
-   "ret_20d": null
+   "ret_20d": -7.13
   },
   {
    "asset": "SPCX",
@@ -8304,7 +9844,7 @@
    "close_en_senal": 146.03,
    "ret_5d": 9.09,
    "ret_10d": 0.6,
-   "ret_20d": null
+   "ret_20d": -8.05
   },
   {
    "asset": "SPCX",
@@ -8315,7 +9855,7 @@
    "close_en_senal": 147.96,
    "ret_5d": -0.32,
    "ret_10d": -2.75,
-   "ret_20d": null
+   "ret_20d": -3.98
   },
   {
    "asset": "SPCX",
@@ -8326,7 +9866,7 @@
    "close_en_senal": 159.31,
    "ret_5d": -7.79,
    "ret_10d": -15.44,
-   "ret_20d": null
+   "ret_20d": -12.16
   },
   {
    "asset": "SPCX",
@@ -8336,8 +9876,8 @@
    "bucket": "neutral",
    "close_en_senal": 147.49,
    "ret_5d": -1.53,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -7.54,
+   "ret_20d": -5.68
   },
   {
    "asset": "SPCX",
@@ -8347,8 +9887,8 @@
    "bucket": "neutral",
    "close_en_senal": 146.9,
    "ret_5d": -8.29,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -8.6,
+   "ret_20d": -6.11
   },
   {
    "asset": "SPCX",
@@ -8357,8 +9897,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 145.23,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -6.1,
+   "ret_10d": -7.55,
    "ret_20d": null
   },
   {
@@ -8368,6 +9908,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 134.72,
+   "ret_5d": 0.89,
+   "ret_10d": 6.21,
+   "ret_20d": null
+  },
+  {
+   "asset": "SPCX",
+   "date": "2026-11-04",
+   "score": 57,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 135.92,
+   "ret_5d": 5.28,
+   "ret_10d": -6.24,
+   "ret_20d": null
+  },
+  {
+   "asset": "SPCX",
+   "date": "2026-11-06",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 134.27,
+   "ret_5d": 4.22,
+   "ret_10d": 2.72,
+   "ret_20d": null
+  },
+  {
+   "asset": "SPCX",
+   "date": "2026-11-12",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 139.94,
+   "ret_5d": -1.44,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "SPCX",
+   "date": "2026-11-13",
+   "score": 52,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 139.11,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -8623,7 +10207,7 @@
    "close_en_senal": 375.23,
    "ret_5d": -5.47,
    "ret_10d": -0.8,
-   "ret_20d": null
+   "ret_20d": 7.62
   },
   {
    "asset": "TSLA",
@@ -8634,7 +10218,7 @@
    "close_en_senal": 367.16,
    "ret_5d": 0.25,
    "ret_10d": 1.38,
-   "ret_20d": null
+   "ret_20d": 8.54
   },
   {
    "asset": "TSLA",
@@ -8645,7 +10229,7 @@
    "close_en_senal": 354.72,
    "ret_5d": 8.95,
    "ret_10d": 10.4,
-   "ret_20d": null
+   "ret_20d": 0.99
   },
   {
    "asset": "TSLA",
@@ -8656,7 +10240,7 @@
    "close_en_senal": 368.06,
    "ret_5d": 1.13,
    "ret_10d": 9.57,
-   "ret_20d": null
+   "ret_20d": 2.71
   },
   {
    "asset": "TSLA",
@@ -8667,7 +10251,7 @@
    "close_en_senal": 386.47,
    "ret_5d": 1.33,
    "ret_10d": 3.45,
-   "ret_20d": null
+   "ret_20d": 2.84
   },
   {
    "asset": "TSLA",
@@ -8677,8 +10261,8 @@
    "bucket": "venta",
    "close_en_senal": 372.22,
    "ret_5d": 8.6,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 8.49,
+   "ret_20d": 4.84
   },
   {
    "asset": "TSLA",
@@ -8688,8 +10272,8 @@
    "bucket": "venta",
    "close_en_senal": 391.62,
    "ret_5d": 2.09,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -8.53,
+   "ret_20d": 5.65
   },
   {
    "asset": "TSLA",
@@ -8698,8 +10282,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 404.22,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -0.1,
+   "ret_10d": -11.38,
    "ret_20d": null
   },
   {
@@ -8709,6 +10293,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 399.81,
+   "ret_5d": -3.66,
+   "ret_10d": -5.01,
+   "ret_20d": null
+  },
+  {
+   "asset": "TSLA",
+   "date": "2026-11-04",
+   "score": 35,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 385.19,
+   "ret_5d": -1.4,
+   "ret_10d": -1.31,
+   "ret_20d": null
+  },
+  {
+   "asset": "TSLA",
+   "date": "2026-11-06",
+   "score": 35,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 358.22,
+   "ret_5d": 10.95,
+   "ret_10d": 15.5,
+   "ret_20d": null
+  },
+  {
+   "asset": "TSLA",
+   "date": "2026-11-12",
+   "score": 35,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 397.45,
+   "ret_5d": 4.1,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "TSLA",
+   "date": "2026-11-13",
+   "score": 35,
+   "signal": "Caution",
+   "bucket": "venta",
+   "close_en_senal": 390.22,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -8887,7 +10515,7 @@
    "close_en_senal": 200.32,
    "ret_5d": 2.48,
    "ret_10d": 1.68,
-   "ret_20d": null
+   "ret_20d": -4.1
   },
   {
    "asset": "TTWO",
@@ -8898,7 +10526,7 @@
    "close_en_senal": 201.23,
    "ret_5d": 1.83,
    "ret_10d": 1.22,
-   "ret_20d": null
+   "ret_20d": -3.1
   },
   {
    "asset": "TTWO",
@@ -8909,7 +10537,7 @@
    "close_en_senal": 205.28,
    "ret_5d": 0.43,
    "ret_10d": -0.94,
-   "ret_20d": null
+   "ret_20d": 4.67
   },
   {
    "asset": "TTWO",
@@ -8920,7 +10548,7 @@
    "close_en_senal": 204.92,
    "ret_5d": -0.6,
    "ret_10d": -5.63,
-   "ret_20d": null
+   "ret_20d": 1.21
   },
   {
    "asset": "TTWO",
@@ -8931,7 +10559,7 @@
    "close_en_senal": 206.16,
    "ret_5d": -1.36,
    "ret_10d": -7.76,
-   "ret_20d": null
+   "ret_20d": 10.08
   },
   {
    "asset": "TTWO",
@@ -8941,8 +10569,8 @@
    "bucket": "venta",
    "close_en_senal": 203.69,
    "ret_5d": -4.12,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": -5.69,
+   "ret_20d": 11.85
   },
   {
    "asset": "TTWO",
@@ -8952,8 +10580,8 @@
    "bucket": "venta",
    "close_en_senal": 203.35,
    "ret_5d": -6.48,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 5.67,
+   "ret_20d": 16.85
   },
   {
    "asset": "TTWO",
@@ -8962,8 +10590,8 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 195.29,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": -1.63,
+   "ret_10d": 10.03,
    "ret_20d": null
   },
   {
@@ -8973,6 +10601,50 @@
    "signal": "Caution",
    "bucket": "venta",
    "close_en_senal": 190.17,
+   "ret_5d": 9.85,
+   "ret_10d": 18.13,
+   "ret_20d": null
+  },
+  {
+   "asset": "TTWO",
+   "date": "2026-11-04",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 208.9,
+   "ret_5d": 7.53,
+   "ret_10d": 8.83,
+   "ret_20d": null
+  },
+  {
+   "asset": "TTWO",
+   "date": "2026-11-06",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 214.87,
+   "ret_5d": 5.62,
+   "ret_10d": 10.58,
+   "ret_20d": null
+  },
+  {
+   "asset": "TTWO",
+   "date": "2026-11-12",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 226.95,
+   "ret_5d": 4.7,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "TTWO",
+   "date": "2026-11-13",
+   "score": 56,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 227.82,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
@@ -9008,7 +10680,7 @@
    "close_en_senal": 71.32,
    "ret_5d": -1.36,
    "ret_10d": -6.48,
-   "ret_20d": null
+   "ret_20d": -6.46
   },
   {
    "asset": "UBER",
@@ -9019,7 +10691,7 @@
    "close_en_senal": 69.29,
    "ret_5d": 0.97,
    "ret_10d": -3.74,
-   "ret_20d": null
+   "ret_20d": -3.88
   },
   {
    "asset": "UBER",
@@ -9030,7 +10702,7 @@
    "close_en_senal": 70.35,
    "ret_5d": -3.88,
    "ret_10d": -6.0,
-   "ret_20d": null
+   "ret_20d": -2.5
   },
   {
    "asset": "UBER",
@@ -9041,7 +10713,7 @@
    "close_en_senal": 69.96,
    "ret_5d": -4.66,
    "ret_10d": -6.03,
-   "ret_20d": null
+   "ret_20d": 1.73
   },
   {
    "asset": "UBER",
@@ -9052,7 +10724,7 @@
    "close_en_senal": 67.62,
    "ret_5d": -2.2,
    "ret_10d": -3.5,
-   "ret_20d": null
+   "ret_20d": 2.22
   },
   {
    "asset": "UBER",
@@ -9062,8 +10734,8 @@
    "bucket": "neutral",
    "close_en_senal": 66.7,
    "ret_5d": -2.14,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 0.01,
+   "ret_20d": 4.48
   },
   {
    "asset": "UBER",
@@ -9073,8 +10745,8 @@
    "bucket": "neutral",
    "close_en_senal": 66.13,
    "ret_5d": -1.33,
-   "ret_10d": null,
-   "ret_20d": null
+   "ret_10d": 3.72,
+   "ret_20d": -0.44
   },
   {
    "asset": "UBER",
@@ -9083,8 +10755,8 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 65.27,
-   "ret_5d": null,
-   "ret_10d": null,
+   "ret_5d": 2.21,
+   "ret_10d": 5.09,
    "ret_20d": null
   },
   {
@@ -9094,6 +10766,50 @@
    "signal": "Hold",
    "bucket": "neutral",
    "close_en_senal": 65.25,
+   "ret_5d": 7.08,
+   "ret_10d": 7.36,
+   "ret_20d": null
+  },
+  {
+   "asset": "UBER",
+   "date": "2026-11-04",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 69.87,
+   "ret_5d": 0.26,
+   "ret_10d": -5.04,
+   "ret_20d": null
+  },
+  {
+   "asset": "UBER",
+   "date": "2026-11-06",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 68.59,
+   "ret_5d": 0.77,
+   "ret_10d": -4.01,
+   "ret_20d": null
+  },
+  {
+   "asset": "UBER",
+   "date": "2026-11-12",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 69.12,
+   "ret_5d": -4.75,
+   "ret_10d": null,
+   "ret_20d": null
+  },
+  {
+   "asset": "UBER",
+   "date": "2026-11-13",
+   "score": 59,
+   "signal": "Hold",
+   "bucket": "neutral",
+   "close_en_senal": 69.69,
    "ret_5d": null,
    "ret_10d": null,
    "ret_20d": null
