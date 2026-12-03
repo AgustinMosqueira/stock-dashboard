@@ -4,219 +4,210 @@
   "statsList": [
     [
       "Precio",
-      "$70,192.14 (12-nov-2026, TradingView/technical); dato más fresco reportado públicamente: ~$67,568–$69,556 intradía el 13-nov-2026, caída de ~5% en 24h, cierre más bajo en 3 meses (Fortune, Rio Times, KuCoin News, 13-nov-2026)"
+      "$59,203 (2-dic-2026); desplome adicional a mínimo intradía ~$50,900 el 3-dic-2026 por shock de criptografía post-cuántica (ver resumen)"
     ],
     [
       "Rango 52 sem.",
-      "$57,747.77 (1-jul-2026) – $126,020.77 ATH (6-oct-2025)"
+      "~$50,900 (3-dic-2026, nuevo mínimo desde ago-2024) – $126,020.77 ATH (6-oct-2025)"
     ],
     [
       "Market cap",
-      "$1.49 billones (CoinMarketCap, 11-nov-2026); con la caída del 13-nov probablemente bajo $1.40 billones (no confirmado con cifra exacta)"
+      "~$1.06-1.08 billones BTC (3-dic-2026, post-shock), bajando desde ~$1.19 billones el 2-dic (Modern Diplomacy, Incrypted, Finbold, 3-dic-2026)"
     ],
     [
       "Dominancia BTC",
-      "~59.7% (CoinMarketCap, 13-nov-2026), en baja desde ~60.8% (11-nov); dispersión entre fuentes 56.6%-61% según metodología"
+      "~57.6%-58.5% (3-dic-2026), en baja desde ~60.6% (12-nov); dispersión entre agregadores"
     ],
     [
       "Flujos ETF spot",
-      "-$47.7M neto (agregadores vía Farside, 12-nov-2026); 5ª-6ª sesión consecutiva de salidas, racha acumulada ~-$1,440M; IBIT acumula >$2,000M en salidas en 9 sesiones (Cointelegraph, 11-nov-2026)"
+      "Noviembre cerró con -$5.8 a -$6.2 mil millones netos (peor mes desde ene-2024); diciembre abrió negativo (-$314M, 1-dic) y giró a +$190-221M (2-dic), primer día positivo tras 9-10 sesiones de salidas (Farside Investors, TokenPost, CryptoSlate)"
     ],
     [
       "Próximo evento",
-      "Ajuste de dificultad de minería BTC ya ocurrió (bloque 975,744, ~01:40 UTC 13-nov-2026); ver resultados de eventos"
+      "Reunión FOMC 9-dic-2026 (decisión de tasas), con dato de empleo EE.UU. el 4-dic como antesala clave"
     ],
     [
       "Técnico (auto)",
-      "RSI 27.6 · MACD -2372.93 / señal -1784.13 (TradingView, 12-nov-2026)"
+      "RSI 27.6 · MACD -3678.92 / señal -4099.10 (TradingView, 2-dic-2026)"
     ]
   ],
   "events": [
     {
-      "date": "2026-11-30",
-      "label": "Vencimiento de notas convertibles de Trump Media",
+      "date": "2026-12-04",
+      "label": "Reporte de empleo de EE.UU. (jobs report)",
       "kind": "macro",
-      "info": "Desde el 30-nov, tenedores de $1,000M en notas convertibles 0% (vencimiento formal 2028) pueden ejercer cláusula 'put' exigiendo recompra en efectivo. Trump Media transfirió ~4,259 BTC (~$344M) a Crypto.com el 5-nov, monto que coincide con el colateral pignorado (4,260.73 BTC) de 73% de sus 15,649 BTC comprometidos en programa de opciones con rehipotecación (10-Q, 24/7 Wall St., Parameter, 9-13-nov-2026)."
-    },
-    {
-      "date": "2026-11-30",
-      "label": "Exclusión de Strategy (MSTR) de índices MSCI entra en vigor",
-      "kind": "corporate",
-      "info": "MSCI confirmó formalmente el 11-nov-2026 el retiro de Strategy (y Metaplanet) de sus índices globales al cierre del 30-nov bajo la regla de 'empresas no operativas'. MSTR cayó entre -2.6% y -6.8% tras la confirmación. JPMorgan estima $2,800M en venta pasiva forzada (hasta $8,800M si otros proveedores de índices siguen el criterio) (The Block, Yahoo Finance, Benzinga, 11-nov-2026)."
-    },
-    {
-      "date": "2026-11-19",
-      "label": "Debut en Nasdaq de la IPO de Anthropic",
-      "kind": "macro",
-      "info": "Oferta de ~$64,400M, la segunda IPO más grande de la historia; se cita como posible drenaje de liquidez de mercados de riesgo (incluido cripto), con paralelismo a la corrección previa a la IPO de SpaceX en 2024 (CoinDesk, 13-nov-2026)."
+      "info": "Dato de empleo considerado clave como antesala del FOMC del 9-dic; el mercado vigila si refuerza o modera la probabilidad de un alza de tasas (TokenPost, Benzinga, dic-2026)."
     },
     {
       "date": "2026-12-09",
       "label": "Reunión del FOMC (decisión de tasas)",
       "kind": "macro",
       "time": "16:00",
-      "info": "Fed funds actual 3.75%-4.00%. Probabilidad de subida de 25pb subió fuerte a 88.8%-93% (CME FedWatch, centralbank.watch, Polymarket, Kalshi, 13-nov-2026), frente a ~65-72% la semana previa, tras CPI de octubre sobre pronóstico (+0.4% general, +0.3% núcleo, 10-nov), PPI en máximo de 4 años y payrolls de octubre/noviembre muy por encima de lo esperado."
+      "info": "Probabilidad de ALZA de 25pb se mantiene elevada (~88.5%-96%, con ~10-15% adicional asignado a alza de 50pb), prácticamente sin probabilidad de recorte, según snapshots de CME FedWatch entre el 27-nov y el 2-dic. El shock cripto del 2-3 dic no alteró de forma clara esta probabilidad hawkish (agregadores diversos, 30-nov a 3-dic-2026)."
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Propuesta de firmas resistentes a cuántica para Bitcoin Core",
+      "kind": "corporate",
+      "info": "Desarrolladores de Bitcoin Core (incl. Jonas Nick) anunciaron planes de propuesta técnica (relacionada a BIP-360/361) antes de enero de 2027, en respuesta al debate sobre criptografía post-cuántica desatado por un paper de Anthropic y el advisory de la NSA (Bitcoin Magazine, Cryptonews.net, 3-dic-2026)."
     }
   ],
   "sections": {
-    "resumen": "BTC se desplomó a mínimos intradía de $67,568 el 13-nov-2026 (KuCoin), cerrando el viernes en $69,556 (-2.5%, Rio Times), sexta semana consecutiva en rojo (-11% en noviembre). El Fear & Greed Index cayó a 13 (Miedo Extremo), el nivel más bajo en 4 meses, mientras las salidas de ETFs spot acumulan ~-$1,930M en el mes e IBIT suma 9 sesiones negativas. La probabilidad de un alza de tasas de la Fed en diciembre subió a ~90% tras datos de inflación y empleo sobre lo esperado. HECHO: precio, flujos y sentimiento (múltiples fuentes, 13-nov-2026). LECTURA: capitulación acelerada sin ruptura de red, pero con catalizadores macro y corporativos adversos convergiendo en noviembre.",
-    "fundamental": "- Oferta fija 21M BTC y emisión post-halving intactas; el ajuste de dificultad de minería del 13-nov ya ocurrió (bloque 975,744) con hashrate ~899-938 EH/s, aunque no hay cifra oficial confirmada del porcentaje real de ajuste (CoinWarz, TokenPost, 13-nov-2026).\n- Strategy mantiene ~850,364 BTC (costo promedio $75,456), última compra confirmada 1,036 BTC (~$81.9M) entre 2-8 nov; sin compras nuevas reportadas después del 9-nov (The Block, TIKR).\n- Exclusión de Strategy de índices MSCI confirmada formalmente el 11-nov, efectiva 30-nov, con hasta $2,800M-$8,800M en venta pasiva estimada (JPMorgan, vía The Block, Benzinga, 11-nov-2026).\n- Trump Media confirmó en 10-Q (9-nov) 15,649 BTC en balance, 73% rehipotecable; movió BTC equivalente al colateral exacto hacia Crypto.com el 5-nov, señal de preparación ante posible ejecución de 'put' de notas el 30-nov.\n- LECTURA: la red opera con normalidad, pero el estrés de tesorerías corporativas (Strategy/MSCI, Trump Media) y salidas de fondos de inversión cripto (-$1,280M en una semana, la mayor desde junio) añaden presión de venta no ligada al protocolo.",
-    "valuacion": "- Precio intradía 13-nov ($67,568-$69,556) ampliamente por debajo de SMA200 ($73,047) y de referencia de ayer ($70,192), ampliando el drawdown desde el ATH a ~45-46%.\n- STH price-to-cost ratio ≈0.90 (precio spot ~$68,000 vs. costo realizado STH ~$75,429): quinto día consecutivo de pérdida no realizada para holders de corto plazo, deterioro desde el break-even (~1.0) del 9-nov (TokenPost, Phemex, 13-nov-2026).\n- MVRV Z-Score general en 0.54, bajando 0.13 en la semana, zona de valuación comprimida históricamente asociada a fases tardías de corrección de ciclo.\n- Dominancia BTC ~59.7%, en retroceso desde ~60.8% (11-nov), sugiere que la corrección ya no es exclusivamente altcoin-favorable a BTC como refugio relativo.\n- LECTURA: valuación en descuento de ciclo más profundo que el reportado ayer, sin señal de piso técnico confirmado; STH en pérdida es zona de riesgo de capitulación adicional si no se estabiliza.",
-    "tecnico": "- Los indicadores de referencia (RSI 27.6, MACD -2372.93 bajo señal -1784.13, SMA200 $73,047) son del cierre del 12-nov; el precio ya rompió por debajo de SMA200 en la sesión del 13-nov según datos de mercado, lo que de confirmarse técnicamente abriría a extensión bajista.\n- Liquidaciones de posiciones apalancadas por >$1,470-1,600M en 24h (CoinGlass vía The Block, KuCoin, 13-nov-2026), señal de estrés de mercado agudo, no de agotamiento de tendencia aún.\n- Volatilidad 30d de 34.1% y Sharpe/Sortino muy negativos (-2.43/-2.17) de ayer probablemente se mantienen o empeoran dado el nuevo tramo bajista.\n- Mínimo intradía de $67,568 es el más bajo desde el 19 de agosto de 2026 (KuCoin News), marcando un nuevo mínimo de varios meses no reflejado aún en el rango de 52 semanas de referencia.\n- LECTURA: ruptura de SMA200 combinada con liquidaciones masivas es un evento técnico relevante (posible cambio de carácter hacia capitulación más profunda), pendiente de confirmación en el próximo ciclo de cálculo técnico.",
-    "catalizadores": "**Catalizadores:**\n- Resolución ordenada del vencimiento/put de notas de Trump Media (30-nov) sin venta forzada de BTC eliminaría un overhang de oferta relevante.\n- Estabilización de flujos ETF en positivo tras 5-9 sesiones de salidas reactivaría demanda institucional marginal.\n- Sorpresa dovish en datos de empleo/inflación antes del FOMC del 9-dic podría revertir la repreciación hacia un alza de tasas.\n- Absorción sin disrupción de la liquidez drenada por la IPO de Anthropic (19-nov, ~$64,400M) permitiría flujo de capital de vuelta a activos de riesgo tras el evento.\n\n**Riesgos (por materialidad):**\n- FOMC (9-dic-2026): probabilidad de alza de tasas subió a ~90% (CME FedWatch, Polymarket, Kalshi, 13-nov-2026) tras CPI/PPI/payrolls sobre lo esperado, escenario restrictivo reforzado.\n- Exclusión de Strategy del MSCI (30-nov): confirmada formalmente el 11-nov, hasta $8,800M en venta pasiva si otros proveedores de índices siguen el criterio.\n- Vencimiento/put de notas Trump Media ($1,000M, 30-nov): riesgo de venta forzada de BTC pignorado si no refinancia o paga en efectivo.\n- Salidas de fondos de inversión cripto (-$1,280M en la semana, la mayor desde junio-2026) y liquidaciones apalancadas (>$1,470M en 24h, 13-nov) amplifican la presión de venta de corto plazo.",
-    "sentimiento": "- Fear & Greed Index cayó a 13 (Miedo Extremo) el 13-nov-2026, el nivel más bajo en ~4 meses, acelerando la caída desde 28 (9-12 nov) y 25 (mínimo previo, 7-nov) (alternative.me vía TokenPost, CoinBird, 13-nov-2026).\n- Más de 100 ballenas vendieron mientras BTC caía -3.78% a $67,982 el 13-nov; en la semana 4-11 nov se vendieron ~34,000 BTC (~$2,600M) por grandes holders mientras el precio bajaba de $79,000 a <$73,000 (KuCoin News).\n- $1,620M transferidos a Coinbase Institutional/Kraken en 3 horas el 12-nov (TokenPost), señal de posible preparación de venta institucional u OTC.\n- Señal mixta por cohortes: billeteras de 100-10,000 BTC acumulando, mientras cohortes >10,000 BTC y <1 BTC reducen exposición (Glassnode, referencia 11-nov, no verificado de forma independiente).\n- LECTURA contraria: miedo extremo (13) es un nivel históricamente asociado a suelos de ciclo, pero la velocidad de la caída reciente (de 28 a 13 en días) y las ventas de ballenas simultáneas sugieren que el mercado aún no ha encontrado comprador marginal estable; la lectura contraria es más débil que ayer por la persistencia de distribución de grandes holders.\n\n**Flujos de capital: ETFs, institucionales y ballenas**\n\n| Fecha | Flujo neto | Detalle |\n|---|---|---|\n| 06-nov-2026 | -$411.9M | BlackRock IBIT lideró la salida (NewsBTC) |\n| 09-nov-2026 | -$201.0M | IBIT -$213.2M; MSBT de Morgan Stanley +$22.1M (Farside, TokenPost) |\n| 10-nov-2026 | -$95.0M | 4ª sesión consecutiva de salidas (Farside Investors) |\n| 11-nov-2026 | -$299.8M | 5ª sesión negativa consecutiva (racha -$1,440M); IBIT -$269.7M (~90% del total), GBTC -$39.1M (NewsBTC, FinanceFeeds) |\n| 12-nov-2026 | -$47.7M | BITB lideró con -$26.4M; MSBT fue el único ETF en positivo (+$3.3M) (Cointelegraph, FinScans) |\n| 13-nov-2026 | No disponible | Flujos se publican con ~1 día de rezago; dato aún no reportado al momento de este informe |\n\nFlujos institucionales: Strategy mantiene ~850,364 BTC (costo promedio ~$75,456/BTC, ~$64,160M invertidos), con última compra confirmada de 1,036 BTC (~$81.9M) entre el 2 y 8 de noviembre, financiada vía venta de acciones MSTR; no se reportan compras nuevas después del 9-nov. Su exclusión de los índices MSCI, confirmada formalmente el 11-nov y efectiva el 30-nov, generó caídas de -2.6% a -6.8% en MSTR y una estimación de JPMorgan de $2,800M-$8,800M en venta pasiva forzada. Trump Media reportó en su 10-Q (9-nov) 15,649 BTC en balance, con 73% (11,385 BTC) rehipotecable, y transfirió el equivalente exacto del colateral pignorado (~4,259 BTC, ~$344M) a Crypto.com el 5-nov, de cara al vencimiento/put de notas por $1,000M el 30-nov. Ballenas on-chain: distribución más amplia que ayer, con >100 ballenas vendiendo el 13-nov, ~34,000 BTC (~$2,600M) vendidos por grandes holders en la semana 4-11 nov, y $1,620M movidos a exchanges institucionales (Coinbase/Kraken) en 3 horas el 12-nov; patrón de distribución táctica más marcado que el de acumulación oportunista observado la semana anterior.",
-    "conclusion": "BTC profundizó su corrección, con mínimos intradía de $67,568 el 13-nov, Fear & Greed en Miedo Extremo (13) y flujos de ETF negativos por 5-6 sesiones consecutivas. A diferencia de ayer, la lectura contraria de sentimiento se debilita porque coincide con ventas activas de ballenas (~34,000 BTC en la semana) y una probabilidad de alza de tasas de la Fed que subió a ~90%. Los catalizadores de fin de noviembre (notas Trump Media, exclusión MSCI de Strategy) y la IPO de Anthropic (19-nov) mantienen el riesgo de volatilidad adicional. Confianza media-baja: la tesis de suelo de ciclo pierde fuerza hasta que se detenga la distribución de grandes holders y se recupere SMA200."
+    "resumen": "BTC sufrió un shock adicional el 2-3 dic: tras estabilizarse cerca de $59,000-$61,000 (fin nov), cayó a un mínimo de ~$50,900 (-11% a -15% en 24h, el menor nivel desde agosto 2024) por pánico de mercado tras un advisory de la NSA sobre criptografía post-cuántica, ligado a un paper teórico de Anthropic sin ataque práctico demostrado (CoinDesk, CNBC, Reuters, 2-3-dic-2026). Hubo rebote parcial a $53,000-$59,000 según la fuente/hora. Liquidaciones de $1.8-3.6 mil millones en 24h. HECHO: precio y liquidaciones (múltiples fuentes, 3-dic-2026). LECTURA: sobrerreacción de mercado sobre una amenaza no confirmada, que se suma a la corrección de ciclo ya en curso.",
+    "fundamental": "- Oferta fija 21M BTC intacta; hashrate ~966-1,060 EH/s (dispersión entre agregadores), red operando con normalidad técnica tras el shock (Coinwarz, CryptoHall24, 3-dic-2026).\n- Strategy (MSTR) siguió comprando sin pausa: +1,195 BTC (~$71.5M) entre 23-29 nov; holdings totales ~852,500 BTC al 29-nov-2026 (StockTitan/SEC 8-K).\n- Exclusión de Strategy/Metaplanet de índices MSCI se concretó el 30-nov según lo previsto; contraintuitivamente MSTR subió +8.2% a +9.3% el 1-dic al disiparse la presión de venta pasiva ya descontada (TradingView, Benzinga, 1-dic-2026).\n- Trump Media saldó su totalidad de notas convertibles ($883.5M) el 30-nov sin vender masivamente su BTC pignorado: se refinanció con un nuevo préstamo de $450M garantizado con sus tenencias de Bitcoin (CoinMarketCap Academy, FinanceFeeds, 30-nov/1-dic-2026).\n- Bitcoin Core anunció plan de propuesta de firmas post-cuánticas (BIP-360/361) antes de enero 2027, respuesta técnica al debate de criptografía post-cuántica (Bitcoin Magazine, 3-dic-2026).\n- LECTURA: fundamentos de red y tesorerías corporativas se resolvieron sin eventos catastróficos (DJT y MSCI); el riesgo dominante de esta semana es un shock narrativo externo (post-cuántica), no un deterioro del protocolo.",
+    "valuacion": "- MVRV Z-Score en ~0.21 (3-dic, pre-shock de la tarde), nivel bajo históricamente asociado a fases de capitulación/fondo de ciclo (MacroMicro, 3-dic-2026); probablemente bajó más tras la caída a ~$50,900.\n- STH cost basis (realized price, holders <155 días) ~$71,285-$71,952 vs. precio spot ~$51,000-$59,000: la amplia mayoría de compradores recientes está en pérdida no realizada significativa (OKX/Glassnode agregado, ChartInspect, 2-3-dic-2026).\n- Precio spot convergió con el realized price global (~$52,800-$52,900) alrededor del 3-dic, evento históricamente raro visto antes solo en marzo 2023 (CryptoBriefing, agregador on-chain).\n- Dominancia BTC ~57.6%-58.5%, en retroceso desde ~60.6% (12-nov), y mínimo mensual de noviembre en $55,111-$55,149 (21-nov), el nivel más bajo desde sept-2024 antes del shock del 2-3 dic.\n- LECTURA: valuación en descuento de ciclo profundo, con señales on-chain (MVRV, STH en pérdida, convergencia con realized price) consistentes con fase de fondo, aunque sin confirmación de piso definitivo tras el shock narrativo reciente.",
+    "tecnico": "- RSI 27.6 y MACD -3678.92 bajo señal -4099.10 (TradingView, 2-dic-2026, insumo preservado) ya reflejaban sobreventa severa antes del shock del 2-3 dic, que probablemente extendió el deterioro técnico.\n- Precio muy por debajo de SMA200 ($71,309.6) y SMA50 ($71,923), con pct_vs_sma200 de -16.98% al cierre del 2-dic; la caída post-shock amplía ese drawdown de forma significativa.\n- Volatilidad 30d de 45.88% y Sharpe/Sortino muy negativos (-2.15/-1.81) ya señalaban estrés agudo antes del evento del 2-3 dic, que incluyó liquidaciones de $1.8-3.6 mil millones en 24h (CoinGlass, The Block, 3-dic-2026).\n- Noviembre cerró con la peor performance mensual desde 2018-2022 según la fuente (-23.1% a -23.2%), y el mínimo intermedio del mes ($55,111, 21-nov) ya anticipaba fragilidad técnica antes del nuevo mínimo de ~$50,900 del 3-dic.\n- LECTURA: estructura técnica bajista confirmada y extendida; el insumo técnico interno (RSI 27.6, 2-dic) subestima el deterioro adicional del shock del 3-dic, pendiente de actualización en el próximo ciclo de cálculo.",
+    "catalizadores": "**Catalizadores:**\n- Confirmación pública de que no hay ataque práctico de computación cuántica contra la criptografía de Bitcoin (consenso ya mayoritario entre Binance, Coinbase, OKX, Aave) podría revertir rápido el pánico narrativo.\n- Retorno sostenido de flujos ETF a terreno positivo (ya iniciado el 2-dic con +$190-221M tras 9-10 sesiones negativas) reactivaría demanda institucional.\n- Dato de empleo de EE.UU. (4-dic) y FOMC (9-dic) menos hawkish de lo descontado (~90%+ probabilidad de alza) podría aliviar presión de tasas.\n- Avance verificable de propuestas de resistencia cuántica en Bitcoin Core (BIP-360/361, meta enero 2027) reduciría la prima de incertidumbre regulatoria/técnica.\n\n**Riesgos (por materialidad):**\n- Shock narrativo de criptografía post-cuántica (2-3 dic): aunque sin ataque práctico demostrado, generó -11% a -15% en 24h y liquidaciones de $1.8-3.6 mil millones; riesgo de reedición si surge nueva información ambigua.\n- FOMC (9-dic-2026): probabilidad de alza de tasas se mantiene en ~88.5%-96%, escenario restrictivo que se suma a la fragilidad de sentimiento.\n- STH en pérdida profunda (cost basis ~$71,500 vs. spot ~$51,000-$59,000) eleva riesgo de capitulación adicional si no hay estabilización rápida.\n- Persistencia de distribución de ballenas/grandes holders (>15,500 BTC a exchanges en la semana del 3-dic) sugiere que el comprador marginal estable aún no aparece con fuerza.",
+    "sentimiento": "- Fear & Greed Index en Miedo Extremo persistente, con lecturas dispersas entre 7-13 según agregador tras el shock del 2-3 dic, y una lectura posterior (17:10 UTC, 3-dic) mostrando 34 (\"Fear\"), sugiriendo inicio de recuperación del sentimiento (TokenPost, Cryptonews.net, cfgi.io, 3-dic-2026).\n- Reacciones institucionales mayoritariamente calman la narrativa: Binance (co-CEO Yi He), Coinbase y OKX coinciden en que no hay amenaza cuántica inminente; Michael Saylor (Strategy) afirmó no haber amenaza probada contra Bitcoin (Bitcoin Magazine, CryptoTimes, 3-dic-2026).\n- Coinbase (CEO Brian Armstrong) declaró \"Code Red\" interno para acelerar protecciones post-cuánticas con meta a un año, gesto que combina cautela genuina con tranquilidad de mediano plazo.\n- Señales on-chain mixtas: Glassnode reportó +85,000 BTC en \"direcciones de acumulación\" en 30 días (mayor entrada mensual desde dic-2022), pero un reporte posterior aclaró que gran parte fue reorganización interna de wallets de exchanges (\"housekeeping\"), no acumulación neta real.\n- LECTURA contraria: Miedo Extremo tras un shock narrativo sin daño estructural confirmado es, en principio, zona de oportunidad contraria clásica, pero la persistencia de distribución neta de ballenas en los días más recientes (no acumulación) debilita la convicción de que el mercado ya encontró comprador marginal estable.\n\n**Flujos de capital: ETFs, institucionales y ballenas**\n\n| Fecha | Flujo neto | Detalle |\n|---|---|---|\n| 24-nov-2026 | -$231.4M | IBIT -$175.3M; FBTC -$44.0M; BITB -$10.3M; ARKB -$15.8M (Farside/KuCoin) |\n| 25-nov-2026 | -$453.0M | IBIT -$329.7M; GBTC -$13.9M; BTC(Grayscale mini) -$60.1M (Farside) |\n| 26-nov-2026 | $0 | Mercados de EE.UU. cerrados por Thanksgiving |\n| 27-nov-2026 | -$389M | IBIT -$327.2M; FBTC -$20.8M (Cryptobriefing/TokenPost) |\n| 30-nov-2026 | -$423.5M | IBIT ~-$410M, racha de salidas hasta cierre de noviembre (Farside vía CeoEconomy) |\n| 1-dic-2026 | -$314.4M | IBIT y FBTC levemente positivos (+$21M c/u); GBTC +$41.9M; neto negativo dominado por otros vehículos (TokenPost) |\n| 2-dic-2026 | +$190.2M | Primer día de entradas netas tras 9-10 sesiones de salidas; IBIT +$221.5M (Farside/CryptoSlate) |\n\nNoviembre cerró con -$5.8 a -$6.2 mil millones en salidas netas de ETFs spot, el peor mes desde el lanzamiento (ene-2024), superando el récord previo de -$4.51 mil millones (jun-2026); IBIT representó 83%-87% de las salidas totales (Invezz, CryptoPolitan, CryptoSlate, 1-2-dic-2026). Strategy (MSTR) no pausó compras pese al estrés: +1,195 BTC (~$71.5M) entre 23-29 nov, llevando sus holdings a ~852,500 BTC (costo acumulado ~$64.3 mil millones, StockTitan/SEC 8-K). Ballenas on-chain: señal dominante de distribución reciente —~8,407 BTC a exchanges desde el 16-nov, y >15,500 BTC (~$902M) adicionales a Coinbase/Kraken/Binance/FalconX en la semana del 3-dic (Whale-Alert.io, TokenPost, crypto.news); el balance de exchanges subió ~20,505 BTC (~$1.2 mil millones) en el mismo período, reforzando la lectura de venta táctica más que acumulación.",
+    "conclusion": "BTC sufrió un shock adicional el 2-3 dic (NSA/post-cuántica, sin ataque práctico confirmado) que lo llevó a un mínimo de ~$50,900, el nivel más bajo desde agosto 2024, con liquidaciones de hasta $3.6 mil millones. Los eventos corporativos de fin de noviembre (DJT, MSCI/Strategy) se resolvieron sin daño estructural y hasta impulsaron a MSTR al alza. Strategy sigue comprando BTC sin pausa. El consenso institucional (Binance, Coinbase, OKX, Saylor) descarta amenaza cuántica inminente, pero la distribución neta de ballenas y el FOMC hawkish del 9-dic mantienen el riesgo de volatilidad. Confianza media-baja hasta confirmar que el shock narrativo no se repite y el comprador marginal reaparece."
   },
   "scores": {
     "tecnica": {
-      "score": 32,
-      "just": "La ruptura por debajo de SMA200 y nuevo mínimo de varios meses ($67,568) extiende la estructura bajista sin señal de divergencia alcista nueva; RSI de referencia (27.6) ya estaba en sobreventa pero el deterioro posterior sugiere continuación, no cambio de carácter confirmado todavía."
+      "score": 24,
+      "just": "El insumo técnico interno (RSI 27.6, MACD muy negativo, -17% vs SMA200 al 2-dic) ya mostraba sobreventa severa; el shock narrativo del 2-3 dic (-11% a -15% adicional) extiende la ruptura bajista sin confirmación aún de piso técnico, bajando la nota frente al informe anterior (32)."
     },
     "fundamental": {
-      "score": 68,
-      "just": "Red, hashrate y emisión intactos tras el ajuste de dificultad del 13-nov; pero el estrés de tesorerías corporativas (MSCI/Strategy confirmado, Trump Media) y salidas de fondos de inversión se intensificó frente a ayer, bajando levemente la nota por mayor ruido no ligado al protocolo."
+      "score": 70,
+      "just": "Red y hashrate operan con normalidad; los dos eventos de riesgo de tesorería (DJT, MSCI/Strategy) se resolvieron sin venta forzada catastrófica y Strategy siguió comprando BTC, lo que sostiene la nota por encima de la del informe anterior (68) pese al ruido narrativo externo."
     },
     "sentimiento": {
-      "score": 58,
-      "just": "Miedo Extremo (13) es nivel de lectura contraria clásico, pero esta vez coincide con ventas activas de ballenas (~34,000 BTC en la semana) y no con acumulación, lo que debilita la señal contraria respecto a la lectura de ayer (68) de miedo con ballenas comprando."
+      "score": 60,
+      "just": "Miedo Extremo persistente (7-13, con señal de recuperación a 34 en una lectura posterior) es nivel de lectura contraria fuerte, pero la distribución neta reciente de ballenas (no acumulación) y el origen narrativo poco claro del shock moderan la convicción contraria."
     },
     "riesgo": {
-      "score": 48,
-      "just": "Volatilidad y liquidaciones (>$1,470M en 24h) subieron frente a ayer; aunque la red Bitcoin sigue sólida, el riesgo de pérdida de capital de corto plazo aumentó por la ruptura de SMA200 y la convergencia de catalizadores corporativos/macro adversos de fin de noviembre."
+      "score": 42,
+      "just": "Volatilidad, liquidaciones ($1.8-3.6 mil millones en 24h) y el drawdown ampliado elevan el riesgo de pérdida de capital de corto plazo; sin embargo, la red Bitcoin y el protocolo no sufrieron daño estructural confirmado — el riesgo es de volatilidad narrativa, no de ruptura de red."
     },
     "conviccion": {
-      "score": 55,
-      "just": "La asimetría de precio mejora en términos de descuento (nuevo mínimo de varios meses), pero la convicción baja frente a ayer porque la señal de piso (STH-MVRV, sentimiento contrario) se debilitó con ventas activas de ballenas y una Fed más hawkish; horizonte de ciclo sigue siendo la tesis pero con menor confianza de timing."
+      "score": 52,
+      "just": "La asimetría de precio mejora por el nuevo mínimo (~$50,900) y la resolución ordenada de los riesgos corporativos de noviembre, pero la convicción de timing baja frente al informe anterior por el shock narrativo adicional y la persistencia de distribución de ballenas."
     }
   },
   "sources": [
-    "Fortune - Bitcoin price intraday Nov 13 2026 (fortune.com)",
-    "KuCoin News - Bitcoin whale selling, exchange inflows, intraday low Nov 13 2026 (kucoin.com)",
-    "Rio Times - Bitcoin close $69,556 Nov 13 2026 (riotimesonline.com)",
-    "CoinDesk - Bitcoin sixth week of losses, Anthropic IPO liquidity drain (coindesk.com, 13-nov-2026)",
-    "The Block - Bitcoin liquidations, Strategy MSCI coverage (theblock.co, 11-13-nov-2026)",
-    "CoinMarketCap - Bitcoin dominance historical snapshot (coinmarketcap.com/historical/20261113)",
-    "NewsBTC - BTC ETF flows Nov 6 and Nov 11 2026 (newsbtc.com)",
-    "FinanceFeeds - Bitcoin ETF outflow streak (financefeeds.com, 11-nov-2026)",
-    "Cointelegraph - IBIT outflow streak, MSCI Strategy removal confirmed (cointelegraph.com, 11-12-nov-2026)",
-    "FinScans - BTC ETF monthly/yearly net flows (finscans.com, 13-nov-2026)",
-    "CoinWarz - Bitcoin hashrate and difficulty data (coinwarz.com, 13-nov-2026)",
-    "DCForecasts - Bitcoin difficulty adjustment projection (dcforecasts.com, 9-nov-2026)",
-    "TokenPost - STH price-to-cost ratio, hashrate average, Coinbase/Kraken inflows, Fear & Greed (tokenpost.com, 12-13-nov-2026)",
-    "Phemex News - MVRV Z-Score (phemex.com, 13-nov-2026)",
-    "alternative.me - Fear & Greed Index direct fetch (alternative.me, 13-nov-2026)",
-    "CoinBird - Fear & Greed Index tracking (coinbird.io, 13-nov-2026)",
-    "CME FedWatch / centralbank.watch / Polymarket / Kalshi - FOMC December 2026 rate hike odds (13-nov-2026)",
-    "24/7 Wall St - Trump Media pledged Bitcoin, difficulty projection (247wallst.com, 9-13-nov-2026)",
-    "Parameter / Cryptonomist - Trump Media 10-Q Bitcoin holdings (9-nov-2026)",
-    "Yahoo Finance / Benzinga - MSTR reaction to MSCI exclusion (11-nov-2026)",
-    "TIKR - Strategy Bitcoin purchase history and holdings (2-9-nov-2026)",
-    "Caleb & Brown - Crypto investment fund outflows (nov-2026)",
-    "CoinGlass via The Block/KuCoin - Leveraged liquidations data (13-nov-2026)"
+    "CoinDesk - Bitcoin crash post-quantum cryptography scare (coindesk.com, 2-3-dic-2026)",
+    "CNBC / Reuters via Investing.com - NSA post-quantum advisory, Bitcoin market reaction (2-3-dic-2026)",
+    "The Block - Bitcoin liquidations $2B+, market cap drop (theblock.co, 3-dic-2026)",
+    "Bitcoin Magazine - Core developers BIP-360/361 plan, Saylor/Binance/Coinbase reactions (bitcoinmagazine.com, 3-dic-2026)",
+    "Cryptonews.net - Coinbase 'Code Red', Fear & Greed readings (cryptonews.net, 3-dic-2026)",
+    "CryptoTimes - Quantum scare market reaction, analyst views (cryptotimes.io, 3-dic-2026)",
+    "Yahoo Finance / Fortune / Al Jazeera / The Motley Fool - BTC crash coverage (3-dic-2026)",
+    "arXiv 2612.02416 - Anthropic module lattices quantum algorithm paper (30-nov-2026)",
+    "Trail of Bits / PQShield - Technical analysis, no practical attack (nov-dic-2026)",
+    "Modern Diplomacy / Incrypted / Finbold - BTC market cap, dominance post-shock (3-dic-2026)",
+    "Farside Investors - ETF spot flows daily data (24-nov a 2-dic-2026)",
+    "TokenPost / CryptoSlate / Cryptobriefing - ETF flow aggregation and Fear & Greed (nov-dic-2026)",
+    "StockTitan / SEC 8-K filings - Strategy (MSTR) Bitcoin purchases and holdings (23-29-nov-2026)",
+    "TradingView / Benzinga / FinScans - MSTR reaction to MSCI exclusion (1-dic-2026)",
+    "CoinMarketCap Academy / FinanceFeeds - Trump Media convertible notes settlement (30-nov/1-dic-2026)",
+    "MacroMicro / ChartInspect / OKX - MVRV Z-Score, STH cost basis (2-3-dic-2026)",
+    "Whale-Alert.io / crypto.news / Santiment - whale on-chain movements (nov-dic-2026)",
+    "SimpleMining.io / Eurasia Business News - November monthly close, mid-month low Nov 21 (nov-dic-2026)",
+    "CME FedWatch (snapshots via multiple aggregators) - FOMC Dec 9 2026 rate hike odds (27-nov a 3-dic-2026)",
+    "CoinGlass - leveraged liquidations data (3-dic-2026)"
   ],
   "opportunity": {
     "cats": {
       "valuacion_hist": {
-        "score": 76,
-        "just": "Nuevo mínimo de varios meses ($67,568) amplía el descuento desde el ATH a ~46%; STH en pérdida no realizada (ratio ~0.90) y MVRV Z-Score comprimido (0.54) refuerzan la zona de descuento histórico de ciclo, más profunda que la de ayer."
+        "score": 82,
+        "just": "Nuevo mínimo (~$50,900, el más bajo desde ago-2024) amplía el descuento desde el ATH a ~60%; convergencia de precio spot con realized price global (evento raro, visto antes solo en marzo 2023) y MVRV Z-Score comprimido (~0.21) refuerzan zona de descuento histórico profundo."
       },
       "calidad": {
         "score": 85,
-        "just": "Red, hashrate y protocolo operando con normalidad tras el ajuste de dificultad del 13-nov; adopción institucional regulada (ETFs) sigue activa estructuralmente pese a flujos negativos tácticos de corto plazo."
+        "just": "Red, hashrate y protocolo intactos; los riesgos de tesorería corporativa (DJT, MSCI/Strategy) se resolvieron sin daño estructural; consenso institucional (Binance, Coinbase, OKX) descarta amenaza cuántica práctica inmediata."
       },
       "asimetria": {
-        "score": 62,
-        "just": "El mayor descuento de precio mejora la asimetría teórica a 6-18 meses, pero el aumento de volatilidad, liquidaciones y ventas de ballenas eleva el riesgo de ruta hacia el objetivo, moderando la nota frente a ayer."
+        "score": 58,
+        "just": "El mayor descuento de precio mejora la asimetría teórica a 6-18 meses, pero el shock narrativo añade una fuente de volatilidad de ruta nueva y poco predecible (riesgo de repetición si surge información ambigua adicional sobre cuántica)."
       },
       "catalizadores": {
-        "score": 45,
-        "just": "Catalizadores de cierre de noviembre siguen siendo mayormente binarios y bajistas de corto plazo (notas Trump Media, MSCI), ahora sumados a una IPO de Anthropic que drena liquidez y una Fed más hawkish; el catalizador alcista estructural se alejó en el tiempo."
+        "score": 48,
+        "just": "Catalizadores de resolución de riesgos corporativos (DJT, MSCI) ya se concretaron de forma favorable; el catalizador dominante ahora es narrativo-exógeno (post-cuántica) con sesgo bajista de corto plazo, más FOMC hawkish del 9-dic."
       },
       "contrarian": {
-        "score": 62,
-        "just": "Miedo Extremo (13) es señal contraria fuerte en magnitud, pero su valor se reduce porque coincide con ventas activas de ballenas y grandes holders (~34,000 BTC en la semana) en vez de acumulación, a diferencia del patrón más favorable observado ayer."
+        "score": 66,
+        "just": "Miedo Extremo persistente tras un shock sin daño estructural confirmado es señal contraria fuerte en magnitud, pero la distribución neta reciente de ballenas (no acumulación) modera la convicción de que ya hay comprador marginal estable."
       }
     },
     "plan": {
       "recomendacion": "Acumular en zona",
-      "zona_compra": "$64,000-$70,000, con acumulación escalonada condicionada a señales de estabilización (cese de ventas de ballenas, flujos ETF positivos)",
-      "invalidacion": "Pérdida sostenida (cierre semanal) bajo $57,750 (mínimo de 52 semanas) o evidencia de capitulación de mineros por deterioro estructural del hashrate",
+      "zona_compra": "$50,000-$58,000, con acumulación escalonada condicionada a confirmación de que el shock narrativo post-cuántico no revela daño estructural real",
+      "invalidacion": "Pérdida sostenida (cierre semanal) bajo $50,000, o evidencia pública de un ataque práctico de computación cuántica contra la criptografía de Bitcoin",
       "gatillos": [
-        "Cese de la distribución de ballenas/grandes holders (actualmente ~34,000 BTC vendidos en la semana)",
-        "Resolución ordenada del vencimiento/put de notas de Trump Media (30-nov) sin venta forzada masiva de BTC",
-        "Estabilización de flujos de ETF spot en positivo por 3+ sesiones consecutivas",
-        "Absorción sin disrupción de la liquidez drenada por la IPO de Anthropic (19-nov) y señales menos hawkish de la Fed hacia el FOMC del 9-dic"
+        "Confirmación pública y técnica de que no existe ataque práctico de computación cuántica contra Bitcoin (declaraciones de Bitcoin Core, firmas de seguridad)",
+        "Cese de la distribución de ballenas/grandes holders hacia exchanges",
+        "Consolidación de flujos de ETF spot en positivo por 3+ sesiones consecutivas (ya se vio el primer día el 2-dic)",
+        "FOMC del 9-dic con tono menos hawkish de lo descontado (~90%+ probabilidad de alza actual)"
       ],
       "horizonte": "6-18 meses",
-      "tamano": "Posición reducida inicial (2-4% de cartera cripto-expuesta), ampliable solo tras confirmación de gatillos dado el deterioro de corto plazo",
+      "tamano": "Posición reducida inicial (2-4% de cartera cripto-expuesta), ampliable solo tras confirmación de gatillos dado el shock narrativo reciente y la volatilidad elevada",
       "confianza": "media"
     }
   },
   "perfil": "Bitcoin es la red monetaria digital descentralizada más grande y segura, con oferta fija de 21 millones de unidades y emisión decreciente vía halvings cada ~4 años (el más reciente en abril de 2024). Su seguridad depende del hashrate de la red minera, que actúa como barrera económica contra ataques. La demanda institucional se canaliza cada vez más a través de ETFs spot regulados (IBIT, FBTC, GBTC, entre otros) y tesorerías corporativas como Strategy (ex-MicroStrategy) y Strive, que acumulan BTC como reserva de valor en balance. Estructuralmente, la oferta fija y decreciente contrasta con una demanda creciente de inversores institucionales, fondos soberanos y bancos que expanden servicios de custodia, lo que sostiene una tesis de escasez programática. Opera en ciclos de varios años correlacionados con los halvings, alternando fases de euforia, corrección y acumulación, por lo que su valoración debe leerse en el contexto del ciclo vigente, los flujos de ETFs y el entorno de tasas de interés global.",
   "technical": {
-    "price": 70192.14,
-    "change_1d_pct": -1.66,
-    "change_1w_pct": -6.06,
+    "price": 59203.26,
+    "change_1d_pct": -0.68,
+    "change_1w_pct": -1.29,
     "rsi": 27.6,
-    "macd": -2372.9252,
-    "macd_signal": -1784.127,
-    "sma20": 76701.559,
-    "sma50": 80583.8818,
-    "sma200": 73046.4693,
-    "ema12": 74582.2891,
-    "ema26": 76955.2143,
-    "pct_vs_sma20": -8.49,
-    "pct_vs_sma50": -12.9,
-    "pct_vs_sma200": -3.91,
-    "volume_today": 561356476.5237855,
-    "volume_avg20": 10047019363.0,
-    "volume_ratio": 0.06,
-    "volatility_30d": 34.1,
-    "sharpe": -2.43,
-    "sortino": -2.17,
-    "max_drawdown_1y": -28.77,
-    "price_percentile_1y": 31.0,
-    "vs_benchmark_30d_pct": 0.06,
-    "perf_1m_pct": -15.5,
-    "perf_ytd_pct": -19.83
+    "macd": -3678.9225,
+    "macd_signal": -4099.0953,
+    "sma20": 61583.7475,
+    "sma50": 71923.0044,
+    "sma200": 71309.6303,
+    "ema12": 60666.0181,
+    "ema26": 64344.9406,
+    "pct_vs_sma20": -3.87,
+    "pct_vs_sma50": -17.69,
+    "pct_vs_sma200": -16.98,
+    "volume_today": 8529996882.597889,
+    "volume_avg20": 13084320672.0,
+    "volume_ratio": 0.65,
+    "volatility_30d": 45.88,
+    "sharpe": -2.15,
+    "sortino": -1.81,
+    "max_drawdown_1y": -31.58,
+    "price_percentile_1y": 9.5,
+    "vs_benchmark_30d_pct": -2.17,
+    "perf_1m_pct": -24.35,
+    "perf_ytd_pct": -32.38
   },
   "risk": {
-    "volatility_30d": 34.1,
-    "sharpe": -2.43,
-    "sortino": -2.17,
-    "max_drawdown_1y": -28.77,
-    "n_days": 380,
+    "volatility_30d": 45.88,
+    "sharpe": -2.15,
+    "sortino": -1.81,
+    "max_drawdown_1y": -31.58,
+    "n_days": 386,
     "window": 30
   },
   "benchmark": {
     "ticker": "CRYPTOCAP:TOTAL",
     "label": "Cripto total (ciclo)",
-    "relative_performance_30d": 0.06,
-    "relative_performance_ytd": 0.54,
-    "price_percentile_1y": 31.0,
+    "relative_performance_30d": -2.17,
+    "relative_performance_ytd": -1.3,
+    "price_percentile_1y": 9.5,
     "partial": false
   },
   "sourcesMeta": {
     "price": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "rsi_macd": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "smas_volume": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "benchmark": {
       "origin": "TradingView scanner",
       "symbol": "CRYPTOCAP:TOTAL",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "risk_metrics": {
       "origin": "data/history/FX-BTCUSD.json",
-      "n_days": 380
+      "n_days": 386
     }
   },
   "metricChanges": [
@@ -236,8 +227,8 @@
     "senales_techo": []
   },
   "change": {
-    "day": -1.66,
-    "week": -6.06
+    "day": -0.68,
+    "week": -1.29
   },
-  "reportDate": "13 de noviembre de 2026"
+  "reportDate": "3 de diciembre de 2026"
 }

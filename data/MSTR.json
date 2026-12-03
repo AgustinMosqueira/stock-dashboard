@@ -4,207 +4,216 @@
   "statsList": [
     [
       "Precio",
-      "$111.62 (-2,44%, cierre 13-nov-2026, Yahoo Finance/Investing.com)"
+      "$83.97 (2-dic-2026, cierre); desplome adicional a ~$70-74 el 3-dic tras shock cripto por advertencia cuántica de NSA"
     ],
     [
       "Rango 52 sem.",
-      "$81.81 - $239.24 (companiesmarketcap.com, nov-2026)"
+      "$70.20 - $198.40 (nuevo mínimo de 52 sem. marcado el 3-dic-2026, tras romper el previo $81.81)"
     ],
     [
       "Market cap",
-      "~$47,2 mil M (StockAnalysis.com/Yahoo Finance, cierre 13-nov-2026)"
+      "~$36.3 mil M (companiesmarketcap.com, comienzos dic-2026; cayó desde ~$47.2 mil M el 13-nov por la corrección)"
     ],
     [
       "BTC en tesorería",
-      "850.364 BTC, costo prom. $75.456/BTC; sin 8-K nuevo desde el 9-nov-2026 (última compra 1.036 BTC a $79.012 prom., semana 2-8 nov)"
+      "852.500 BTC, costo prom. $75.424/BTC (8-K 30-nov-2026); compra de 1.195 BTC (23-29 nov) a $59.842 prom.; además recompra de $227.1M en preferentes STRC"
     ],
     [
       "mNAV",
-      "~0,82x (descuento, metodología equity/spot con BTC ~$68.000) a ~1,16-1,18x (premium, metodología fully-diluted/mnav.com) — divergencia por fórmula, no por error de dato, 13-nov-2026"
+      "~0.69-0.71x (descuento ~30%, metodología 'basic'/spot, theblock.co y mnav.com, 2-3-dic-2026) vs ~1.00x citado por otras fuentes (near parity/fully-diluted) — persiste la divergencia metodológica ya señalada el 13-nov"
     ],
     [
       "Próx. earnings",
-      "10-feb-2027 (estimado, no confirmado oficialmente; TipRanks/WallStreetZen)"
+      "4/5/10-feb-2027 (estimado, fecha no unificada entre agregadores: TipRanks/Chartmill/WallStreetZen)"
     ],
     [
       "Técnico (auto)",
-      "RSI 33.9 · MACD -6.62 / señal -4.16 (TradingView, 12-nov-2026, sin recálculo desde entonces)"
+      "RSI 33.1 · MACD -14.72 / señal -14.39 (TradingView, 2-dic-2026)"
     ]
   ],
   "events": [
     {
-      "date": "2026-11-17",
-      "label": "Próximo 8-K semanal de compras de BTC (ventana habitual lunes)",
+      "date": "2026-12-11",
+      "label": "Anuncio de revisión trimestral Nasdaq-100 (adiciones/exclusiones)",
       "kind": "corporate",
-      "info": "Sin nuevo 8-K confirmado entre el 10 y 13-nov-2026 (verificado hoy); el último sigue siendo el del 9-nov cubriendo 2-8 nov. Clave para ver si Strategy continúa comprando BTC pese al desplome de BTC bajo $70.000 y el mNAV en terreno mixto/descuento."
+      "info": "Nasdaq no cribea por holdings cripto, solo por tamaño/sector; no hay señal pública de riesgo de exclusión de MSTR, pero la fuerte caída de market cap (de ~$47 a ~$36 mil M) reduce el margen de seguridad frente al corte de elegibilidad."
     },
     {
-      "date": "2026-11-30",
-      "label": "Entrada en vigor exclusión MSCI (MSTR fuera de MSCI USA/World/ACWI)",
+      "date": "2026-12-18",
+      "label": "Rebalanceo efectivo Nasdaq-100",
       "kind": "corporate",
-      "info": "Confirmado 11-nov-2026 y sin cambios nuevos al 13-nov: MSCI excluyó a Strategy del MSCI USA Index (y Metaplanet del MSCI Japan Small Cap). Vigencia al cierre del 30-nov-2026. JPMorgan estima ~$2,8 mil M de salidas pasivas (hasta $8,8 mil M si otros proveedores siguen el mismo criterio). FTSE Russell y S&P aún NO han confirmado seguir el mismo criterio (Coindesk/TheBlock/Invezz, 11-13-nov-2026)."
+      "info": "Fecha de entrada en vigor si hubiera cambios anunciados el 11-dic."
     },
     {
-      "date": "2027-02-10",
+      "date": "2027-02-05",
       "label": "Earnings Q4 2026 (fecha estimada, no confirmada oficialmente)",
       "kind": "earnings",
-      "info": "Fecha más citada por agregadores (TipRanks, WallStreetZen); a confirmar cuando Strategy publique calendario oficial."
+      "info": "Fechas citadas entre el 4 y el 10-feb-2027 según agregador; a confirmar con calendario oficial de Strategy. Clave para ver impacto contable de la caída de BTC bajo $55k en el balance y en el BTC Yield del Q4."
     }
   ],
   "sections": {
-    "resumen": "BTC rompió $70.000 hoy (13-nov), tocando mínimos de 3 meses (~$67.400-$69.300) con liquidaciones de ~$1,3-1,47 mil M en 24h. MSTR cayó -2,44% a $111,62, amplificando el movimiento de BTC como de costumbre (beta >1). No hay 8-K nuevo desde el 9-nov. El mNAV muestra lecturas divergentes según metodología: ~0,82x (descuento, equity/spot) a ~1,16-1,18x (premium, fully-diluted) — la divergencia refleja la ambigüedad de fórmula en un mercado que se mueve muy rápido. MSCI exclusion sigue confirmada para el 30-nov sin que otros proveedores de índices (FTSE/S&P) hayan replicado el criterio aún. Tesis 100% ligada a BTC.",
-    "fundamental": "- HECHO: tesorería sin cambios, 850.364 BTC, costo prom. $75.456; con BTC en ~$68.000 hoy, la posición completa está en pérdida latente no realizada frente al costo promedio (Yahoo Finance/CoinDesk, 13-nov-2026).\n- HECHO: sin 8-K nuevo entre 10 y 13-nov-2026 (verificado hoy); última compra conocida sigue siendo 1.036 BTC a $79.012 (2-8 nov).\n- HECHO: BTC Yield -11,9% Q3 y -3,7% YTD 2026 (dato sin actualización oficial posterior), reflejo de que la emisión de capital ya no acrecienta BTC por acción.\n- HECHO: dividendos diarios aprobados (99,3% accionistas) para STRC/STRF/STRK/STRD, vigentes desde 2-nov (STRC) y 4-ene-2027 (resto); sin noticias nuevas de emisión/recompra el 13-nov.\n- LECTURA: el negocio de software sigue irrelevante frente al balance cripto, ahora bajo mayor presión por la caída de BTC.",
-    "valuacion": "- HECHO: con BTC ~$68.000 y 850.364 BTC, el valor de tesorería (spot) es ~$57,8 mil M vs market cap ~$47,2 mil M → mNAV equity/spot ≈0,82x (descuento) (cálculo propio, 13-nov-2026).\n- HECHO: mnav.com y otras fuentes fully-diluted citan 1,16-1,18x (premium); la brecha metodológica es real y no un error de dato (confirmado por doble verificación, 13-nov-2026).\n- LECTURA: bajo cualquier metodología, el múltiplo se comprimió fuerte desde >3x (nov-2024) y desde 1,12-1,19x hace solo una semana (4-6 nov), evidenciando sensibilidad extrema al precio de BTC.\n- LECTURA: en escenario de descuento (spot), cada emisión de equity vía ATM destruye valor por acción; Strategy debería favorecer deuda/preferentes sobre equity común mientras persista esta zona.",
-    "tecnico": "Sin recálculo formal desde ayer 23:51 (hora Chile), pero el contexto de mercado del 13-nov confirma la misma lectura: caída sincronizada con BTC (-9,23% vs BTC a 30d en los datos técnicos vigentes), sin divergencia idiosincrática — MSTR cayó -2,44% hoy mientras BTC cayó -4% a -7% según el corte horario, consistente con el patrón de amplificación 1,5-2x. RSI 33.9 y MACD -6.62/-4.16 (señal) siguen describiendo tendencia bajista activa, cerca de pero no en sobreventa extrema.",
-    "catalizadores": "**Catalizadores:**\n- BTC estabilizando sobre $70.000-$72.000 revertiría parte de la presión y podría reabrir premium de mNAV en metodología spot.\n- Próximo 8-K semanal (esperado ~17-nov): confirmación de si Strategy sigue comprando BTC en medio del desplome, pausa, o usa deuda en vez de ATM.\n- FTSE Russell y S&P NO replicando el criterio de exclusión de MSCI limitaría el daño de flujo pasivo a lo ya descontado.\n- Recuperación de flujos de ETFs de BTC (salieron $1,44 mil M en 5 sesiones) que arrastre sentimiento de riesgo cripto.\n\n**Riesgos (por materialidad):**\n- BTC extendiendo la caída bajo $67.000 con liquidaciones adicionales de posiciones largas apalancadas (ya $1,3-1,47 mil M en 24h).\n- Ejecución de ventas forzadas por fondos pasivos MSCI hacia el 30-nov, con posible efecto dominó si otros índices siguen el criterio.\n- mNAV en descuento (metodología spot) detiene el flywheel de ATM; toda la tesorería ya en pérdida latente frente al costo promedio.\n- Servicio continuo de preferentes con tasas fijas 8-12% independiente del precio de BTC, ahora con dividendos diarios ya vigentes.",
-    "sentimiento": "El desplome de BTC bajo $70.000 (mínimo de 3 meses, liquidaciones masivas) es el driver dominante del día, con MSTR actuando como amplificador mecánico, no como señal idiosincrática nueva. La exclusión MSCI sigue siendo mayormente un overhang técnico de flujo (sin confirmación de contagio a FTSE/S&P). El consenso de analistas (Strong Buy, target ~$233) no se ha actualizado visiblemente tras esta caída, ampliando la brecha entre expectativas y precio de mercado — en un contexto de mNAV ambiguo y BTC Yield negativo, ese optimismo luce cada vez más desconectado del nuevo régimen de precios.",
-    "conclusion": "HECHO confirmado hoy (13-nov): BTC rompió $70.000 con mínimos de 3 meses (~$67.400-$69.300) y liquidaciones de ~$1,3-1,47 mil M; MSTR cayó -2,44% a $111,62, amplificando el movimiento como es habitual. Sin 8-K nuevo de compras de BTC desde el 9-nov. El mNAV muestra lecturas divergentes según metodología (0,82x descuento spot vs 1,16-1,18x premium fully-diluted), reflejo de cuán rápido se mueve el mercado. La tesis sigue siendo 100% un derivado apalancado de BTC: sin estabilización sobre $70-72k no hay catalizador propio. Confianza: media-baja."
+    "resumen": "Desde el 13-nov, BTC profundizó su corrección de ~$68.000 a mínimos cercanos a $52-53.000 (2-3-dic), gatillada por una advertencia de la NSA sobre avances en criptografía post-cuántica. MSTR amplificó el movimiento, cayendo a un nuevo mínimo de 52 semanas (~$70-72) el 3-dic, tras un breve respiro: la exclusión MSCI se concretó el 30-nov (MSTR -2,5% ese día) pero el 1-dic la acción rebotó +8,6% al confirmarse que la venta pasiva fue menor a lo temido (~3,1% del float, menos de un día de volumen) y BTC rebotó a ~$61k. FTSE Russell y S&P Dow Jones confirmaron que NO replican el criterio de MSCI. Strategy sumó 1.195 BTC (852.500 total) y recompró $227M de STRC. mNAV sigue en descuento bajo metodología spot (~0,69-0,71x).",
+    "fundamental": "- HECHO: tesorería ahora en 852.500 BTC, costo prom. $75.424; compra de 1.195 BTC (23-29 nov) a $59.842 prom., evidenciando que Strategy sigue comprando incluso en la caída (8-K, 30-nov-2026).\n- HECHO: recompra de $227,1M en preferentes STRC en la misma semana, señal de gestión activa de pasivos ante la volatilidad.\n- HECHO: BTC Yield -3,7% YTD (último dato oficial al 25-oct, sin actualización posterior confirmada); con BTC ahora bajo $55k, la presión dilutiva sobre el BTC por acción se mantiene o empeora.\n- HECHO: dividendos preferentes Q3 2026 $419,6M (vs $139,9M año anterior) y ~$44 mil M de capacidad ATM disponible a fin de sept-2026, mostrando la magnitud del financiamiento vía deuda/preferentes.\n- LECTURA: con todo el book en pérdida latente profunda frente al costo promedio ($75.424 vs BTC ~$52-60k), el riesgo de presión sobre preferentes y servicio de dividendos fijos se intensifica.",
+    "valuacion": "- HECHO: mNAV ~0,69-0,71x bajo metodología spot/basic (descuento de ~30%) a inicios de dic-2026, prácticamente sin cambios respecto al ~0,82x del 13-nov pero confirmando persistencia del descuento.\n- HECHO: otras fuentes (ej. mnav.com) citan cifras cercanas a paridad (~1,00x) bajo metodología fully-diluted, manteniendo la brecha metodológica ya señalada.\n- HECHO: market cap cayó de ~$47,2 a ~$36,3 mil M en menos de 3 semanas, reflejo directo del desplome de BTC y de MSTR.\n- LECTURA: con mNAV en descuento sostenido, el flywheel de emisión acrecienta vía ATM sigue detenido; Strategy ha priorizado BTC vía cash/recompra de preferentes antes que diluir equity común a estos niveles.",
+    "tecnico": "RSI 33,1 y MACD -14,72/-14,39 (señal) al 2-dic, ya en zona de tendencia bajista marcada, consistente con la caída de -36,5% en el mes y -45,7% YTD. El precio está ~17% bajo SMA20, ~35% bajo SMA50 y SMA200, con volumen 0,63x el promedio de 20 días el día del corte. Drawdown máximo a 1 año de -61,5% y Sharpe/Sortino negativos (-0,9/-0,6) confirman un régimen de riesgo extremo, sin señales de estabilización técnica aún al momento del snapshot.",
+    "catalizadores": "**Catalizadores:**\n- Rebote de BTC tras el shock de la advertencia NSA si se aclara que no hay amenaza inmediata (el propio comunicado conjunto Casa Blanca/NSA/CISA dijo que no hay amenaza 'inmediata y generalizada').\n- Confirmación de que FTSE Russell y S&P Dow Jones NO replican el criterio MSCI, ya materializada, lo que limita el daño de flujo pasivo a lo ya ocurrido.\n- Continuidad de compras de BTC (852.500 BTC y sumando) y gestión activa de preferentes (recompra STRC) como señal de disciplina financiera en medio de la caída.\n- Earnings Q4 2026 (estimado feb-2027) como catalizador de claridad sobre impairments contables y BTC Yield actualizado.\n\n**Riesgos (por materialidad):**\n- BTC extendiendo la caída tras el shock por criptografía post-cuántica, con mínimos ya en ~$52-53k (vs ~$68-70k el 13-nov), amplificado 1,5-2x en MSTR (nuevo mínimo de 52 sem. el 3-dic).\n- Todo el libro de BTC en pérdida latente profunda frente al costo promedio ($75.424), lo que presiona cobertura de dividendos preferentes fijos (8-12%) y Q3 ya mostró $419,6M en esos pagos.\n- mNAV en descuento sostenido detiene el flywheel de ATM y reduce flexibilidad de financiamiento vía equity común.\n- Riesgo narrativo de largo plazo sobre criptografía post-cuántica para Bitcoin, que de escalar podría generar un re-rating estructural negativo más allá de un evento puntual de sentimiento.",
+    "sentimiento": "El sentimiento se degradó fuerte en las últimas 3 semanas: de un desplome 'normal' ligado a liquidaciones cripto (13-nov) a un shock narrativo nuevo (advertencia NSA sobre cuántica, 2-dic) que llevó a BTC y MSTR a mínimos de 52 semanas el 3-dic. La resolución MSCI resultó menos dañina de lo temido (venta pasiva limitada, rebote +8,6% el 1-dic), mostrando que el mercado ya la había descontado. Sin embargo, el nuevo mínimo histórico reciente y la persistencia del mNAV en descuento sugieren que el consenso optimista de analistas (Strong Buy, target ~$233) está cada vez más desalineado con el precio spot y con el nuevo riesgo narrativo cuántico.",
+    "conclusion": "Desde el 13-nov, la tesis de MSTR como derivado apalancado de BTC se confirmó dos veces: primero con la resolución ordenada (y menos dañina de lo esperado) de la exclusión MSCI, y luego con un shock narrativo nuevo (advertencia NSA sobre criptografía post-cuántica) que llevó a BTC a mínimos de ~$52-53k y a MSTR a un nuevo mínimo de 52 semanas el 3-dic. Strategy sigue comprando BTC (852.500 BTC) y gestionando activamente sus preferentes, pero el mNAV en descuento sostenido (~0,69-0,71x) detiene el flywheel de emisión acrecienta. Sin estabilización de BTC y sin mayor claridad sobre el riesgo cuántico, no hay catalizador propio. Confianza: baja."
   },
   "scores": {
     "tecnica": {
-      "score": 20,
-      "just": "Caída sincronizada con el desplome de BTC bajo $70.000 (MSTR -2,44% vs BTC -4% a -7% intradía), sin divergencia idiosincrática — es el reflejo apalancado esperado. RSI~34-37 y MACD negativo confirman tendencia bajista activa, con BTC marcando mínimos de 3 meses que arrastran el carácter técnico de MSTR a la baja."
+      "score": 15,
+      "just": "Nuevo mínimo de 52 semanas el 3-dic tras un shock narrativo adicional (advertencia NSA/cuántica) que se sumó a la corrección ya en curso; RSI 33,1 y MACD muy negativo (-14,72) confirman tendencia bajista fuerte, con drawdown máximo a 1 año de -61,5% y Sharpe/Sortino negativos, sin señales de estabilización."
     },
     "fundamental": {
-      "score": 33,
-      "just": "Tesorería intacta en 850.364 BTC pero ahora en pérdida latente frente al costo promedio ($75.456) con BTC en ~$68.000; BTC Yield YTD ya negativo antes de esta caída, y sin compras nuevas confirmadas desde el 9-nov que sostengan el relato de acumulación agresiva."
+      "score": 30,
+      "just": "Tesorería creció a 852.500 BTC con compras activas incluso en la caída y gestión de preferentes (recompra STRC), pero todo el book está en pérdida latente profunda frente al costo promedio ($75.424) con BTC bajo $55-60k; BTC Yield YTD sigue negativo (-3,7%) sin señal de reversión."
     },
     "sentimiento": {
-      "score": 38,
-      "just": "El episodio es impulsado por liquidaciones masivas en todo el mercado cripto (no específico de MSTR), pero la persistente disonancia entre el consenso 'Strong Buy' (target $233) y el deterioro de mNAV/BTC Yield sugiere que el sentimiento de analistas aún no refleja el nuevo régimen de precios de BTC."
+      "score": 30,
+      "just": "El rebote post-MSCI (+8,6% el 1-dic) mostró resiliencia técnica, pero el nuevo shock narrativo cuántico del 2-3-dic deterioró el sentimiento de forma más severa que el episodio del 13-nov, llevando a mínimos de 52 semanas; la brecha entre consenso 'Strong Buy' y precio spot se amplía."
     },
     "riesgo": {
-      "score": 75,
-      "just": "Riesgo estructural se intensifica: con BTC en mínimos de 3 meses y liquidaciones de $1,3-1,47 mil M en 24h, toda la tesorería de MSTR queda en pérdida latente vs costo promedio; el mNAV en metodología spot cae a descuento (~0,82x), deteniendo el flywheel de ATM justo cuando más se necesitaría; exclusión MSCI añade presión de venta mecánica hacia el 30-nov."
+      "score": 80,
+      "just": "Riesgo estructural se intensifica aún más: nuevo mínimo de 52 semanas, mNAV en descuento sostenido que detiene el flywheel de ATM, todo el book en pérdida latente, y ahora un riesgo narrativo adicional (criptografía post-cuántica) que podría tener implicancias de más largo plazo sobre la tesis cripto completa."
     },
     "conviccion": {
-      "score": 22,
-      "just": "La convicción se ancla al nivel de BTC: con BTC rompiendo $70.000 y marcando mínimos de 3 meses, no hay base para divergir al alza; la tesis solo se reactiva si BTC estabiliza y recupera $72-76k de forma sostenida. El apalancamiento efectivo de MSTR amplifica el riesgo bajista en este momento del ciclo."
+      "score": 18,
+      "just": "La convicción sigue ancorada 100% al nivel y momentum de BTC; con BTC rompiendo a mínimos de ~$52-53k y un nuevo riesgo narrativo (cuántica) sumado a la corrección previa, no hay base para divergir al alza hasta que BTC estabilice y el riesgo narrativo se disipe o aclare."
     }
   },
   "sources": [
-    "Yahoo Finance / Investing.com - MSTR cierre $111,62, -2,44% (13-nov-2026)",
-    "CoinDesk - Bitcoin price $67.422,44, -3,97% 24h (13-nov-2026)",
-    "Bitcoinist / CryptoTimes / Rio Times Online - Bitcoin breaks below $70,000, 3-month low, $1,3-1,47B liquidations (13-nov-2026)",
-    "GuruFocus / KuCoin - MSTR intraday moves tracking BTC selloff (13-nov-2026)",
-    "mnav.com - Strategy mNAV tracker, 1,18x fully-diluted (13/14-nov-2026)",
-    "Investing.com - MSTR mNAV 1,16x vs 0,87x inicios de noviembre",
-    "StockAnalysis.com - MSTR market cap ~$47,2 mil M (13-nov-2026)",
-    "Financhill - MSTR RSI 36,71, MACD -5,44, bajo todas las SMAs (nov-2026)",
-    "The Block - Strategy, Metaplanet lose MSCI index membership (11-nov-2026)",
-    "Bitcoin Magazine - MSCI removes Strategy (MSTR) from USA Index (11-nov-2026)",
-    "Coindesk / Invezz - FTSE Russell y S&P aún no confirman replicar exclusión MSCI (11-13-nov-2026)",
-    "SEC EDGAR - 8-K Strategy Incorporated, compras BTC 2-8 nov (9-nov-2026), sin 8-K nuevo verificado al 13-nov",
-    "crypto.news - Strategy dividendos diarios STRC/STRF/STRK/STRD aprobados (99,3% accionistas)",
-    "companiesmarketcap.com - MicroStrategy/Strategy market cap, rango 52 sem.",
-    "TipRanks - MSTR earnings dates"
+    "The Block / GuruFocus - MSCI confirma exclusión de Strategy del USA/World/ACWI Index, vigente cierre 30-nov-2026",
+    "Benzinga / Yahoo Finance - MSTR cae -2,54% el 30-nov a $79,55 (último día en índices MSCI)",
+    "Unusual Whales / TradingView News - MSTR sube +8,6% el 1-dic a $86,39, primera sesión fuera de MSCI; venta pasiva ligada a MSCI ~3,1% del float, menor a 1 día de volumen",
+    "FinanceFeeds - MSTR Exits MSCI: $2.8B forecast vs $1.03B en fund holdings, no se confirmó el monto completo de venta forzada",
+    "Jefferies (Kaasha Saini, vía Reuters) - estimación de hasta $8,8 mil M si otros índices siguieran el criterio; no se materializó",
+    "SEC EDGAR 8-K (mstr-20261130) - 852.500 BTC, costo prom. $75.424, compra de 1.195 BTC (23-29 nov) a $59.842 prom., recompra $227,1M STRC",
+    "GuruFocus / Bitcoin Magazine - Strategy adds 1,195 Bitcoin, lifting holdings to 852,500 BTC",
+    "The Block (theblock.co/data/treasuries) - Strategy mNAV premium/discount 0,69-0,71x (2-3-dic-2026)",
+    "mnav.com - Strategy mNAV tracker ~1,00x (near parity, fully-diluted), divergencia metodológica persiste",
+    "Fortune - Bitcoin price Dec 1-3 2026: ~$61.000 (1-dic) a ~$52.877-59.818 (2-3-dic)",
+    "CoinDesk / CryptoBriefing - NSA advisory on post-quantum cryptography (2-dic-2026), BTC cae ~10-15% intradía a ~$52-53k",
+    "Unusual Whales - Strategy stock falls 14,1% a mínimo de 52 semanas $70,20 (3-dic-2026) por caída de BTC y advisory cuántico",
+    "Yahoo Finance/Kalkine/Archynewsy - MSTR -11,5% a -14% el 3-dic, Bitcoin hacia $51-52k por quantum security warning",
+    "companiesmarketcap.com - MSTR market cap ~$36,3 mil M (inicios dic-2026)",
+    "Nacionale.com / Manifold Markets - FTSE Russell y S&P Dow Jones NO replican el criterio de exclusión de MSCI; Nasdaq-100 revisión 11/18-dic sin señal de riesgo por holdings cripto",
+    "TipRanks / Chartmill / WallStreetZen - estimaciones earnings Q4 2026 entre 4 y 10-feb-2027",
+    "Zacks - Strategy BTC Yield -3,7% YTD al 25-oct-2026; $21,23 mil M levantados en 2026; ~$44,09 mil M capacidad ATM a fin sept-2026; dividendos preferentes Q3 $419,6M vs $139,9M año anterior"
   ],
   "opportunity": {
     "cats": {
       "valuacion_hist": {
-        "score": 48,
-        "just": "mNAV en zona baja de su rango histórico bajo metodología spot (~0,82x, vs >3x en 2024), pero la lectura es ambigua por metodología (fully-diluted marca premium ~1,16-1,18x); el desplome de BTC de hoy comprime aún más el múltiplo y añade incertidumbre sobre cuál lectura prevalecerá."
+        "score": 45,
+        "just": "mNAV se mantiene en descuento bajo metodología spot (~0,69-0,71x), muy por debajo de >3x en 2024, pero sin deteriorarse mucho más que el 13-nov; la ambigüedad metodológica (vs ~1,00x fully-diluted) persiste y el market cap ya cayó ~23% adicional desde el 13-nov."
       },
       "calidad": {
-        "score": 28,
-        "just": "Negocio operativo marginal; toda la tesorería ahora en pérdida latente frente al costo promedio tras el desplome de BTC bajo $70.000; dependencia total de preferentes/ATM con dividendos fijos de hasta 12% que no desaparecen aunque BTC siga cayendo."
+        "score": 25,
+        "just": "Negocio operativo irrelevante; toda la tesorería en pérdida latente profunda tras el nuevo mínimo de BTC; dependencia de preferentes con dividendos fijos de hasta 12% que no desaparecen, aunque la gestión activa (recompra STRC) muestra cierta disciplina."
       },
       "asimetria": {
-        "score": 42,
-        "just": "Como derivado apalancado de BTC, la asimetría es simétrica (amplifica igual al alza y a la baja); con BTC en mínimos de 3 meses y liquidaciones masivas en curso, el riesgo bajista domina en el corto plazo sobre cualquier colchón de prima."
+        "score": 38,
+        "just": "La amplificación simétrica de MSTR sobre BTC sigue intacta (nuevo mínimo de 52 semanas el 3-dic tras el shock cuántico); el riesgo bajista domina claramente en el corto plazo, con un nuevo factor narrativo (post-cuántica) que añade cola de riesgo adicional no presente el 13-nov."
       },
       "catalizadores": {
-        "score": 40,
-        "just": "El catalizador principal sigue siendo exógeno y ahora más urgente: estabilización de BTC sobre $70-72k. La resolución MSCI (30-nov) es ruido técnico de corto plazo ya mayormente descontado; sin réplica de FTSE/S&P confirmada aún."
+        "score": 35,
+        "just": "La resolución MSCI ya se descontó y resultó benigna (rebote +8,6%), pero fue reemplazada por un catalizador negativo nuevo y de mayor incertidumbre (advertencia NSA/cuántica) cuyo horizonte de resolución es más largo e incierto que un evento de índice."
       },
       "contrarian": {
-        "score": 35,
-        "just": "Comprar en medio de liquidaciones masivas de BTC y exclusión de índice es contrarian frente al flujo de noticias, pero el momentum de BTC es claramente bajista (mínimos de 3 meses) y el consenso de analistas (Strong Buy) sigue optimista, por lo que no hay capitulación de sentimiento que respalde una entrada contraria clara."
+        "score": 30,
+        "just": "Comprar tras un nuevo mínimo de 52 semanas y un shock narrativo doble (MSCI + cuántica) es contrarian, pero sin señales claras de capitulación total en el sentimiento de analistas (siguen 'Strong Buy'), por lo que la entrada contraria carece aún de confirmación de piso."
       }
     },
     "plan": {
-      "recomendacion": "Mantener / Observar",
-      "zona_compra": "$95-110 (si BTC estabiliza en $65-70k con señales de agotamiento de liquidaciones; especulativo y de alto riesgo); evitar perseguir rebotes sin confirmación de piso en BTC",
-      "invalidacion": "Cierre semanal de BTC bajo $65.000 y/o mNAV (metodología spot) sosteniéndose <0,80x por más de 2 semanas",
+      "recomendacion": "Mantener / Observar (evitar nuevas compras hasta confirmar piso)",
+      "zona_compra": "$60-75 (solo si BTC estabiliza sobre $50-55k con señales de agotamiento vendedor y se aclara que el riesgo cuántico no es inminente); especulativo y de muy alto riesgo",
+      "invalidacion": "Cierre semanal de BTC bajo $48.000 y/o escalamiento del riesgo narrativo post-cuántico con evidencia concreta de vulnerabilidad en Bitcoin",
       "gatillos": [
-        "BTC estabiliza y recupera $72.000-$76.500 de forma sostenida",
-        "mNAV (spot) vuelve a cruzar sobre 1,0x de forma consistente entre metodologías",
-        "8-K semanal confirma compras de BTC pese al desplome (señal de convicción) o pausa/uso de deuda (señal de disciplina)",
-        "FTSE Russell/S&P confirman NO replicar el criterio de exclusión MSCI, limitando el daño de flujo pasivo"
+        "BTC estabiliza y recupera $58.000-$65.000 de forma sostenida",
+        "Aclaración oficial de que el riesgo post-cuántico no es inminente para Bitcoin (más allá del comunicado conjunto ya emitido)",
+        "mNAV (spot) vuelve a cruzar sobre 0,85-1,0x de forma consistente entre metodologías",
+        "8-K semanal confirma ritmo de compras de BTC sostenido o uso de deuda/preferentes en vez de ATM, señal de disciplina"
       ],
       "horizonte": "6-18 meses",
-      "tamano": "Posición pequeña (1-3% de cartera cripto-equity), dado el apalancamiento efectivo >2x sobre BTC, agravado por la volatilidad actual",
-      "confianza": "media-baja"
+      "tamano": "Posición pequeña (1-2% de cartera cripto-equity), dado el apalancamiento efectivo >2x sobre BTC y el nuevo riesgo narrativo cuántico agregado",
+      "confianza": "baja"
     }
   },
   "perfil": "Strategy (antes MicroStrategy) es, en esencia, un fondo apalancado de Bitcoin disfrazado de empresa de software: su negocio original de inteligencia de negocio es marginal frente al tamaño de su balance cripto. El modelo consiste en financiar compras continuas de BTC emitiendo deuda convertible, acciones comunes vía programas ATM y una familia creciente de preferentes (STRK, STRF, STRD, STRC) con dividendos fijos. La acción funciona como un derivado apalancado de BTC, con beta y correlación muy altas respecto al activo subyacente, amplificando tanto subidas como caídas. Su valuación se mide en mNAV (precio de la acción vs valor de mercado de sus BTC): en premium, la empresa puede emitir capital de forma acreciente para comprar más BTC por acción; en paridad o descuento, ese mecanismo se detiene o se revierte, exponiendo a los accionistas al apalancamiento sin el colchón de la prima. Es una tesis de altísima ciclicidad, dependiente casi en su totalidad del precio y momentum de Bitcoin, con riesgo adicional de dilución, servicio de deuda/preferentes y tratamiento regulatorio/índices.",
   "technical": {
-    "price": 114.41,
-    "change_1d_pct": -6.49,
-    "change_1w_pct": -11.26,
-    "rsi": 33.9,
-    "macd": -6.615,
-    "macd_signal": -4.1578,
-    "sma20": 135.4975,
-    "sma50": 143.9284,
-    "sma200": 132.9413,
-    "ema12": 128.9137,
-    "ema26": 135.5288,
-    "pct_vs_sma20": -15.56,
-    "pct_vs_sma50": -20.51,
-    "pct_vs_sma200": -13.94,
-    "volume_today": 19823955,
-    "volume_avg20": 18309869.0,
-    "volume_ratio": 1.08,
-    "volatility_30d": 69.2,
-    "sharpe": -1.4,
-    "sortino": -1.05,
-    "max_drawdown_1y": -65.98,
-    "price_percentile_1y": 24.7,
-    "vs_benchmark_30d_pct": -9.77,
-    "perf_1m_pct": -25.27,
-    "perf_ytd_pct": -25.99
+    "price": 83.97,
+    "change_1d_pct": -1.66,
+    "change_1w_pct": 2.88,
+    "rsi": 33.1,
+    "macd": -14.7248,
+    "macd_signal": -14.3905,
+    "sma20": 101.1015,
+    "sma50": 130.0634,
+    "sma200": 130.0312,
+    "ema12": 89.2637,
+    "ema26": 103.9885,
+    "pct_vs_sma20": -16.94,
+    "pct_vs_sma50": -35.44,
+    "pct_vs_sma200": -35.42,
+    "volume_today": 13040158,
+    "volume_avg20": 20598881.0,
+    "volume_ratio": 0.63,
+    "volatility_30d": 114.62,
+    "sharpe": -0.9,
+    "sortino": -0.6,
+    "max_drawdown_1y": -61.53,
+    "price_percentile_1y": 10.6,
+    "vs_benchmark_30d_pct": -12.15,
+    "perf_1m_pct": -36.49,
+    "perf_ytd_pct": -45.68
   },
   "risk": {
-    "volatility_30d": 69.2,
-    "sharpe": -1.4,
-    "sortino": -1.05,
-    "max_drawdown_1y": -65.98,
-    "n_days": 370,
+    "volatility_30d": 114.62,
+    "sharpe": -0.9,
+    "sortino": -0.6,
+    "max_drawdown_1y": -61.53,
+    "n_days": 376,
     "window": 30
   },
   "benchmark": {
     "ticker": "CRYPTO:BTCUSD",
     "label": "Bitcoin",
-    "relative_performance_30d": -9.77,
-    "relative_performance_ytd": -6.16,
-    "price_percentile_1y": 24.7,
+    "relative_performance_30d": -12.15,
+    "relative_performance_ytd": -13.3,
+    "price_percentile_1y": 10.6,
     "partial": false
   },
   "sourcesMeta": {
     "price": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "rsi_macd": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "smas_volume": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "benchmark": {
       "origin": "TradingView scanner",
       "symbol": "CRYPTO:BTCUSD",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "risk_metrics": {
       "origin": "data/history/MSTR.json",
-      "n_days": 370
+      "n_days": 376
     }
   },
   "metricChanges": [
+    {
+      "ticker": "MSTR",
+      "date": "2026-11-25",
+      "metric": "precio_pct",
+      "from": 111.62,
+      "to": 79.96
+    },
     {
       "ticker": "MSTR",
       "date": "2026-11-12",
@@ -253,20 +262,6 @@
       "metric": "precio_pct",
       "from": 123.19,
       "to": 142.8
-    },
-    {
-      "ticker": "MSTR",
-      "date": "2026-08-23",
-      "metric": "precio_pct",
-      "from": 93.04,
-      "to": 119.25
-    },
-    {
-      "ticker": "MSTR",
-      "date": "2026-08-23",
-      "metric": "rsi",
-      "from": 43.27,
-      "to": 66.07
     }
   ],
   "trend": {
@@ -277,8 +272,8 @@
     "senales_techo": []
   },
   "change": {
-    "day": -6.49,
-    "week": -11.26
+    "day": -1.66,
+    "week": 2.88
   },
-  "reportDate": "13 de noviembre de 2026"
+  "reportDate": "3 de diciembre de 2026"
 }

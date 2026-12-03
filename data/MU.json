@@ -4,11 +4,11 @@
   "statsList": [
     [
       "Precio",
-      "$798.44 (12-nov-2026)"
+      "$719.51 (2-dic-2026)"
     ],
     [
       "Rango 52 sem.",
-      "$192,59 – $1.255,00 (máx. 25-jun-2026) (WallStreetZen/StockAnalysis, nov-2026)"
+      "$221,69 (17-dic-2025) – $1.255,00 (25-jun-2026) (StockAnalysis/Investing.com, dic-2026)"
     ],
     [
       "Market cap",
@@ -20,200 +20,221 @@
     ],
     [
       "Target consenso",
-      "Media ~$1.562 / mediana ~$1.540 (49 analistas, rango $361–$3.000); 45/49 Buy o mejor (MarketBeat/price-target.com, 11-nov-2026)"
+      "Media ~$1.408,70 (Moderate Buy, 40 Buy/5 Hold); Goldman sube a Buy pero recorta target a $1.100 (3-dic-2026)"
     ],
     [
       "Próx. earnings",
-      "~23-dic-2026 (estimado), Q1 FY2027"
+      "17-dic-2026 (Q1 FY2027, tras cierre de mercado)"
     ],
     [
       "Técnico (auto)",
-      "RSI 44.1 · MACD -57.54 / señal -53.27 (TradingView, 12-nov-2026)"
+      "RSI 47.1 · MACD -50.23 / señal -60.90 (TradingView, 2-dic-2026)"
     ]
   ],
   "events": [
     {
-      "date": "2026-11-14",
-      "label": "Negociación laboral Taoyuan: seguimiento tras retiro del sindicato de la mesa de diálogo",
-      "kind": "labor",
-      "info": "Sindicato de Taoyuan se retiró de las negociaciones el 12-nov tras rechazar en ~70% la oferta de bonos/reparto de utilidades; Ministerio de Economía/Trabajo de Taiwán media directamente. Construcción de la fab de US$4.500M sigue pausada. Fuente: Malay Mail, Digitimes, 12-nov-2026."
+      "date": "2026-12-04",
+      "label": "Nueva sesión de mediación laboral Taoyuan",
+      "kind": "corporate",
+      "info": "Sindicato presentó propuesta propia el 2-dic (85% rechazó oferta previa); gobierno taiwanés media sesión el 4-dic. Sin resolución al 3-dic-2026; fab de US$4.500M sigue pausada."
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-09",
+      "label": "Inicio de recompra de acciones bajo autorización de $35.000M",
+      "kind": "corporate",
+      "info": "Micron puede comenzar buybacks bajo el programa de $35B autorizado; señal de confianza del management en el piso de margen y flujo de caja."
+    },
+    {
+      "date": "2026-12-17",
       "label": "Earnings Q1 FY2027",
       "kind": "earnings",
-      "time": "15:00",
-      "info": "Próximo reporte trimestral estimado; guidance previo (Q4 FY26) proyectaba ingresos FQ1 FY27 de $61.500M ±1.500M y margen bruto GAAP ~85,95% (piso del año)."
+      "time": "Después del cierre",
+      "info": "Guidance propio: ingresos $61.500M ±1.500M, EPS no-GAAP $38,15 ±1,00, margen bruto ~86,25%. Consenso de mercado: ingresos ~$61.700-61.800M, EPS ~$38,28-38,29."
     },
     {
       "date": "2027-01-15",
       "label": "Actualización de contratos HBM4/HBM4E 2027-2028 (pricing Samsung/SK Hynix como referencia)",
       "kind": "industry",
-      "info": "HBM3E/HBM4 de Micron ya vendido en firme para todo 2027 (75% bajo contratos take-or-pay); mercado espera definición de pricing 2028 y avance de HBM4E ($30+/GB). Fuente: VLSI.kr, TechTimes, oct-2026."
+      "info": "26 Strategic Customer Agreements (take-or-pay) ya cubren >35% de ingresos hasta 2030, algunos extendidos más allá de 2031 con $32.000M en depósitos; mercado espera definición de pricing 2028 y avance de HBM4E ($30+/GB)."
     }
   ],
   "sections": {
-    "resumen": "MU cerró $798,44 el 12-nov tras el rally del 11-nov (+11,9%, CoreWeave/Anthropic), pero el 13-nov retrocedió a ~$778 (-2,5%/-4,7% según fuente) por renovados temores de competencia china (CXMT) y toma de utilidades tras el salto. El ciclo DRAM/HBM sigue en récord (HBM 2027 vendido en firme, contratos take-or-pay). La disputa laboral en Taoyuan escaló: el sindicato se retiró de las negociaciones el 12-nov, dejando la fab de US$4.500M sin fecha de reactivación. CXMT avanza en capacidad DRAM (~350K WSPM) y rechaza vender a Apple, priorizando autosuficiencia china. Burry mantiene puts bajistas. Consenso de analistas sigue extremadamente alcista.",
-    "fundamental": "- HECHO: HBM3E/HBM4 vendido en firme para todo 2027 bajo ~26 contratos take-or-pay; 75% de capacidad FY2027 ya comprometida (VLSI.kr/TechTimes, oct-2026).\n- HECHO: TrendForce proyecta contratos DRAM +10-15% y NAND +15-20% en 4T26; precios spot DDR4/DDR5 planos a ligeramente bajistas desde inicios de nov-2026 (TrendForce, 4/11-nov-2026).\n- HECHO: HBM4 contractual 2027 en $4,5-4,9/Gb (Samsung referencia); blended HBM ASP 2027 proyectado +79% YoY (vlsi.kr, Seoul Economic Daily, oct-2026).\n- HECHO: CXMT alcanzaría ~350.000 WSPM de capacidad DRAM a fin de 2026 y rechazó cotizar a Apple, priorizando clientes domésticos chinos (Tom's Hardware/BigGo Finance, oct-2026).\n- LECTURA: la divergencia entre spot plano/bajista y contrato al alza sugiere que el piso de margen ~85% depende de la ejecución de contratos ya firmados más que de nueva demanda; riesgo de normalización si CXMT libera capacidad doméstica.",
-    "valuacion": "- HECHO: P/E TTM ~9,8x, forward (NTM) ~4,1x — sin cambios desde ayer, continúa bajo en términos históricos de ciclo alcista (Macrotrends/WallStreetZen, nov-2026).\n- HECHO: target consenso ~$1.540-1.562 (45/49 Buy o mejor) implica upside >90% vs. cierre del 13-nov (~$778); un solo Strong Sell (24/7 Wall St, 11-nov-2026).\n- HECHO: caída del 13-nov (-2,5% a -4,7%) borra parte del rally del 11-nov, confirmando alta volatilidad de corto plazo sin cambio de tendencia de fondo.\n- LECTURA: el forward P/E de un solo dígito sigue reflejando duda del mercado sobre sostenibilidad de utilidades pico pese al guidance firme de contratos HBM 2027.",
+    "resumen": "MU cotiza en $719,51 (2-dic), tras una corrección de ~43% desde el máximo de junio pero con rebote reciente (+16% en una semana). Goldman Sachs subió la acción a Buy el 3-dic (target $1.100, recortado de $1.250) citando escasez de DRAM hasta 2028, aunque reconoce riesgo de exceso de oferta en 2028+. Micron firmó 26 contratos take-or-pay por $32.000M en depósitos, algunos extendidos más allá de 2031, cubriendo >35% de ingresos hasta 2030. El guidance de margen bruto FQ1 FY27 se mantiene en ~86,25%. La disputa laboral en Taoyuan sigue sin resolver: nueva mediación el 4-dic tras que 85% del sindicato rechazara la oferta previa. Earnings el 17-dic-2026 es el catalizador inmediato clave. Burry mantiene puts bajistas (strike ~$500, jun-2027).",
+    "fundamental": "- HECHO: 26 Strategic Customer Agreements (take-or-pay) con $32.000M en depósitos/compromisos financieros; algunos extendidos más allá de 2031, cubriendo >35% de ingresos hasta 2030 (Yahoo Finance/FinanceFeeds, dic-2026).\n- HECHO: guidance FQ1 FY27 confirmado: ingresos $61.500M ±1.500M, EPS no-GAAP $38,15 ±1,00, margen bruto ~86,25%; management afirma que incluso a precios piso de contrato el margen superaría picos históricos previos del ciclo (Hudson Labs/Fool.com, nov-dic-2026).\n- HECHO: Goldman Sachs eleva a Buy (3-dic-2026) proyectando escasez de DRAM sostenida hasta 2028, con ~57 GW de construcción de datacenters IA en 2028 (vs. ~35 GW en 2027), pero advierte sobre riesgo de exceso de oferta cuando llegue nueva capacidad en 2028+.\n- HECHO: CXMT alcanzó ~10% de participación global en DRAM usando litografía DUV con patterning cuádruple (11,95nm half-pitch); el senador Tom Cotton pidió el 12-nov a Comercio de EE.UU. incluir a CXMT en la Entity List (Tom's Hardware/TokenPost, nov-dic-2026).\n- LECTURA: la cobertura contractual de ingresos hasta 2030-2031 reduce significativamente el riesgo de caída abrupta de margen en 2027, pero la propia Goldman reconoce que 2028 es el punto de inflexión cuando nueva capacidad (propia y de CXMT) podría presionar precios.",
+    "valuacion": "- HECHO: P/E TTM ~9,8x, forward (NTM) ~4,1x — se mantiene bajo en términos históricos del ciclo alcista actual (Macrotrends/WallStreetZen, nov-2026).\n- HECHO: Goldman recorta su target de $1.250 a $1.100 pese a subir la recomendación a Buy, implicando ~53% de upside vs. cierre del 2-dic ($719,51); consenso amplio de 45 analistas promedia ~$1.408,70 (\"Moderate Buy\", 40 Buy/5 Hold).\n- HECHO: la acción subió ~16% en la semana previa al 3-dic, recuperando parte de la corrección desde el máximo de junio ($1.255) tras el guidance de contratos y el upgrade de Goldman.\n- LECTURA: el recorte de target de Goldman en medio de un upgrade sugiere que el mercado empieza a diferenciar entre el ciclo 2027 (sólido, contractual) y el riesgo de normalización en 2028, lo que podría limitar la expansión de múltiplos pese al upgrade.",
     "tecnico": "- Sin cambios desde el cierre de ayer (campo congelado, ver bloque \"technical\").",
-    "catalizadores": "**Catalizadores:**\n- Earnings Q1 FY2027 (~23-dic-2026): primer test de si el piso de margen (~86%) se sostiene y si el guidance FY27 se reafirma.\n- Resolución o escalada de la disputa laboral en Taoyuan: sindicato se retiró de la mesa el 12-nov; mediación gubernamental en curso.\n- Definición de pricing HBM4/HBM4E para 2028 y avance de contratos take-or-pay adicionales.\n- Evolución de capacidad CXMT (~350K WSPM) y de su postura de rechazar ventas a Apple/clientes taiwaneses.\n\n**Riesgos (por materialidad):**\n- Disputa laboral en Taoyuan escalada (sindicato retirado de negociación, 12-nov): fab de US$4.500M sin fecha de reactivación, afecta capacidad HBM/DRAM 2028+.\n- Avance acelerado de CXMT en capacidad DRAM y litografía DUV doméstica china, con riesgo de disrupción de pricing si vuelca exceso de oferta.\n- Consenso ultra-alcista (target +90-115%) genera riesgo de decepción si earnings de diciembre no confirma guidance.\n- Burry mantiene puts bajistas (strike ~$500, venc. jun-2027) pese a reducir tamaño — señal de riesgo de cola persistente.",
-    "sentimiento": "- HECHO: consenso extremadamente alcista sin cambios: 45/49 analistas Buy o mejor, target medio ~$1.540-1.562 — nivel que amerita cautela contrarian clásica.\n- HECHO: Michael Burry mantiene puts bajistas (strike ~$500, venc. jun-2027) tras vender 25% el 5-nov; se declara \"muy bajista\" (24/7 Wall St, 6-nov-2026).\n- HECHO: CEO Mehrotra registró ventas bajo plan 10b5-1 en jun/jul/ago-2026 (ej. ~$989/acción en ago); no se confirmó de forma verificable una venta en la ventana 10-13 nov-2026 (fuentes con fechas inconsistentes, se descarta hasta confirmación en EDGAR).\n- HECHO: caída del 13-nov (-2,5% a -4,7%) tras rally del 11-nov confirma sentimiento bipolar y alta sensibilidad a titulares sobre China/CXMT.\n- LECTURA: el mercado sigue reaccionando con fuerza tanto a catalizadores de IA (Anthropic/CoreWeave) como a temores de competencia china, consistente con beta ~2,1.",
-    "conclusion": "Tesis de asimetría sin cambios de fondo: corrección de -43% desde junio ya descontó buena parte del riesgo cíclico, y el negocio (HBM 2027 vendido en firme, contratos take-or-pay, DRAM récord) sigue firme. Pero el consenso ultra-alcista, el posicionamiento bajista de Burry y la escalada de la disputa laboral en Taoyuan (sindicato retirado de la mesa el 12-nov) son señales que piden prudencia. La volatilidad post-rally (+11,9% el 11-nov, -2,5/-4,7% el 13-nov) confirma un mercado nervioso. Earnings del 23-dic-2026 sigue siendo el catalizador/falsador clave. Confianza: media — posición inicial moderada, sin cambios desde ayer."
+    "catalizadores": "**Catalizadores:**\n- Earnings Q1 FY2027 (17-dic-2026): validación del guidance de $61.500M de ingresos y margen bruto ~86,25%.\n- Inicio de recompra de acciones el 9-dic-2026 bajo autorización de $35.000M.\n- Resolución de la disputa laboral en Taoyuan en la mediación del 4-dic-2026.\n- Nuevos contratos HBM4/HBM4E o extensiones más allá de 2031 con clientes adicionales (tipo Nvidia).\n\n**Riesgos (por materialidad):**\n- Disputa laboral en Taoyuan sin resolver (mediación 4-dic tras rechazo del 85% del sindicato): fab de US$4.500M sigue pausada, afecta capacidad HBM/DRAM 2028+.\n- Riesgo de exceso de oferta en 2028 señalado por el propio Goldman al recortar su target, cuando nueva capacidad (propia y de CXMT) podría entrar al mercado.\n- Avance de CXMT en DRAM (~10% share global) con litografía DUV doméstica, más presión regulatoria (Cotton pide Entity List) que podría escalar tensión geopolítica.\n- Consenso ampliamente alcista (target promedio +95%) genera riesgo de decepción si earnings del 17-dic no confirma guidance.",
+    "sentimiento": "- HECHO: Goldman Sachs sube a Buy el 3-dic-2026 pese a recortar target a $1.100 desde $1.250, generando un repunte de ~4-7% en la sesión; consenso amplio sigue en \"Moderate Buy\" (40 Buy/5 Hold, target medio $1.408,70).\n- HECHO: Michael Burry mantiene puts bajistas en MU (strike ~$500, venc. jun-2027) pese a recortar riesgo en otras posiciones (vendió puts de dic-2026 en Nvidia y Palantir) — su tesis bajista específica en memoria/IA persiste.\n- HECHO: no se confirmó ninguna venta nueva de insider del CEO Mehrotra en nov-dic-2026; la última venta verificable en EDGAR sigue siendo la de 40.000 acciones (~$39M) del 21-ago-2026.\n- HECHO: la acción subió ~16% en la última semana, mostrando sentimiento de mercado mejorando tras el guidance de contratos de largo plazo y el upgrade de Goldman.\n- LECTURA: persiste la dualidad entre entusiasmo de corto plazo (contratos, upgrade, buyback) y cautela estructural (Burry, riesgo de oferta en 2028), consistente con un beta elevado (~2,4) que amplifica ambos movimientos.",
+    "conclusion": "La tesis central se refuerza: Micron asegura ingresos contractuales hasta 2030-2031 (26 SCAs, $32.000M en depósitos) y reafirma guidance de margen ~86% para FQ1 FY27, lo que reduce el riesgo de colapso abrupto de utilidades en 2027. El upgrade de Goldman (3-dic) confirma el momentum, aunque su propio recorte de target anticipa riesgo de oferta en 2028. La disputa laboral en Taoyuan sigue sin resolver (mediación 4-dic) y Burry mantiene su apuesta bajista de largo plazo. Earnings del 17-dic-2026 es el catalizador/falsador inmediato. Confianza: media — el caso de inversión mejora en el corto plazo pero el riesgo estructural de 2028 se mantiene abierto."
   },
   "scores": {
     "tecnica": {
       "score": 42,
-      "just": "RSI 35,8 sin sobreventa extrema, MACD aún negativo y precio por debajo de SMA20/50; SMA200 a -4,6% es soporte no confirmado. El rebote +11-13% del 11-nov sugiere agotamiento bajista pero sin validación de volumen ni divergencia clara."
+      "just": "RSI 47,1 en zona neutral, MACD aún negativo (-50,23) pero convergiendo hacia la señal (-60,90); precio por encima de SMA20 pero muy por debajo de SMA50/SMA200. El rebote semanal (+11,2%) sugiere mejora de momentum sin confirmación plena de cambio de tendencia."
     },
     "fundamental": {
-      "score": 78,
-      "just": "DRAM en récord histórico (73% de ingresos), HBM4 prácticamente agotado y >75% de capacidad FY2027 ya comprometida con guidance de margen ~86% como piso del año. Negocio opera en el mejor entorno de pricing de su historia."
+      "score": 80,
+      "just": "26 contratos take-or-pay con $32.000M en depósitos cubren >35% de ingresos hasta 2030, algunos extendidos más allá de 2031; guidance de margen bruto ~86,25% para FQ1 FY27 reafirmado. Goldman eleva recomendación citando escasez de DRAM hasta 2028. Mejora ligera vs. informe anterior por la mayor visibilidad contractual."
     },
     "sentimiento": {
-      "score": 35,
-      "just": "Consenso de 45/49 analistas Buy/target +115% es señal de euforia que históricamente precede correcciones; Burry mantiene puts bajistas pese a reducir tamaño. Sentimiento extremo amerita lectura contrarian cautelosa."
+      "score": 45,
+      "just": "Mejora moderada: upgrade de Goldman y rally semanal de +16% contrastan con Burry manteniendo puts bajistas y consenso ya ampliamente alcista (40 Buy/5 Hold). El recorte de target de Goldman pese al upgrade señala sentimiento mixto, no euforia pura."
     },
     "riesgo": {
-      "score": 60,
-      "just": "Volatilidad alta (beta 2,1, drawdown -43%) ya está parcialmente descontada; el riesgo estructural real reside en la disputa laboral de Taoyuan sin resolver y el avance acelerado de CXMT en DRAM, que pueden alterar el pricing de forma permanente."
+      "score": 58,
+      "just": "Beta elevado (~2,4) y volatilidad de 30 días muy alta ya están parcialmente descontados. El riesgo estructural clave sigue siendo la disputa laboral de Taoyuan sin resolver y el riesgo de exceso de oferta en 2028 que el propio Goldman identifica al recortar su target."
     },
     "conviccion": {
-      "score": 58,
-      "just": "Asimetría atractiva tras la corrección, con tesis falsable en el earnings del 23-dic. Convicción moderada, no alta, por el sentimiento extremo de consenso y riesgos geopolíticos/laborales aún abiertos."
+      "score": 62,
+      "just": "La mayor visibilidad contractual (ingresos cubiertos hasta 2030-2031) y el upgrade de Goldman mejoran la asimetría de corto plazo, con earnings del 17-dic como catalizador falsable cercano. Convicción moderada-alta, limitada por el riesgo de oferta en 2028 y la disputa laboral abierta."
     }
   },
   "sources": [
-    "Focus Taiwan (6-nov-2026) - Micron Taiwan operations",
-    "Taipei Times (6-nov-2026) - Micron pauses Taoyuan plant",
-    "DataCenterDynamics (6-nov-2026) - Labor dispute Taoyuan fab pause",
-    "Malay Mail (12-nov-2026) - Taoyuan union withdraws from negotiations",
-    "Digitimes (12-nov-2026) - Micron says no waivers required, keeps negotiating",
-    "HeyGoTrade (11/12-nov-2026) - MU stock rises 11.9% after CoreWeave results",
-    "StreetInsider (11-nov-2026) - Micron stock jumps on AI demand and Anthropic deal",
-    "GuruFocus (11-nov-2026) - Micron stocks jump 11.2% Anthropic placement",
-    "Benzinga (11-nov-2026) - Micron shares premarket Anthropic IPO investment",
-    "24/7 Wall St (9-11-nov-2026) - Micron price target, analyst sell rating",
-    "MarketBeat (11/13-nov-2026) - Micron shares forecast, shares down 2.5%",
-    "TheStreet/Fool (12-nov-2026) - KeyBanc analyst Micron catalyst after CoreWeave rally",
-    "TradingKey (13-nov-2026) - MU moved down 4.69% on Nov 13",
-    "Fool.com (13-nov-2026) - Why Micron stock was sliding today",
-    "Yahoo Finance / TradingView (sep-oct-2026) - Michael Burry shorts Micron",
-    "24/7 Wall St (6-nov-2026) - Burry sold 25% chip puts",
-    "Tom's Hardware (oct-2026) - CXMT capacity matching Micron 2026",
-    "Digital Citizen Life (nov-2026) - CXMT rejects Apple DRAM deal",
-    "VLSI.kr / TechTimes (oct-2026) - HBM4 sold out through 2027, contract pricing",
-    "TrendForce (4/11-nov-2026) - DRAM/NAND spot and contract price update",
-    "Micron Investor Relations - FQ4 FY2026 press release y guidance FY2027",
-    "SEC EDGAR - Micron Form 4 filings Mehrotra (jun/jul/ago-2026)",
-    "WallStreetZen / Macrotrends (nov-2026) - Market cap, P/E, rango 52 semanas"
+    "Yahoo Finance/FinanceFeeds (2/3-dic-2026) - Micron 26 SCAs, deals past 2031, $32B deposits",
+    "Zacks.com (2-dic-2026) - Micron falls 24% in three months, hold rating",
+    "Fool.com (3-dic-2026) - Why Micron stock is up today",
+    "Benzinga (3-dic-2026) - Why Micron stock gaining Thursday",
+    "FXLeaders (3-dic-2026) - Micron earnings preview, Goldman upgrade, tight supply through 2028",
+    "Invezz (3-dic-2026) - Micron jumps 4% on analyst upgrade, 53% upside",
+    "24/7 Wall St (2/3-dic-2026) - Micron gained 16% in a week; Goldman $1,100 target",
+    "MarketBeat (2/3-dic-2026) - Micron stock falls 1.6%; Goldman upgrade alert",
+    "KuCoin/FourWeekMBA/CryptoBriefing/Wisevoter/price-target.com (3-dic-2026) - Goldman upgrades Micron to Buy, cuts target to $1,100",
+    "TipRanks (dic-2026) - Micron reports Q1 earnings Dec 17",
+    "Theta.md / Pluang / CMElite (dic-2026) - MU Q1 FY2027 earnings date confirmed Dec 17",
+    "Hudson Labs (nov-2026) - Micron $50B Q4 revenue, 86% gross margin guidance",
+    "Fool.com (28-nov-2026) - Micron's Dec 17 report and forecast for next quarter",
+    "Focus Taiwan (6-nov-2026) - Micron Taiwan operations normal amid Taoyuan halt reports",
+    "CommonWealth Magazine (2-dic-2026) - 100 days into Micron Taiwan labor dispute",
+    "Tseng Law / Nikkei Asia (nov-dic-2026) - Micron Taoyuan mediation, union rejects proposal, Dec 4 session",
+    "Tom's Hardware (2026) - CXMT close to matching Micron capacity, ~10% global DRAM share",
+    "TokenPost (2026) - CXMT may still seek ASML DUV equipment despite defense listing",
+    "IndraStra (sep-2026) - China's CXMT challenges US export controls",
+    "SEC EDGAR - Micron Form 4 filings Mehrotra (ago-2026, última venta confirmada)",
+    "GuruFocus (2026) - Sanjay Mehrotra net worth and insider trading history",
+    "Yahoo Finance/Fool.com/GuruFocus/Stocktwits (nov-2026) - Michael Burry Micron puts strike $500 exp Jun 2027, trims NVDA/PLTR Dec puts",
+    "StockAnalysis.com / Investing.com (dic-2026) - 52-week range, beta ~2.4",
+    "WallStreetZen / Macrotrends (nov-2026) - Market cap, P/E histórico"
   ],
   "opportunity": {
     "cats": {
       "valuacion_hist": {
-        "score": 72,
-        "just": "Forward P/E ~4x es muy bajo en términos absolutos e históricos para el ciclo actual de memoria, aunque refleja expectativa de utilidades pico que el mercado empieza a cuestionar."
+        "score": 74,
+        "just": "Forward P/E ~4x sigue muy bajo en términos absolutos e históricos; la mayor cobertura contractual de ingresos (hasta 2030-2031) refuerza la tesis de que el mercado subestima la persistencia de utilidades, aunque el propio Goldman reconoce riesgo de normalización en 2028."
       },
       "calidad": {
-        "score": 70,
-        "just": "Posición de oligopolio (3 grandes globales) con pricing power actual fuerte y contratos de largo plazo, pero con ciclicidad estructural y capex intensivo que limita calidad de negocio tipo 'compounder'."
+        "score": 72,
+        "just": "Oligopolio de memoria con pricing power reforzado por 26 contratos take-or-pay y $32.000M en depósitos de clientes, mejorando la visibilidad y calidad de ingresos vs. ciclos previos, aunque sigue siendo un negocio de commodity cíclico con capex intensivo."
       },
       "asimetria": {
-        "score": 65,
-        "just": "Corrección de -43% desde máximo ya descuenta buena parte del riesgo de desaceleración; el próximo earnings puede confirmar piso de margen y reabrir upside, aunque el techo de valuación (targets +90-115%) ya luce exigente."
+        "score": 68,
+        "just": "Rebote de +16% en la semana y upgrade de Goldman mejoran el sesgo de corto plazo; la asimetría de mediano plazo se sostiene en la brecha entre precio actual ($719,51) y targets de consenso (~$1.100-1.409), aunque el riesgo de oferta en 2028 limita el techo de convicción."
       },
       "catalizadores": {
-        "score": 68,
-        "just": "Earnings 23-dic-2026 como catalizador falsable claro; resolución (o escalada) de disputa laboral Taoyuan y evolución de pricing HBM4 2027-2028 son catalizadores adicionales de corto-mediano plazo."
+        "score": 72,
+        "just": "Earnings del 17-dic-2026 es el catalizador inmediato más claro y falsable; buyback desde el 9-dic, resolución de disputa laboral Taoyuan (mediación 4-dic) y nuevos contratos HBM4E (tipo Nvidia) son catalizadores adicionales de corto plazo."
       },
       "contrarian": {
-        "score": 40,
-        "just": "El consenso ultra-alcista (45/49 Buy, target +90-115%) y posicionamiento mediático masivo reducen el componente contrarian; Burry como voz bajista relevante es la única señal a favor de cautela, no de oportunidad contraria clara."
+        "score": 42,
+        "just": "El consenso ya es ampliamente alcista (40 Buy/5 Hold, upgrade de Goldman) y la narrativa de escasez de memoria está muy difundida; Burry sigue siendo la voz contraria relevante manteniendo puts bajistas pese a reducir riesgo en otras posiciones."
       }
     },
     "plan": {
-      "recomendacion": "Esperar gatillo",
-      "zona_compra": "$680–$760 (entre SMA200 $760 y soporte técnico reciente), con tramos adicionales si retesta $600–$650 en caso de nueva corrección",
-      "invalidacion": "Quiebre sostenido (varias sesiones con volumen) por debajo de $600, o guidance de margen bruto FY27 revisado a la baja en el earnings del 23-dic",
+      "recomendacion": "Esperar gatillo / posición inicial moderada",
+      "zona_compra": "$650-$720 (zona actual/SMA20), con tramos adicionales si retesta $550-$600 en caso de nueva corrección antes del earnings",
+      "invalidacion": "Quiebre sostenido por debajo de $550-$600 con volumen, o guidance de margen bruto FY27 revisado a la baja en el earnings del 17-dic-2026",
       "gatillos": [
-        "Earnings Q1 FY2027 (~23-dic-2026): validación del guidance de margen ~86% y de ingresos $61.500M",
-        "Resolución (o escalada) de la disputa laboral en Taoyuan con fecha confirmada",
-        "Confirmación/ruptura de contratos HBM4 2027-2028 y actualización de pricing de Samsung/SK Hynix",
-        "Avance de CXMT en capacidad DRAM o novedades en negociación Apple-CXMT"
+        "Earnings Q1 FY2027 (17-dic-2026): validación de ingresos $61.500M y margen bruto ~86,25%",
+        "Resultado de la mediación laboral en Taoyuan (4-dic-2026)",
+        "Inicio efectivo del programa de recompra de $35.000M (9-dic-2026)",
+        "Nuevos contratos HBM4E con hyperscalers/Nvidia o extensiones adicionales más allá de 2031"
       ],
       "horizonte": "6-18 meses",
-      "tamano": "Posición moderada (3-5% de cartera), inferior a la que justificaría el consenso de analistas, dado beta 2,1 y riesgo de reversión del ciclo",
+      "tamano": "Posición moderada (3-5% de cartera), dado beta ~2,4 y riesgo binario de oferta/demanda hacia 2028",
       "confianza": "media"
     }
   },
   "perfil": "Micron es uno de los tres grandes fabricantes mundiales de memoria DRAM, NAND y HBM, junto a Samsung y SK Hynix, y compite crecientemente con el fabricante chino estatal CXMT. Vende principalmente a hyperscalers y fabricantes de GPU/servidores de IA (HBM para aceleradores de cómputo), a fabricantes de móviles y PC, y al sector automotriz/industrial. Sus ingresos dependen críticamente del ciclo de precios de memoria, un commodity con oferta concentrada y demanda muy volátil: los superciclos alcistas (como el actual, impulsado por infraestructura de IA) pueden revertirse abruptamente si la oferta se normaliza o si la demanda de datacenters se modera. Requiere capex muy intensivo (nuevas fabs y nodos de proceso cuestan decenas de miles de millones de dólares) con largos plazos de retorno. Está expuesta a riesgo geopolítico relevante: restricciones de EE.UU. a tecnología de litografía hacia China, posibles represalias chinas, y la carrera de CXMT por cerrar la brecha tecnológica y de capacidad, todo lo cual puede alterar la estructura de pricing global de la industria de memoria en los próximos años.",
   "technical": {
-    "price": 798.44,
-    "change_1d_pct": -1.59,
-    "change_1w_pct": 15.72,
-    "rsi": 44.1,
-    "macd": -57.5424,
-    "macd_signal": -53.2702,
-    "sma20": 843.0265,
-    "sma50": 947.3736,
-    "sma200": 763.8938,
-    "ema12": 800.239,
-    "ema26": 857.7813,
-    "pct_vs_sma20": -5.29,
-    "pct_vs_sma50": -15.72,
-    "pct_vs_sma200": 4.52,
-    "volume_today": 27635648,
-    "volume_avg20": 29869485.0,
-    "volume_ratio": 0.93,
-    "volatility_30d": 78.41,
-    "sharpe": -1.19,
-    "sortino": -0.87,
-    "max_drawdown_1y": -43.14,
-    "price_percentile_1y": 57.0,
-    "vs_benchmark_30d_pct": -11.92,
-    "perf_1m_pct": -14.52,
-    "perf_ytd_pct": 170.54
+    "price": 719.51,
+    "change_1d_pct": -1.65,
+    "change_1w_pct": 11.22,
+    "rsi": 47.1,
+    "macd": -50.2259,
+    "macd_signal": -60.9038,
+    "sma20": 706.8415,
+    "sma50": 868.5768,
+    "sma200": 782.2429,
+    "ema12": 697.7063,
+    "ema26": 747.9322,
+    "pct_vs_sma20": 1.79,
+    "pct_vs_sma50": -17.16,
+    "pct_vs_sma200": -8.02,
+    "volume_today": 32151927,
+    "volume_avg20": 33286383.0,
+    "volume_ratio": 0.97,
+    "volatility_30d": 114.61,
+    "sharpe": -0.76,
+    "sortino": -0.53,
+    "max_drawdown_1y": -50.46,
+    "price_percentile_1y": 48.2,
+    "vs_benchmark_30d_pct": -16.45,
+    "perf_1m_pct": -19.2,
+    "perf_ytd_pct": 143.8
   },
   "risk": {
-    "volatility_30d": 78.41,
-    "sharpe": -1.19,
-    "sortino": -0.87,
-    "max_drawdown_1y": -43.14,
-    "n_days": 371,
+    "volatility_30d": 114.61,
+    "sharpe": -0.76,
+    "sortino": -0.53,
+    "max_drawdown_1y": -50.46,
+    "n_days": 377,
     "window": 30
   },
   "benchmark": {
     "ticker": "SP:SPX",
     "label": "S&P 500",
-    "relative_performance_30d": -11.92,
-    "relative_performance_ytd": 160.16,
-    "price_percentile_1y": 57.0,
+    "relative_performance_30d": -16.45,
+    "relative_performance_ytd": 136.19,
+    "price_percentile_1y": 48.2,
     "partial": false
   },
   "sourcesMeta": {
     "price": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "rsi_macd": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "smas_volume": {
       "origin": "TradingView scanner",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "benchmark": {
       "origin": "TradingView scanner",
       "symbol": "SP:SPX",
-      "fetched_at": "2026-11-12T23:51:09-03:00"
+      "fetched_at": "2026-12-02T18:51:31-03:00"
     },
     "risk_metrics": {
       "origin": "data/history/MU.json",
-      "n_days": 371
+      "n_days": 377
     }
   },
   "metricChanges": [
+    {
+      "ticker": "MU",
+      "date": "2026-11-30",
+      "metric": "precio_pct",
+      "from": 601.25,
+      "to": 690.46
+    },
+    {
+      "ticker": "MU",
+      "date": "2026-11-25",
+      "metric": "precio_pct",
+      "from": 778.31,
+      "to": 601.25
+    },
     {
       "ticker": "MU",
       "date": "2026-11-12",
@@ -227,13 +248,6 @@
       "metric": "precio_pct",
       "from": 795.23,
       "to": 690
-    },
-    {
-      "ticker": "MU",
-      "date": "2026-08-16",
-      "metric": "precio_pct",
-      "from": 855.34,
-      "to": 971.66
     }
   ],
   "trend": {
@@ -246,8 +260,8 @@
     "senales_techo": []
   },
   "change": {
-    "day": -1.59,
-    "week": 15.72
+    "day": -1.65,
+    "week": 11.22
   },
-  "reportDate": "13 de noviembre de 2026"
+  "reportDate": "3 de diciembre de 2026"
 }
