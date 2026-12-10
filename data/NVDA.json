@@ -4,7 +4,7 @@
  "statsList": [
   [
    "Precio",
-   "$152,55 (30-nov-2026)"
+   "$126.50 (10-dic-2026)"
   ],
   [
    "Rango 52 sem.",
@@ -12,234 +12,124 @@
   ],
   [
    "Market cap",
-   "~US$3,63T (companiesmarketcap, 29-nov-2026), -48% desde el ATH de ~$5,84T del 6-oct"
+   "~US$3,1T (estimado a $126,5); ATH ~$5,84T el 6-oct (-48%)"
   ],
   [
    "P/E",
-   "~15x trailing el 21-nov (mínimo en más de una década, bajo Microsoft y Broadcom), vs 28x en oct y 54,2x de media a 10 años (24/7 Wall St, 21-nov-2026)"
+   "~15x trailing (mínimo en más de una década; 54,2x media 10 años; 24/7 Wall St, 21-nov-2026)"
   ],
   [
    "Target consenso",
-   "~US$244,55 promedio (62 analistas, StockAnalysis, nov-2026); targets post-reinstalación de Huang entre $200 (Bernstein) y $270 (StoneX)"
+   "~US$244,55 promedio (62 analistas, StockAnalysis, nov-2026); rango $200 (Bernstein) – $270 (StoneX)"
   ],
   [
    "Próx. earnings",
-   "Q3 FY27 ya reportado 17-nov-2026: revenue $115.800M (+103% i.a.) y EPS no-GAAP $2,68, ambos sobre consenso; guía Q4 FY27 $130.000M ±3% sin China. Próximo reporte: Q4 FY27, ~24-feb-2027 (estimado)"
+   "Q4 FY27 ~24-feb-2027 (fecha estimada, no confirmada). Último: Q3 FY27 (17-nov): revenue $115.800M, EPS no-GAAP $2,68; guía Q4 $130.000M ±3% sin China"
   ],
   [
    "Técnico (auto)",
-   "RSI 39.3 · MACD -15.57 / señal -16.13 (TradingView, 30-nov-2026)"
+   "RSI 31.4 · MACD -15.11 / señal -14.76 (TradingView, 10-dic-2026)"
   ]
  ],
- "reportDate": "30 de noviembre de 2026",
+ "reportDate": "10 de diciembre de 2026",
  "change": {
-  "day": 1.37,
-  "week": 1.37
+  "day": -4.76,
+  "week": -8.87
  },
  "events": [
   {
-   "date": "2026-12-01",
-   "label": "Huang comparece ante comités de la Cámara (a puerta cerrada)",
+   "date": "2026-12-10",
+   "label": "Huang testifica ante el Comité de Inteligencia de la Cámara (sesión clasificada; CNBC la sitúa el 10 o 11-dic)",
    "kind": "corporate",
-   "info": "Entrevista transcrita (no pública) ante los comités de Asuntos Exteriores, Inteligencia y el Select Committee sobre China de la Cámara de Representantes, por cumplimiento de controles de exportación a China. No hay 'consenso' numérico: el mercado mirará si surgen nuevas revelaciones que agraven el caso (Axios/CNBC, 17-nov-2026)."
-  },
-  {
-   "date": "2026-12-03",
-   "label": "Huang testifica ante el Senate Banking Committee (pública)",
-   "kind": "corporate",
-   "info": "Audiencia pública, el evento de mayor riesgo binario de corto plazo: foco en presunto incumplimiento de controles de exportación a China y en la pesquisa de la SEC sobre contabilidad. Un tono conciliador o sin cargos nuevos sería catalizador positivo; revelaciones adicionales podrían gatillar otra liquidación (The Hill/Forbes, 17-nov-2026)."
-  },
-  {
-   "date": "2026-12-09",
-   "label": "Reunión del FOMC (decisión de tasas)",
-   "kind": "macro",
-   "info": "Decisión el 9-dic a las 14:00 ET, con proyecciones económicas actualizadas; el mercado parte del rango vigente 3,75%-4,00%. Un tono menos restrictivo reduciría el costo de capital de toda la cadena de IA (financecalendar.com/weex, nov-2026)."
+   "info": "Sesión a puerta cerrada: gran parte de lo hablado no será público, así que el mercado reaccionará a filtraciones y declaraciones posteriores de los legisladores. Se mira si surgen nuevos hechos sobre Megaspeed y desvío de chips a China (CNBC, 10-dic-2026)."
   },
   {
    "date": "2027-02-24",
    "label": "Earnings Q4 FY2027 (fecha estimada)",
    "kind": "earnings",
-   "info": "Fecha aún no confirmada por NVIDIA (estimación basada en el calendario fiscal histórico, ~24-feb-2027). El mercado buscará confirmación de la guía Q4 FY27 ($130.000M ±3% sin China) y el primer trimestre completo con el ramp de Vera Rubin NVL72 (días.to/edgr.news, nov-2026)."
+   "info": "Fecha no confirmada por NVIDIA (estimada por calendario fiscal histórico). Foco: cumplimiento de la guía de $130.000M ±3% sin China, ramp de Vera Rubin NVL72 y avance de las investigaciones/debilidades de control interno reveladas en el 10-Q."
   }
  ],
  "sections": {
-  "resumen": "NVDA cotiza en $152,55 tras el mes más turbulento de su historia. HECHO: Jensen Huang renunció como CEO el 11-nov en medio de acusaciones de infidelidad, incluida una relación con una mujer bajo sospecha de espionaje para China (Al Jazeera, 12-nov-2026); Reuters reveló el 20-nov que la SEC investiga la contabilidad de la empresa, ligada a cambios de 2025 en el reporte geográfico de ingresos (Bloomberg, 20-nov-2026). HECHO: el 17-nov reportó Q3 FY27 récord — revenue $115.800M (+103% i.a.) y EPS no-GAAP $2,68, ambos sobre consenso, con guía Q4 de $130.000M ±3% sin China. El Board reinstaló a Huang el 23-nov; la acción saltó +31% y devolvió casi todo. LECTURA: negocio intacto, gobierno corporativo en entredicho; las audiencias del Congreso del 1 y 3-dic son la próxima prueba.",
-  "fundamental": "- HECHO: Q3 FY27 revenue $115.800M (+103% i.a., +20% trim.) vs consenso $109.080M; Data Center $107.600M (+110% i.a.) (Vested Finance/Gurufocus, 17-nov-2026).\n- HECHO: EPS GAAP $2,70 / no-GAAP $2,68 vs consenso ~$2,50; margen bruto GAAP 74,8% (VLSI.kr, 17-nov-2026).\n- HECHO: guía Q4 FY27 $130.000M ±3%, sin cómputo de centros de datos a China; Vera Rubin NVL72 ya embarcando a hyperscalers (VLSI.kr, 17-nov-2026).\n- HECHO: la SEC investiga posibles irregularidades contables ligadas a cambios de 2025 en el reporte geográfico de ingresos; alcance y antigüedad de la pesquisa aún no determinados (Reuters/Bloomberg, 20-nov-2026).\n- LECTURA: el negocio operativo no mostró grietas en el trimestre — el riesgo que golpeó al precio es de gobierno corporativo y disclosure, no de demanda.",
-  "valuacion": "- HECHO: P/E cayó a ~15x trailing el 21-nov (mínimo en más de una década, bajo Microsoft y Broadcom) desde 28x en octubre, antes de recuperar algo con el rebote (24/7 Wall St, 21-nov-2026).\n- HECHO: market cap ~US$3,63T a $152,55, -48% desde el ATH de ~$5,84T del 6-oct (companiesmarketcap, 29-nov-2026).\n- HECHO: target promedio de 62 analistas ~$244,55 tras el beat de Q3 (StockAnalysis, nov-2026); targets individuales post-reinstalación de Huang entre $200 (Bernstein) y $270 (StoneX) (24/7 Wall St, 24-nov-2026).\n- LECTURA: el mercado sigue pagando el mismo negocio con el descuento histórico más amplio del año pese a resultados récord — el castigo es casi puramente narrativo/de gobierno corporativo.",
-  "tecnico": "- Precio $152,55 (RSI 39,3, percentil 1A 23,6%): muy por debajo de SMA20 (-8,5%), SMA50 (-24,1%) y SMA200 (-24,7%) (TradingView, 30-nov-2026).\n- MACD -15,57 apenas sobre su señal -16,13: primer indicio de pérdida de momentum bajista tras el mínimo intradía de $124,50 del 20-nov (Investing.com, 20-nov-2026).\n- Volumen 1,12x el promedio 20d: participación algo elevada, sin señal de capitulación adicional tras el repunte del 23-nov.\n- El rebote de +31% del 23-nov (mejor día desde 2003) se desinfló casi por completo en 48 horas: volatilidad extrema, estructura técnica aún sin confirmar piso.\n- LECTURA: percentil de 1 año en zona de sobreventa histórica — condición necesaria pero no suficiente para un giro; falta reconquistar la SMA50 (~$201).",
-  "catalizadores": "**Catalizadores:**\n- Audiencias en el Congreso de EE.UU.: Huang comparece el 1-dic (comités de la Cámara, a puerta cerrada) y el 3-dic (Senate Banking, pública) por cumplimiento de controles de exportación.\n- FOMC del 9-dic: una señal menos restrictiva reduciría el costo de capital de toda la cadena de IA.\n- Resolución o acotamiento del alcance de la pesquisa de la SEC reduciría la prima de riesgo por gobierno corporativo.\n- Ramp de Vera Rubin NVL72 ya en curso con hyperscalers: próxima confirmación en el reporte de Q4 FY27 (~24-feb-2027).\n\n**Riesgos (por materialidad):**\n- Pesquisa de la SEC sobre contabilidad: si deriva en cargos o un restatement, el daño reputacional y legal sería material y de pérdida potencialmente permanente, no solo de precio.\n- Gobierno corporativo: la salida y reinstalación de Huang en 11 días expuso fragilidad del Board; una recurrencia de inestabilidad en el liderazgo es un riesgo real.\n- Escrutinio del Congreso sobre cumplimiento de controles de exportación a China, con riesgo de sanciones o restricciones adicionales.\n- Contagio sectorial: dudas sobre el retorno del capex de IA de los hyperscalers persisten pese al beat de NVIDIA.",
-  "sentimiento": "- HECHO: 7 semanas consecutivas a la baja hasta el 20-nov, la peor racha desde la crisis de 2008, con ~US$2,6T de capitalización perdida (CNBC, 20-nov-2026).\n- HECHO: el 23-nov la acción saltó +31,2% (mejor día desde 2003) tras la reinstalación de Huang, pero devolvió la mayor parte de la ganancia en 48 horas (Yahoo Finance, 24-nov-2026).\n- HECHO: Baird, Morgan Stanley, Bernstein y Evercore recortaron targets entre el 11 y 13-nov citando incertidumbre de liderazgo, no fundamentos (Investinglive/Yahoo, nov-2026).\n- LECTURA contrarian: pánico de magnitud histórica + negocio operativo sin grietas es, por definición, terreno fértil para sobre-reacción — pero el gatillo (SEC, Congreso) es un riesgo real, no solo narrativa.",
-  "conclusion": "NVDA combina el mejor trimestre de su historia (Q3 FY27: $115.800M, +103%, guía Q4 de $130.000M) con la crisis de gobierno corporativo más severa de su historia: renuncia y reinstalación de Huang en 11 días, pesquisa de la SEC por contabilidad y audiencias en el Congreso el 1 y 3-dic. La caída de -48% desde el máximo es mayormente narrativa, no operativa, pero el desenlace legal/regulatorio es genuinamente incierto y binario. La valuación (~15-18x trailing) es la más barata en una década. Acumular en zona $130-155 con posición acotada hasta ver el resultado de las audiencias; invalidar si la SEC confirma cargos o el Board vuelve a tambalear."
+  "resumen": "NVDA cotiza en $126,50, a solo 1,6% de su mínimo de 52 semanas ($124,50) y -48% desde el máximo. HECHO: el 10-Q tardío (9-dic) reveló investigaciones de SEC, DOJ y Commerce ligadas a Megaspeed, una citación de gran jurado de dic-2025, ocho demandas de accionistas, debilidades materiales de control interno y posibles multas por entregas a Taiwán (CNBC/Fortune/StockAnalysis, 9-10-dic-2026). Huang testificó en público el 3-dic y enfrentó duras preguntas bipartidistas (Yahoo Finance, 3-dic-2026). El negocio no muestra grietas (Q3 FY27: $115.800M, +103%; guía Q4 $130.000M), pero el riesgo legal pasó de especulación a documento oficial. LECTURA: valuación de ~15x con fundamentos intactos; el desenlace regulatorio sigue siendo el factor binario.",
+  "fundamental": "- HECHO: Q3 FY27 revenue $115.800M (+103% i.a.), EPS no-GAAP $2,68, ambos sobre consenso; guía Q4 $130.000M ±3% sin China (Gurufocus/VLSI.kr, 17-nov-2026).\n- HECHO: el 10-Q (9-dic) reporta debilidades materiales de control interno, que forzaron el retraso de la presentación (investinglive/Fortune, 9-10-dic-2026).\n- HECHO: SEC, DOJ y Commerce investigan Megaspeed y cumplimiento de controles de exportación; la empresa no puede estimar la pérdida posible (CNBC, 9-dic-2026).\n- HECHO: advierte que entregas vinculadas a 'un cliente' en Taiwán podrían haber violado normas de EE.UU., con multas potencialmente materiales (Fortune, 10-dic-2026).\n- LECTURA: la operación sigue sana; el deterioro es de gobierno, control interno y contingencias legales aún no cuantificables.",
+  "valuacion": "- HECHO: P/E ~15x trailing, mínimo en más de una década vs 54,2x de media a 10 años (24/7 Wall St, 21-nov-2026); el precio actual es similar al de ese cálculo.\n- HECHO: market cap ~US$3,1T estimado a $126,5, vs ATH ~$5,84T del 6-oct (companiesmarketcap, nov-2026; cálculo propio).\n- HECHO: target promedio ~$244,55 (62 analistas, StockAnalysis, nov-2026); rango $200–$270 tras la reinstalación de Huang. Targets posiblemente desactualizados frente a las nuevas revelaciones del 10-Q.\n- LECTURA: precio en percentil 1,7% de su rango anual; el mercado ya descuenta una parte relevante del riesgo legal, pero no una multa o restatement severos.",
+  "tecnico": "- Precio $126,50, RSI 31,4, MACD -15,11 vs señal -14,76 (TradingView, 10-dic-2026): sobreventa moderada, sin divergencia alcista aún.\n- Bajo SMA20 (-14,4%), SMA50 (-32,3%) y SMA200 (-36,9%); percentil 1A de 1,7% y caída de -27% en el último mes.\n- Volumen 0,67x el promedio de 20 días: la nueva caída ocurre con volumen vendedor seco, señal tenue de agotamiento.\n- El mínimo del 20-nov ($124,50) es el soporte clave; su pérdida abriría un terreno sin referencia.\n- LECTURA: el piso se está retesteando, no construyendo: falta un mínimo creciente y reconquista de la SMA20 (~$148).",
+  "catalizadores": "**Catalizadores:**\n- Declaraciones tras la sesión clasificada del Comité de Inteligencia (10/11-dic): sin nuevos hallazgos serían alivio.\n- Cuantificación o cierre acotado de las investigaciones de SEC/DOJ/Commerce.\n- Remediación de las debilidades de control interno y resultados limpios en el próximo 10-K/10-Q.\n- Earnings Q4 FY27 (~24-feb-2027): confirmación de la guía de $130.000M y del ramp de Vera Rubin.\n\n**Riesgos (por materialidad):**\n- Cargos penales o multas materiales por Megaspeed/Taiwan: pérdida potencialmente permanente de valor y reputación.\n- Restatement o hallazgos contables de la SEC, dado el control interno débil.\n- Demandas de accionistas (8 a la fecha) y nueva inestabilidad en el Board o liderazgo.\n- Presión sobre el capex de IA de los hyperscalers y mayores restricciones de exportación.",
+  "sentimiento": "- HECHO: Huang enfrentó duras preguntas de ambos partidos en el Senado y reconoció que equipos con procesadores NVIDIA fueron contrabandeados a China (Yahoo Finance, 3-dic-2026).\n- HECHO: la acción subió tras presentarse el 10-Q, por alivio de que las revelaciones fueran menos dañinas de lo temido (CNBC, 10-dic-2026), pero el precio cierra la semana en nuevos mínimos cercanos.\n- HECHO: 62 analistas mantienen un target promedio ~$244,55; los recortes de nov. citaron liderazgo, no demanda (StockAnalysis/Investinglive, nov-2026).\n- LECTURA contrarian: pesimismo amplio con operación estable es combustible, pero el ancla legal es real y documentada, por lo que no es pánico puramente narrativo.",
+  "conclusion": "NVDA llega a $126,50 con el negocio en su mejor momento (+103% i.a., guía $130.000M) y el marco legal en su peor: el 10-Q confirmó investigaciones de SEC/DOJ/Commerce, citación de gran jurado, ocho demandas y debilidades de control interno. A ~15x trailing y cerca del mínimo de 52 semanas, la asimetría es atractiva, pero el desenlace es binario y no cuantificable. Acumular de forma escalonada en $110–135 con posición acotada; invalidar ante cargos formales, restatement o cierre bajo $110. Confianza: media (FOMC del 9-dic: resultado no verificable en esta corrida)."
  },
  "scores": {
   "tecnica": {
-   "score": 52,
-   "just": "El precio quedó ~24-25% bajo sus tres medias móviles tras el mínimo de $124,50 del 20-nov, pero el MACD empezó a converger hacia su señal y el RSI (39,3) ya no marca sobreventa extrema — primeros indicios de un piso en construcción, aún sin confirmar. No premia el rebote vertical del 23-nov (que se desinfló en 48 horas) ni castiga más allá el drawdown ya ocurrido."
+   "score": 48,
+   "just": "Precio a 1,6% del mínimo anual, RSI 31 y volumen vendedor seco (0,67x) sugieren agotamiento incipiente, pero no hay mínimos crecientes ni divergencia RSI/precio ni reconquista de medias. Se retestea el piso en lugar de construirlo."
   },
   "fundamental": {
-   "score": 68,
-   "just": "Q3 FY27 fue récord (revenue +103%, guía Q4 sobre consenso, Vera Rubin rampando), pero la pesquisa de la SEC sobre cambios contables de 2025 introduce una duda real sobre la calidad del disclosure que no existía en el ciclo anterior — de ahí el recorte frente al informe de octubre."
+   "score": 62,
+   "just": "Operación récord (+103% i.a., guía $130.000M), pero el 10-Q añadió debilidades materiales de control interno e investigaciones múltiples que cuestionan la calidad del disclosure. Baja 6 puntos frente al informe de nov."
   },
   "sentimiento": {
-   "score": 58,
-   "just": "Lectura mixta: el pánico de 7 semanas (peor racha desde 2008) y el rebote fallido del 23-nov son sobre-reacción clásica si el negocio sigue intacto, pero a diferencia de episodios anteriores el miedo tiene un ancla real (SEC, Congreso) que impide leerlo en contrario de forma pura."
+   "score": 60,
+   "just": "Pesimismo extenso y consenso aún comprador con targets muy sobre el precio dan lectura contrarian, atenuada porque el miedo tiene ancla legal documentada (subpoena, demandas) y la reacción al 10-Q fue solo de alivio parcial."
   },
   "riesgo": {
-   "score": 42,
-   "just": "La caída ya ocurrida amplía el margen de seguridad del negocio, pero se ve superada por riesgo estructural nuevo y de pérdida potencialmente permanente: pesquisa de la SEC sobre contabilidad, fragilidad de gobierno corporativo expuesta en 11 días, y escrutinio del Congreso sobre cumplimiento de controles de exportación."
+   "score": 38,
+   "just": "El descuento aumenta el margen de seguridad, pero el riesgo de pérdida permanente creció: gran jurado, posibles multas materiales, control interno débil y ocho demandas. Dependencia binaria del desenlace regulatorio."
   },
   "conviccion": {
-   "score": 55,
-   "just": "La asimetría de precio mejoró (upside a consenso ~60% desde $152,55 vs soporte en el mínimo de nov. a -18%), pero la tesis ya no es puramente de negocio: depende de un desenlace legal/regulatorio binario y todavía no verificable, lo que reduce la convicción pese al mayor descuento."
+   "score": 52,
+   "just": "Asimetría alta (~+93% a consenso vs -12% al mínimo de nov.), pero la tesis depende de un resultado legal no verificable. Tesis falsable: cargos formales o restatement la invalidan."
   }
  },
  "sources": [
-  "Al Jazeera, 12/11/2026 - Why did Nvidia CEO Jensen Huang resign, and who is Colette Kress?",
-  "CNBC, 11/11/2026 - Nvidia CEO Jensen Huang resignation announcement",
-  "Bloomberg/Reuters, 20/11/2026 - Wall Street regulator probing Nvidia's accounting",
-  "Investing.com, 20/11/2026 - Exclusive: US SEC's Nvidia probe is examining potential accounting issues",
-  "CNBC, 20/11/2026 - Nvidia's 7-week losing streak is longest since 2008 financial crisis",
-  "Investing.com, 20/11/2026 - Nvidia stock hits 52-week low at $124.50 (close $125.53)",
-  "NVIDIA 8-K / Vested Finance, 17/11/2026 - NVIDIA Q3 FY2027 results: $115.8B revenue, Rubin takes off",
-  "Gurufocus, 17/11/2026 - NVIDIA Corp Reports Q3 Fiscal 2027 Earnings: EPS $2.70, revenue $115.8B",
-  "VLSI.kr, 17/11/2026 - NVIDIA Q3 FY2027 Results: $115.8B revenue, margin guide, Vera Rubin NVL72 shipped",
-  "Investinglive/24-7 Wall St, 11-13/11/2026 - Bernstein halves Nvidia target to $200, third broker in two days",
-  "Yahoo Finance, 24/11/2026 - Evercore slashed NVDA price target 60% to $186 after Huang quit",
-  "24/7 Wall St, 21/11/2026 - Nvidia Stock Has Crashed 48% and Now Trades at 15 Times Earnings",
-  "24/7 Wall St, 24/11/2026 - NVIDIA Added About $1 Trillion in Minutes on Huang's Return",
-  "StockAnalysis.com, nov-2026 - NVDA analyst consensus: 62 analysts, average target $244.55",
-  "Make Tech Easier / CEO Economy, 23-24/11/2026 - Nvidia reinstates Jensen Huang as CEO, stock jumps 31%, then fades",
-  "The Fool, 29/11/2026 - Nvidia Stock Fell Below $150 Again, Even With Jensen Huang Back",
-  "Axios/CNBC, 17/11/2026 - Jensen Huang agrees to testify before Congress, House Dec 1 / Senate Banking Dec 3",
-  "The Hill, 17/11/2026 - Senate Banking panel sets Huang testimony for Dec. 3",
-  "financecalendar.com/weex, nov-2026 - FOMC Rate Decision, next release Wednesday 9 December 2026",
-  "companiesmarketcap.com, 29/11/2026 - NVIDIA (NVDA) market capitalization"
+  "CNBC, 09/12/2026 - Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed",
+  "CNBC, 10/12/2026 - Nvidia 10-Q details probes as Jensen Huang faces hearing",
+  "Fortune, 10/12/2026 - Nvidia discloses subpoena over Megaspeed; 'one customer' in Taiwan",
+  "StockAnalysis, dic-2026 - Nvidia 10-Q reveals grand jury subpoena, possible export fines and 8 shareholder lawsuits",
+  "Investinglive, dic-2026 - Nvidia's 10-Q signals the Huang investigations are only beginning",
+  "Yahoo Finance / CNBC, 03/12/2026 - Huang Senate Banking testimony",
+  "SEC EDGAR, 09/12/2026 - NVIDIA Form 10-Q (nvda-20261025)",
+  "Gurufocus / VLSI.kr, 17/11/2026 - NVIDIA Q3 FY2027 results",
+  "24/7 Wall St, 21/11/2026 - Nvidia trades at 15 times earnings",
+  "StockAnalysis.com, nov-2026 - NVDA analyst consensus",
+  "TradingView, 10/12/2026 - datos técnicos"
  ],
  "opportunity": {
   "cats": {
    "valuacion_hist": {
-    "score": 82,
-    "just": "P/E cayó a ~15x trailing el 21-nov (mínimo en más de una década) desde 28x en oct y 54,2x de media a 10 años; percentil de precio 1A en 23,6%, cerca de su propio mínimo de 52 semanas ($124,50, 20-nov)."
+    "score": 85,
+    "just": "P/E ~15x vs 54,2x de media a 10 años; percentil de precio 1A de 1,7%, pegado al mínimo de 52 semanas ($124,50)."
    },
    "calidad": {
-    "score": 68,
-    "just": "El negocio core (Data Center, Vera Rubin) sigue sin grietas operativas tras el beat de Q3, pero la pesquisa de la SEC por contabilidad y la fragilidad de gobierno corporativo expuesta en noviembre bajan la nota frente a octubre, cuando la calidad era casi intachable."
+    "score": 62,
+    "just": "Core (Data Center, Vera Rubin) intacto con +103% i.a., pero debilidades materiales de control interno, investigaciones y fragilidad de gobierno bajan la calidad frente a un negocio antes casi intachable."
    },
    "asimetria": {
-    "score": 72,
-    "just": "Upside a consenso (~$244,55, 62 analistas) de ~60% desde $152,55 vs soporte en el mínimo de nov. ($124,50, -18%); la relación mejoró frente a oct, pero el desenlace legal/regulatorio agrega una cola de riesgo binaria no capturada en los niveles técnicos."
+    "score": 68,
+    "just": "Upside a consenso (~$244,55) de ~93% vs soporte $124,50 (-2%) y zona de invalidación $110 (-13%); ratio atractivo, pero con cola binaria legal no capturada por niveles técnicos."
    },
    "catalizadores": {
-    "score": 62,
-    "just": "Calendario cargado y fechado (audiencias del Congreso el 1 y 3-dic, FOMC el 9-dic, próximo earnings ~24-feb-27), pero el resultado de las audiencias y de la pesquisa de la SEC puede ser catalizador tanto negativo como positivo."
+    "score": 58,
+    "just": "Ruta fechada: sesión clasificada del Congreso (dic), cuantificación de investigaciones, earnings ~24-feb-2027; los hitos legales pueden ser positivos o negativos."
    },
    "contrarian": {
-    "score": 74,
-    "just": "Capitulación de magnitud histórica (peor racha semanal desde 2008, -48% desde el ATH) con consenso de analistas todavía mayoritariamente comprador y targets por sobre el precio actual — configuración contrarian clásica, moderada porque parte del miedo responde a un riesgo real y no solo a narrativa."
+    "score": 72,
+    "just": "Caída de -48% con consenso comprador y fundamentos estables es configuración contrarian clásica, moderada por el riesgo legal real."
    }
   },
   "plan": {
    "recomendacion": "Acumular en zona",
-   "zona_compra": "US$130-155 (entre el mínimo de nov. de $124,50 y el precio actual, bien bajo la SMA50 de ~$201)",
-   "invalidacion": "La SEC presenta cargos formales o exige un restatement contable, o el Board vuelve a remover a Huang / pierde el respaldo de los principales clientes hyperscalers",
+   "zona_compra": "US$110-135 (entorno del mínimo de nov. $124,50; escalonar)",
+   "invalidacion": "Cargos formales/multas materiales de DOJ-SEC, restatement contable, nueva remoción de Huang, o cierre semanal bajo $110",
    "gatillos": [
-    "Audiencias del Congreso (1 y 3-dic) sin revelaciones nuevas que agraven el caso de exportación",
-    "Señal de la SEC de cierre o acotamiento de la pesquisa sin cargos materiales",
-    "Reconquista técnica de la SMA50 (~$201) con volumen sostenido"
+    "Sesión del Comité de Inteligencia sin revelaciones nuevas",
+    "Mínimo creciente sobre $124,50 y reconquista de SMA20 (~$148) con volumen",
+    "Cuantificación acotada de las contingencias legales en comunicados o 10-K"
    ],
    "horizonte": "6-18 meses",
-   "tamano": "Posición acotada y escalonada — el riesgo legal/regulatorio es binario y aún no verificable, más allá de la volatilidad de precio ya conocida",
+   "tamano": "Posición acotada y escalonada en 3 tramos; riesgo legal binario además de volatilidad de ~63%",
    "confianza": "media"
   }
- },
- "technical": {
-  "price": 152.55,
-  "change_1d_pct": 1.37,
-  "change_1w_pct": 1.37,
-  "rsi": 39.3,
-  "macd": -15.5703,
-  "macd_signal": -16.1282,
-  "sma20": 166.7145,
-  "sma50": 200.883,
-  "sma200": 202.5044,
-  "ema12": 157.0337,
-  "ema26": 172.604,
-  "pct_vs_sma20": -8.5,
-  "pct_vs_sma50": -24.06,
-  "pct_vs_sma200": -24.67,
-  "volume_today": 282622352,
-  "volume_avg20": 252094654.0,
-  "volume_ratio": 1.12,
-  "volatility_30d": 44.46,
-  "sharpe": -2.23,
-  "sortino": -1.53,
-  "max_drawdown_1y": -37.59,
-  "price_percentile_1y": 23.6,
-  "vs_benchmark_30d_pct": -23.24,
-  "perf_1m_pct": -26.99,
-  "perf_ytd_pct": -19.64
- },
- "risk": {
-  "volatility_30d": 44.46,
-  "sharpe": -2.23,
-  "sortino": -1.53,
-  "max_drawdown_1y": -37.59,
-  "n_days": 384,
-  "window": 30
- },
- "benchmark": {
-  "ticker": "SP:SPX",
-  "label": "S&P 500",
-  "relative_performance_30d": -23.24,
-  "relative_performance_ytd": -26.42,
-  "price_percentile_1y": 23.6,
-  "partial": false
- },
- "sourcesMeta": {
-  "price": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-11-30T21:50:34-03:00"
-  },
-  "rsi_macd": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-11-30T21:50:34-03:00"
-  },
-  "smas_volume": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-11-30T21:50:34-03:00"
-  },
-  "benchmark": {
-   "origin": "TradingView scanner",
-   "symbol": "SP:SPX",
-   "fetched_at": "2026-11-30T21:50:34-03:00"
-  },
-  "risk_metrics": {
-   "origin": "data/history/NVDA.json",
-   "n_days": 384
-  }
- },
- "metricChanges": [
-  {
-   "ticker": "NVDA",
-   "date": "2026-11-25",
-   "metric": "precio_pct",
-   "from": 162.85,
-   "to": 149.3
-  },
-  {
-   "ticker": "NVDA",
-   "date": "2026-09-02",
-   "metric": "percentil_1y",
-   "from": 61.3,
-   "to": 83.3
-  }
- ],
- "trend": {
-  "piso": 0,
-  "techo": 0,
-  "max": 7,
-  "senales_piso": [],
-  "senales_techo": []
  },
  "perfil": "NVIDIA diseña —sin fabricar— los aceleradores, las redes y el stack de software que sostienen el entrenamiento y la inferencia de IA, y los vende a hyperscalers, fabricantes de servidores y laboratorios; las GPUs de videojuegos son hoy accesorias. En el FY2026 ingresó US$215.900M (+65%) con margen operativo del 60%, de los cuales Data Center fue US$193.700M: casi el 90% del total, con redes creciendo +142%. El core es entonces un solo producto vendido a muy pocos compradores: dos clientes directos concentraron el 36% de los ingresos y tres suman el 54% del último trimestre, con concentración indirecta aún mayor en media docena de hyperscalers cuyo capex de IA se financia en parte con deuda. El moat combina CUDA y quince años de ecosistema de software, la integración a escala de rack y una cadencia anual de plataforma que obliga a competir contra un blanco móvil; lo erosionan los chips propios de sus propios clientes. Lo estructural: dependencia total de TSMC y del empaquetado CoWoS, oligopolio de HBM, controles de exportación que cerraron China, y una ciclicidad semiconductora que este modelo aún no ha atravesado a esta escala."
 }
