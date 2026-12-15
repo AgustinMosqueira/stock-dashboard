@@ -1,265 +1,280 @@
 {
-  "ticker": "HDSY",
-  "company": "Harmonic Drive Systems Inc. (6324)",
-  "statsList": [
-    [
-      "Precio",
-      "¥4,481 (2-dic-2026)"
-    ],
-    [
-      "Listado",
-      "Bolsa de Tokio: 6324"
-    ],
-    [
-      "Rango 52 sem.",
-      "¥2,950 – ¥9,150 (stockanalysis.com, dic-2026)"
-    ],
-    [
-      "Próximo resultado/teleconferencia",
-      "Teleconferencia Q2 FY3/27 celebrada 18/19-nov-2026 (CEO Maruyama); próximo resultado trimestral: Q3 FY3/27, estimado feb-2027 (fecha exacta aún no confirmada por la empresa)"
-    ],
-    [
-      "Guidance FY3/27 (revisado 11-nov-2026, reafirmado en teleconferencia del 19-nov)",
-      "Ventas ¥78,000M (antes ¥74,500M) · Beneficio operativo ¥10,200M (antes ¥8,500M) · Beneficio ordinario ¥10,000M · Dividendo anual ¥28 (antes ¥20): interim ¥12 (pago iniciado 4-dic-2026) + final ¥16"
-    ],
-    [
-      "Técnico (auto)",
-      "RSI 48.4 · MACD -290.10 / señal -363.02 (TradingView, 2-dic-2026)"
-    ]
+ "ticker": "HDSY",
+ "company": "Harmonic Drive Systems Inc. (6324)",
+ "statsList": [
+  [
+   "Precio",
+   "¥4,823 (10-dic-2026)"
   ],
-  "events": [
-    {
-      "date": "2027-02-01",
-      "label": "Resultados Q3 FY3/27 (estimado, no confirmado oficialmente)",
-      "kind": "earnings",
-      "info": "Fecha estimada por patrón histórico de publicación trimestral; HDS no ha confirmado fecha exacta aún. Se espera actualización de progreso de pedidos de humanoides y evolución de márgenes tras el fuerte 1S FY3/27."
-    },
-    {
-      "date": "2026-12-04",
-      "label": "Inicio de pago de dividendo interino (¥12/acción)",
-      "kind": "corporate",
-      "info": "Comienza el pago a accionistas registrados del dividendo interino de ¥12 por acción, parte del dividendo anual elevado a ¥28 (confirmado tras resultados del 11-nov)."
-    }
+  [
+   "Listado",
+   "Bolsa de Tokio: 6324"
   ],
-  "sections": {
-    "resumen": "Tras el fuerte beat de resultados del 11-nov-2026 (ventas +29.8%, beneficio operativo ~9x YoY, pedidos +70-87% YoY), Harmonic Drive Systems celebró su teleconferencia el 18/19-nov confirmando el guidance revisado (ventas ¥78,000M, beneficio operativo ¥10,200M) y Jefferies pasó a Buy (desde Underperform) con PT ¥10,000, sumándose a Goldman Sachs. El dividendo interino de ¥12 comenzó a pagarse el 4-dic. Sin embargo, persiste un riesgo estructural creciente: la cuota global de HDSY en unidades habría caído de >70% histórico a ~20% actual ante el avance agresivo de competidores chinos (Leaderdrive, Laifual) con reductores 30-40% más baratos.",
-    "fundamental": "- HECHO: teleconferencia de resultados celebrada 18/19-nov-2026 con CEO Maruyama confirmó guidance revisado (ventas ¥78,000M, beneficio operativo +¥1,700M vs plan anterior) y detalló pedidos de semiconductores (+178% YoY) y médicos por encima de plan (Seeking Alpha/Webull/Gurufocus, 18-19-nov-2026).\n- HECHO: dividendo interino de ¥12/acción inició pago el 4-dic-2026; dividendo anual total confirmado en ¥28 (¥12 interino + ¥16 final), vs. ¥20 previo.\n- HECHO: expansión de capacidad del 33% en la planta de Beverly, Massachusetts (USD 8.45M de capex) programada para completarse en dic-2026, reforzando oferta en Norteamérica (cirugía robótica, semiconductores, robots IA).\n- RIESGO ESTRUCTURAL: según análisis de cadena de suministro de robots humanoides, la cuota global de HDSY en unidades habría caído de >70% histórico a ~20% actual, con Leaderdrive y Zhejiang Laifual liderando ahora en China; precios de reductores armónicos chinos cayeron de ~RMB2,000 a ~RMB800, 30-40% por debajo de precios japoneses.\n- LAGUNA: TDnet publicó el 1-dic-2026 un informe '[Delayed] Financial Results for 1st-Half FY3/27' (aparente reenvío/corrección del informe semestral); no se encontró en fuentes en inglés la razón específica del retraso — declarado como laguna de información.",
-    "valuacion": "- HECHO: Jefferies elevó su calificación a Buy (desde Underperform) con precio objetivo ¥10,000 (desde ¥3,000) en torno al 11-nov-2026, sumándose a Goldman Sachs (Buy, PT ¥10,000, 12-nov-2026).\n- HECHO: consenso ampliado de 10 analistas (investing.com, dic-2026): PT promedio ¥7,597 (rango ¥3,300-¥11,000), recomendación Buy (7 Compra/2 Mantener/1 Vender), implicando upside promedio +54% vs. precio actual.\n- LECTURA: con dos upgrades mayores (Jefferies, Goldman) tras el beat, el re-rating institucional está más confirmado que en el informe anterior, pero el rango de PT (¥3,300-¥11,000) muestra alta dispersión y persiste incertidumbre sobre sostenibilidad de márgenes.\n- LECTURA: el riesgo de pérdida de cuota estructural frente a competidores chinos más baratos no está plenamente incorporado en los múltiplos; si el mercado empieza a valorar ese riesgo, los PT elevados podrían no materializarse pese al buen trimestre reciente.",
-    "tecnico": "- HECHO (datos ya calculados, technical object): RSI 48.4 (neutral) y MACD -290.10 vs señal -363.02 — el histograma sigue negativo pero la distancia entre MACD y señal se ha estrechado desde el informe anterior (-317.5/-300.3), compatible con el patrón de 'posible cruce alcista' aunque aún no confirmado.\n- HECHO: precio ¥4,481 (2-dic), +0.52% 1 día, +12.79% 1 semana: fuerte recuperación de corto plazo.\n- HECHO: precio aún bajo SMA50 (-14.59%) y SMA200 (-20.39%), aunque ya por encima de SMA20 (+3.01%): la tendencia de mediano/largo plazo sigue bajista pese al repunte.\n- HECHO: volatilidad 30d extrema (114.96%), Sharpe/Sortino negativos (-0.72), max drawdown 1 año de -58.29%: perfil de riesgo técnico muy elevado.\n- HECHO: percentil de precio a 1 año de solo 20.9%, rendimiento 30d -9.28% vs. Nikkei 225 (underperformance relativa pese al rebote de precio absoluto).",
-    "catalizadores": "**Catalizadores:**\n- Resultados Q3 FY3/27 (estimados feb-2027): primera confirmación de si el ritmo de pedidos de semiconductores/médicos/humanoides se mantiene tras el guidance revisado.\n- Doble upgrade institucional (Jefferies + Goldman, ambos Buy ¥10,000) podría atraer flujo adicional de consenso si se confirma sostenibilidad del guidance.\n- Finalización de expansión de capacidad en Beverly, MA (dic-2026), que podría destrabar pedidos represados en Norteamérica.\n- Pedidos de humanoides guiados a duplicar/triplicar en FY3/27 (+15 clientes potenciales); cualquier anuncio concreto de pedido norteamericano sería catalizador de alto impacto.\n\n**Riesgos (por materialidad):**\n- Pérdida estructural de cuota de mercado global: de >70% histórico a ~20% estimado actual frente a competidores chinos (Leaderdrive, Laifual) con precios 30-40% más bajos; este es el riesgo de tesis más relevante a mediano plazo, por encima del ruido de corto plazo.\n- Negocio históricamente muy cíclico: márgenes cayeron de ~15% a 0-4% en años recientes; dos trimestres fuertes no garantizan normalización sostenida.\n- Laguna de cobertura en inglés sobre el informe '[Delayed]' del 1-dic-2026 impide verificar si hubo algún problema contable o administrativo detrás del reenvío del informe semestral.\n- Alta dispersión de precios objetivo de analistas (¥3,300-¥11,000) señala incertidumbre elevada sobre el escenario base, pese al consenso mayoritario de Compra.",
-    "sentimiento": "HECHO: doble upgrade institucional en noviembre (Jefferies a Buy PT ¥10,000 desde Underperform PT ¥3,000; Goldman Sachs reafirmó Buy PT ¥10,000), sosteniendo sentimiento positivo del sell-side tras el beat. HECHO: la acción subió fuerte en la semana (+12.79% según datos técnicos al 2-dic) tras el período de digestión de mediados de noviembre. HECHO: consenso de 10 analistas sigue mayoritariamente Buy (7/10) con upside promedio +54%. LECTURA CONTRARIAN: el sentimiento institucional (sell-side) es ampliamente positivo, pero el percentil de precio a 1 año de solo 20.9% y el underperformance de -9.28% a 30 días vs. Nikkei 225 sugieren que el mercado agregado (price action) aún no refleja plenamente ese optimismo — posible desconexión entre narrativa de analistas y comportamiento efectivo del precio.",
-    "conclusion": "El cuadro fundamental de corto plazo mejoró con la teleconferencia del 19-nov y el doble upgrade de Jefferies/Goldman (ambos Buy, PT ¥10,000), reforzando la tesis de recuperación cíclica ligada a semiconductores y robots. Pero el riesgo estructural de largo plazo se agravó: evidencia de pérdida de cuota global desde >70% a ~20% frente a competidores chinos más baratos es la variable más crítica a vigilar, por encima del ruido trimestral. Técnicamente, el precio sigue bajo SMA50/SMA200 con volatilidad extrema. Dato pendiente sin explicar: el informe '[Delayed]' del 1-dic. Confianza: media en el dato fundamental de corto plazo, media-baja en la sostenibilidad de cuota de mercado a 2-3 años."
-  },
-  "scores": {
-    "tecnica": {
-      "score": 54,
-      "just": "RSI neutral (48.4) y MACD convergiendo hacia señal son levemente positivos, con fuerte rebote semanal (+12.79%), pero el precio sigue bajo SMA50 (-14.59%) y SMA200 (-20.39%), sin confirmación de cambio de tendencia de mediano plazo; volatilidad extrema (114.96%) y Sharpe/Sortino negativos añaden cautela."
-    },
-    "fundamental": {
-      "score": 66,
-      "just": "Guidance revisado al alza confirmado en teleconferencia del 19-nov, dividendo elevado a ¥28 ya en pago, y doble upgrade institucional (Jefferies+Goldman) refuerzan la tesis de recuperación cíclica; pero evidencia de pérdida de cuota global estructural (de >70% a ~20% estimado) frente a competencia china introduce un riesgo de calidad de negocio a largo plazo que pesa sobre el score."
-    },
-    "sentimiento": {
-      "score": 58,
-      "just": "Sentimiento institucional sell-side claramente positivo (Jefferies pasó de Underperform a Buy, Goldman reafirma Buy, ambos PT ¥10,000; consenso 7/10 Buy), pero el price action agregado (percentil 1 año 20.9%, underperformance -9.28% vs Nikkei 225 a 30d) muestra que el mercado amplio aún no refleja ese optimismo plenamente, lo que modera el score vs. una lectura puramente basada en ratings de analistas."
-    },
-    "riesgo": {
-      "score": 68,
-      "just": "El riesgo aumentó respecto al informe anterior: a la alta volatilidad de precio y ciclicidad histórica de márgenes se suma evidencia más concreta de pérdida de cuota estructural ante competidores chinos (reductores 30-40% más baratos, cuota global cayendo de >70% a ~20% estimado), lo que es un riesgo de tesis a mediano plazo, no solo ruido de corto plazo."
-    },
-    "conviccion": {
-      "score": 50,
-      "just": "El doble upgrade institucional (Jefferies+Goldman) y el guidance confirmado son favorables, pero la evidencia más clara de erosión de cuota de mercado estructural frente a China reduce la convicción de mediano-largo plazo; se mantiene la postura de esperar el próximo trimestre (feb-2027) antes de aumentar exposición."
-    }
-  },
-  "sources": [
-    "Seeking Alpha - 'Harmonic Drive Systems Inc. (HSYDF) Q2 2027 Earnings Call Transcript', 18-19-nov-2026",
-    "Webull - 'Harmonic Drive Systems Publishes Transcript of FY2027 Second-Quarter Earnings Briefing'",
-    "GuruFocus - 'Harmonic Drive Systems Inc (HSYDF) Reports Strong Q2 Results with Optimistic FY2027 Outlook'",
-    "Investing.com (CA) - 'Jefferies lifts Harmonic Drive stock to Buy, sets target at ¥10,000' (de ¥3,000, Underperform), nov-2026",
-    "ad-hoc-news.de - Goldman Sachs reafirma Buy PT ¥10,000, 12-nov-2026",
-    "Investing.com - 'Harmonic Drive Systems (6324) Stock Forecast & Price Target' - consenso 10 analistas, PT promedio ¥7,597, dic-2026",
-    "stockanalysis.com/quote/tyo/6324 - precio, rango 52 semanas, dic-2026",
-    "TipRanks - 'Zhejiang Laifual Shareholders Approve Six Special Resolutions' (EGM 24-nov-2026)",
-    "minichart.com.sg - Laifual Drive EGM H-shares, 05-nov-2026",
-    "divvydiary.com / stockanalysis.com - dividendo interino ¥12/acción, pago iniciado 4-dic-2026",
-    "eastasiabrief.com - 'Harmonic Drive lifts operating profit forecast to 10.2 billion yen'",
-    "hdinresearch.com - '33% North American Capacity Expansion Near Massachusetts' - expansión planta Beverly MA, finalización dic-2026",
-    "robotaigeek.com - 'Harmonic Reducer Prices Drop 30-40% as China Captures' - análisis de guerra de precios en reductores armónicos",
-    "nextfinancial.substack.com - 'The Joint Problem: Who Owns the Most Expensive Part of a Humanoid Robot' - estimación de caída de cuota global de HDSY de >70% a ~20%",
-    "faxiangongchang.com - 'China Reducer Industry 2026: Market Size and Competitive Landscape' - contexto competencia china",
-    "6ix.com - TDnet '[Delayed] Financial Results for the 1st-Half of FY3/27', 1-dic-2026 (razón del retraso no verificable en fuentes en inglés)",
-    "TradingView - indicadores técnicos, 2-dic-2026 (preservado del informe anterior)"
+  [
+   "Rango 52 sem.",
+   "¥2,950 – ¥9,150 (stockanalysis.com, dic-2026)"
   ],
-  "opportunity": {
-    "cats": {
-      "valuacion_hist": {
-        "score": 60,
-        "just": "Precio en percentil 20.9% de su rango anual, bajo SMA50/SMA200, con doble respaldo institucional (Jefferies+Goldman, PT ¥10,000) y consenso de 10 analistas con upside promedio +54%; valuación aparentemente atractiva vs. guidance revisado, aunque el riesgo de cuota de mercado estructural no está descontado explícitamente en estos targets."
-      },
-      "calidad": {
-        "score": 48,
-        "just": "Liderazgo histórico de ingeniería de precisión se ve erosionado por evidencia de pérdida de cuota global (de >70% a ~20% estimado) ante competidores chinos más baratos; la calidad del negocio a largo plazo es más cuestionable que en el informe anterior, pese a la mejora cíclica reciente de dos trimestres."
-      },
-      "asimetria": {
-        "score": 55,
-        "just": "Guidance revisado y upgrades institucionales ofrecen upside de corto-mediano plazo (~54% promedio hasta PT), pero el riesgo de deterioro estructural de cuota de mercado introduce una cola de riesgo a la baja más concreta que antes, reduciendo la asimetría neta favorable."
-      },
-      "catalizadores": {
-        "score": 58,
-        "just": "Teleconferencia del 19-nov ya confirmó el guidance; próximo catalizador verificable es el resultado Q3 FY3/27 (feb-2027) y finalización de expansión de capacidad en Massachusetts (dic-2026); pedidos de humanoides siguen siendo catalizador de opcionalidad pero de magnitud aún modesta."
-      },
-      "contrarian": {
-        "score": 45,
-        "just": "El consenso institucional ya es ampliamente positivo (Jefferies+Goldman Buy), lo que reduce el componente contrarian puro; el verdadero ángulo contrarian estaría en cuestionar si el mercado está subestimando el riesgo de cuota china, lo cual apuntaría más a cautela que a oportunidad de compra agresiva."
-      }
-    },
-    "plan": {
-      "recomendacion": "Esperar gatillo",
-      "zona_compra": "¥4,000-4,600 (zona bajo SMA20/SMA50, aprovechando retrocesos tras el rally de resultados)",
-      "invalidacion": "Cierre semanal bajo ¥3,900 o evidencia concreta en próximo guidance de pérdida sostenida de margen/cuota frente a Leaderdrive/Laifual",
-      "gatillos": [
-        "Resultado Q3 FY3/27 (estimado feb-2027) confirmando sostenibilidad de pedidos y márgenes",
-        "Aclaración del informe '[Delayed]' del 1-dic-2026 (laguna de información actual)",
-        "Evidencia concreta de pedidos de humanoides norteamericanos materializándose (guiados a duplicar/triplicar en FY3/27)",
-        "Finalización y ramp-up de expansión de capacidad en Beverly, Massachusetts (dic-2026)"
-      ],
-      "horizonte": "6-18 meses",
-      "tamano": "Posición moderada (3-5% de cartera temática en robótica/automatización), dado el riesgo estructural de competencia china y la alta volatilidad",
-      "confianza": "media"
-    }
+  [
+   "Próximo resultado/teleconferencia",
+   "Q3 FY3/27: estimado feb-2027 (fecha no confirmada por la empresa; sin anuncio en TDnet hallado al 15-dic-2026)"
+  ],
+  [
+   "Guidance FY3/27 (revisado 11-nov-2026, reafirmado en teleconferencia del 19-nov)",
+   "Ventas ¥78,000M (antes ¥74,500M) · Beneficio operativo ¥10,200M (antes ¥8,500M) · Beneficio ordinario ¥10,000M · Dividendo anual ¥28 (antes ¥20): interim ¥12 (pago iniciado 4-dic-2026) + final ¥16"
+  ],
+  [
+   "Técnico (auto)",
+   "RSI 54.4 · MACD -94.17 / señal -211.63 (TradingView, 10-dic-2026)"
+  ]
+ ],
+ "events": [
+  {
+   "date": "2026-12-18",
+   "label": "Reunión del BoJ (decisión de tasas)",
+   "kind": "macro",
+   "info": "Reunión 17-18 dic; se espera alza de 25pb a 1,5% (Jiji vía prensa, 10-dic-2026), tras señales casi explícitas del gobernador Ueda (Khaleej Times/Nation Thailand, dic-2026). LECTURA: un yen más fuerte presiona las ganancias en yenes de un exportador como HDSY; el BoJ no ha confirmado formalmente la decisión."
   },
-  "perfil": "Harmonic Drive Systems (6324, Bolsa de Tokio) es el fabricante japonés líder en reductores armónicos de precisión (harmonic drives), componentes críticos para el posicionamiento exacto en robótica industrial, robots colaborativos, robots quirúrgicos, robots humanoides y aplicaciones aeroespaciales/semiconductores. Su ingreso proviene de la venta de estos reductores y actuadores integrados a fabricantes de equipos (OEMs) globales, con exposición directa al ciclo de inversión en automatización y semiconductores, y presencia en Japón, China, Norteamérica y Europa. El moat histórico se basa en décadas de know-how de ingeniería de precisión y relaciones de largo plazo con clientes industriales, reforzado recientemente por un acuerdo de codesarrollo con Riken NPR para reductores de resina orientados a movilidad pequeña y wearables. Pero enfrenta presión competitiva creciente y estructural de fabricantes chinos (Leaderdrive, Laifual Drive), que ofrecen productos a precios sensiblemente menores, ganan cuota y uno de ellos (Leaderdrive) avanza hacia una IPO en Hong Kong. El negocio es marcadamente cíclico: los márgenes operativos cayeron de niveles históricos de ~15% a rangos de 0-4% en años recientes, con recuperación en curso ligada a semiconductores, robots quirúrgicos y, de forma más especulativa, a la adopción futura de robots humanoides con IA.",
-  "technical": {
-    "price": 4481,
-    "change_1d_pct": 0.52,
-    "change_1w_pct": 12.79,
-    "rsi": 48.4,
-    "macd": -290.104,
-    "macd_signal": -363.0238,
-    "sma20": 4350.05,
-    "sma50": 5246.36,
-    "sma200": 5628.565,
-    "ema12": 4261.072,
-    "ema26": 4551.176,
-    "pct_vs_sma20": 3.01,
-    "pct_vs_sma50": -14.59,
-    "pct_vs_sma200": -20.39,
-    "volume_today": 1890900,
-    "volume_avg20": 1232040.0,
-    "volume_ratio": 1.53,
-    "volatility_30d": 114.96,
-    "sharpe": -0.72,
-    "sortino": -0.72,
-    "max_drawdown_1y": -58.29,
-    "price_percentile_1y": 20.9,
-    "vs_benchmark_30d_pct": -9.28,
-    "perf_1m_pct": -12.99,
-    "perf_ytd_pct": 16.39
+  {
+   "date": "2027-01-27",
+   "label": "Reunión del FOMC (decisión de tasas)",
+   "kind": "macro",
+   "info": "Próxima reunión 26-27 ene-2027 (calendario Fed, consultado 15-dic-2026); la de dic (8-9) ya ocurrió. Tasas de EE.UU. condicionan el capex en automatización y semiconductores, base de la demanda de HDSY."
+  }
+ ],
+ "sections": {
+  "resumen": "Tras el beat del 11-nov (ventas +29.8%, beneficio operativo ~9x YoY) y el guidance revisado (ventas ¥78,000M, op. ¥10,200M, confirmado el 19-nov), HDSY cotiza a ¥4,823 (10-dic), +11.9% en la semana pero aún -4.5% bajo SMA50 y -14.7% bajo SMA200. Jefferies (Buy, PT ¥10,000) y Goldman (Buy, PT ¥10,000) respaldan la recuperación cíclica; el riesgo estructural es la pérdida de cuota ante Leaderdrive/Laifual. Cobertura en inglés de diciembre fue escasa: sin noticias propias nuevas de la empresa halladas (búsqueda 15-dic-2026).",
+  "fundamental": "- HECHO (verificado): guidance FY3/27 ventas ¥78,000M y beneficio operativo ¥10,200M, dividendo anual ¥28 (interino ¥12 pagado desde 4-dic) (Seeking Alpha/Gurufocus, 18-19-nov-2026).\n- HECHO: pedidos de semiconductores +178% YoY y médicos sobre plan; expansión de 33% en planta de Beverly, MA, prevista para dic-2026 (Webull/hdinresearch, nov-2026).\n- RIESGO (estimación de terceros, no verificada por la empresa): cuota global en unidades de >70% a ~20%, con reductores chinos 30-40% más baratos (robotaigeek/nextfinancial substack, nov-2026).\n- LECTURA: el repunte es cíclico (márgenes de 0-4% a recuperación); dos trimestres no prueban normalización sostenida.\n- LAGUNA: el informe '[Delayed]' de TDnet del 1-dic-2026 sigue sin explicación en fuentes en inglés; búsqueda de dic-2026 no halló noticias nuevas de la empresa.",
+  "valuacion": "- HECHO: Jefferies a Buy (PT ¥10,000 desde ¥3,000) y Goldman Buy PT ¥10,000 (Investing.com/ad-hoc-news, 11-12-nov-2026).\n- HECHO: consenso de 10 analistas PT medio ¥7,597 (rango ¥3,300-¥11,000), 7 Compra/2 Mantener/1 Vender (Investing.com, dic-2026); upside ~+57% desde ¥4,823.\n- LECTURA: dispersión de PT alta; el mercado descuenta parcialmente el riesgo de cuota china. No se verificaron múltiplos P/E o EV/EBITDA actuales (laguna).\n- LECTURA: percentil 1 año de 26.3% sugiere valuación lejos de los máximos (¥9,150, jul-2026).",
+  "tecnico": "- HECHO: RSI 54.4 (neutral); MACD -94.2 vs señal -211.6, brecha estrechándose (TradingView, 10-dic-2026).\n- HECHO: precio ¥4,823, +4.3% día, +11.85% semana; +11.8% sobre SMA20, -4.5% bajo SMA50, -14.7% bajo SMA200; volumen 1.49x promedio.\n- LECTURA: señales de piso (divergencia RSI alcista, reconquista de SMA20; 2 de 7) sin confirmación mayor; la tendencia de fondo sigue bajista.\n- HECHO: volatilidad 30d 123.5%, Sharpe -0.46, drawdown máx. 1 año -58.3%; +25.3% YTD, +0.86% vs Nikkei 225 a 30d.",
+  "catalizadores": "**Catalizadores:**\n- Resultados Q3 FY3/27 (estimados feb-2027, sin fecha oficial): prueba de sostenibilidad de pedidos y márgenes.\n- Ramp-up de la expansión en Beverly, MA (dic-2026) para pedidos de cirugía robótica y semiconductores en Norteamérica.\n- Anuncios concretos de pedidos de humanoides (guiados a duplicar/triplicar en FY3/27).\n- Aclaración del informe '[Delayed]' de TDnet y alza del BoJ el 18-dic (efecto yen a vigilar).\n\n**Riesgos (por materialidad):**\n- Pérdida estructural de cuota frente a Leaderdrive/Laifual (precios 30-40% menores; Laifual aprobó resoluciones en EGM del 24-nov, TipRanks).\n- Ciclicidad: márgenes de 0-4% en años recientes; el beat podría ser un pico.\n- Volatilidad extrema (123%) y drawdown de -58% en 1 año.\n- Opacidad: razón del informe retrasado sin verificar; cobertura en inglés limitada.",
+  "sentimiento": "HECHO: sell-side favorable (7/10 Buy; Jefferies y Goldman PT ¥10,000; Investing.com, dic-2026). HECHO: el precio rebotó 11.85% en la semana pero está en percentil 26 del año. LECTURA CONTRARIAN: el optimismo de analistas contrasta con un precio aún deprimido y 30% bajo su máximo; no hay euforia generalizada, lo que da un sesgo moderadamente favorable. No se verificó posicionamiento corto ni flujos de TSE (laguna).",
+  "conclusion": "HDSY combina un giro cíclico verificado (guidance al alza, dividendo ¥28, upgrades de Jefferies y Goldman) con un riesgo estructural creciente de competencia china y una volatilidad extrema. El precio (¥4,823) está lejos de los PT de consenso pero bajo SMA50/200, y hay señales tempranas de piso sin confirmar. Score de oportunidad 55: esperar gatillo (resultados Q3 y aclaración del informe retrasado). Señal: neutral con sesgo positivo. Confianza: media (laguna de cobertura en inglés)."
+ },
+ "scores": {
+  "tecnica": {
+   "score": 56,
+   "just": "RSI neutral y divergencia alcista con reconquista de SMA20 sugieren cambio de carácter incipiente, pero el precio sigue bajo SMA50 (-4.5%) y SMA200 (-14.7%); el rebote de +11.85% semanal aún no está confirmado y la volatilidad es 123%."
   },
-  "risk": {
-    "volatility_30d": 114.96,
-    "sharpe": -0.72,
-    "sortino": -0.72,
-    "max_drawdown_1y": -58.29,
-    "n_days": 384,
-    "window": 30
+  "fundamental": {
+   "score": 66,
+   "just": "Guidance revisado al alza, dividendo a ¥28 y pedidos de semiconductores +178% YoY. Frenan: márgenes históricamente cíclicos, cuota en erosión según terceros y el informe '[Delayed]' sin explicar."
+  },
+  "sentimiento": {
+   "score": 58,
+   "just": "Sell-side positivo (7/10 Buy) pero precio en percentil 26 anual y lejos de máximos: sin euforia. Posicionamiento y flujos no verificados, por lo que no se sube más."
+  },
+  "riesgo": {
+   "score": 66,
+   "just": "Alto riesgo de tesis por competencia china (precios -30-40%) y ciclicidad; volatilidad 123% y Sharpe -0.46. Sin evidencia de deuda o dilución problemática, lo que modera la nota; el drawdown ya ocurrido no se castiga."
+  },
+  "conviccion": {
+   "score": 52,
+   "just": "Asimetría moderada: PT medio ¥7,597 vs invalidación cerca de ¥3,900, pero la tesis depende de que márgenes y pedidos de humanoides se sostengan. Falsable con Q3 FY3/27 en feb-2027."
+  }
+ },
+ "sources": [
+  "Seeking Alpha - 'Harmonic Drive Systems Inc. (HSYDF) Q2 2027 Earnings Call Transcript', 18-19-nov-2026",
+  "Webull - 'Harmonic Drive Systems Publishes Transcript of FY2027 Second-Quarter Earnings Briefing'",
+  "GuruFocus - 'Harmonic Drive Systems Inc (HSYDF) Reports Strong Q2 Results with Optimistic FY2027 Outlook'",
+  "Investing.com (CA) - 'Jefferies lifts Harmonic Drive stock to Buy, sets target at ¥10,000' (de ¥3,000, Underperform), nov-2026",
+  "ad-hoc-news.de - Goldman Sachs reafirma Buy PT ¥10,000, 12-nov-2026",
+  "Investing.com - 'Harmonic Drive Systems (6324) Stock Forecast & Price Target' - consenso 10 analistas, PT promedio ¥7,597, dic-2026",
+  "stockanalysis.com/quote/tyo/6324 - precio, rango 52 semanas, dic-2026",
+  "TipRanks - 'Zhejiang Laifual Shareholders Approve Six Special Resolutions' (EGM 24-nov-2026)",
+  "minichart.com.sg - Laifual Drive EGM H-shares, 05-nov-2026",
+  "divvydiary.com / stockanalysis.com - dividendo interino ¥12/acción, pago iniciado 4-dic-2026",
+  "eastasiabrief.com - 'Harmonic Drive lifts operating profit forecast to 10.2 billion yen'",
+  "hdinresearch.com - '33% North American Capacity Expansion Near Massachusetts' - expansión planta Beverly MA, finalización dic-2026",
+  "robotaigeek.com - 'Harmonic Reducer Prices Drop 30-40% as China Captures' - análisis de guerra de precios en reductores armónicos",
+  "nextfinancial.substack.com - 'The Joint Problem: Who Owns the Most Expensive Part of a Humanoid Robot' - estimación de caída de cuota global de HDSY de >70% a ~20%",
+  "faxiangongchang.com - 'China Reducer Industry 2026: Market Size and Competitive Landscape' - contexto competencia china",
+  "6ix.com - TDnet '[Delayed] Financial Results for the 1st-Half of FY3/27', 1-dic-2026 (razón del retraso no verificable en fuentes en inglés)",
+  "TradingView - indicadores técnicos, 2-dic-2026 (preservado del informe anterior)",
+  "WebSearch 15-dic-2026: BoJ 17-18 dic (Jiji/Khaleej Times/SmartScope), calendario FOMC (federalreserve.gov); sin noticias propias de HDSY en dic-2026 en inglés"
+ ],
+ "opportunity": {
+  "cats": {
+   "valuacion_hist": {
+    "score": 58,
+    "just": "Precio en percentil 26 anual, ~47% bajo máximo de ¥9,150 (jul-2026) y ~37% bajo PT medio. Sin múltiplos verificados, no se asigna más."
+   },
+   "calidad": {
+    "score": 50,
+    "just": "Liderazgo histórico en ingeniería de precisión, pero cuota en erosión según estimaciones de terceros y márgenes cíclicos de 0-4% recientes."
+   },
+   "asimetria": {
+    "score": 58,
+    "just": "Upside al PT medio ~+57% frente a invalidación ~¥3,900 (-19%), pero con cola estructural por competencia china y volatilidad extrema."
+   },
+   "catalizadores": {
+    "score": 52,
+    "just": "Q3 FY3/27 (feb-2027, sin fecha oficial), ramp-up de Beverly y pedidos de humanoides; pocos eventos con fecha confirmada cercana."
+   },
+   "contrarian": {
+    "score": 55,
+    "just": "Optimismo del sell-side pero precio deprimido y sin euforia; ángulo contrarian parcial, limitado por consenso ya favorable."
+   }
+  },
+  "plan": {
+   "recomendacion": "Esperar gatillo",
+   "zona_compra": "¥4,000-4,600 (retrocesos hacia SMA20 ~¥4,313 y zona previa de consolidación)",
+   "invalidacion": "Cierre semanal bajo ¥3,900 o guidance con deterioro de margen/cuota frente a competidores chinos",
+   "gatillos": [
+    "Resultados Q3 FY3/27 (feb-2027) confirmando pedidos y márgenes",
+    "Explicación satisfactoria del informe '[Delayed]' de TDnet (1-dic-2026)",
+    "Recuperación de SMA50 (~¥5,049) con volumen",
+    "Pedidos de humanoides norteamericanos concretos"
+   ],
+   "horizonte": "6-18 meses",
+   "tamano": "Posición pequeña-moderada (2-4% de cartera temática), escalonada por volatilidad",
+   "confianza": "media"
+  }
+ },
+ "perfil": "Harmonic Drive Systems (6324, Bolsa de Tokio) es el fabricante japonés líder en reductores armónicos de precisión (harmonic drives), componentes críticos para el posicionamiento exacto en robótica industrial, robots colaborativos, robots quirúrgicos, robots humanoides y aplicaciones aeroespaciales/semiconductores. Su ingreso proviene de la venta de estos reductores y actuadores integrados a fabricantes de equipos (OEMs) globales, con exposición directa al ciclo de inversión en automatización y semiconductores, y presencia en Japón, China, Norteamérica y Europa. El moat histórico se basa en décadas de know-how de ingeniería de precisión y relaciones de largo plazo con clientes industriales, reforzado recientemente por un acuerdo de codesarrollo con Riken NPR para reductores de resina orientados a movilidad pequeña y wearables. Pero enfrenta presión competitiva creciente y estructural de fabricantes chinos (Leaderdrive, Laifual Drive), que ofrecen productos a precios sensiblemente menores, ganan cuota y uno de ellos (Leaderdrive) avanza hacia una IPO en Hong Kong. El negocio es marcadamente cíclico: los márgenes operativos cayeron de niveles históricos de ~15% a rangos de 0-4% en años recientes, con recuperación en curso ligada a semiconductores, robots quirúrgicos y, de forma más especulativa, a la adopción futura de robots humanoides con IA.",
+ "technical": {
+  "price": 4823,
+  "change_1d_pct": 4.3,
+  "change_1w_pct": 11.85,
+  "rsi": 54.4,
+  "macd": -94.1711,
+  "macd_signal": -211.6335,
+  "sma20": 4312.75,
+  "sma50": 5048.66,
+  "sma200": 5655.99,
+  "ema12": 4460.8066,
+  "ema26": 4554.9777,
+  "pct_vs_sma20": 11.83,
+  "pct_vs_sma50": -4.47,
+  "pct_vs_sma200": -14.73,
+  "volume_today": 1974500,
+  "volume_avg20": 1328940.0,
+  "volume_ratio": 1.49,
+  "volatility_30d": 123.46,
+  "sharpe": -0.46,
+  "sortino": -0.45,
+  "max_drawdown_1y": -58.29,
+  "price_percentile_1y": 26.3,
+  "vs_benchmark_30d_pct": 0.86,
+  "perf_1m_pct": 1.6,
+  "perf_ytd_pct": 25.27
+ },
+ "risk": {
+  "volatility_30d": 123.46,
+  "sharpe": -0.46,
+  "sortino": -0.45,
+  "max_drawdown_1y": -58.29,
+  "n_days": 387,
+  "window": 30
+ },
+ "benchmark": {
+  "ticker": "TVC:NI225",
+  "label": "Nikkei 225",
+  "relative_performance_30d": 0.86,
+  "relative_performance_ytd": 8.01,
+  "price_percentile_1y": 26.3,
+  "partial": false
+ },
+ "sourcesMeta": {
+  "price": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-10T20:38:57-03:00"
+  },
+  "rsi_macd": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-10T20:38:57-03:00"
+  },
+  "smas_volume": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-10T20:38:57-03:00"
   },
   "benchmark": {
-    "ticker": "TVC:NI225",
-    "label": "Nikkei 225",
-    "relative_performance_30d": -9.28,
-    "relative_performance_ytd": -2.47,
-    "price_percentile_1y": 20.9,
-    "partial": false
+   "origin": "TradingView scanner",
+   "symbol": "TVC:NI225",
+   "fetched_at": "2026-12-10T20:38:57-03:00"
   },
-  "sourcesMeta": {
-    "price": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-02T18:51:31-03:00"
-    },
-    "rsi_macd": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-02T18:51:31-03:00"
-    },
-    "smas_volume": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-02T18:51:31-03:00"
-    },
-    "benchmark": {
-      "origin": "TradingView scanner",
-      "symbol": "TVC:NI225",
-      "fetched_at": "2026-12-02T18:51:31-03:00"
-    },
-    "risk_metrics": {
-      "origin": "data/history/HDSY.json",
-      "n_days": 384
-    }
+  "risk_metrics": {
+   "origin": "data/history/HDSY.json",
+   "n_days": 387
+  }
+ },
+ "metricChanges": [
+  {
+   "ticker": "HDSY",
+   "date": "2026-12-10",
+   "metric": "precio_pct",
+   "from": 4312,
+   "to": 4823
   },
-  "metricChanges": [
-    {
-      "ticker": "HDSY",
-      "date": "2026-11-30",
-      "metric": "precio_pct",
-      "from": 3708,
-      "to": 4443
-    },
-    {
-      "ticker": "HDSY",
-      "date": "2026-11-25",
-      "metric": "precio_pct",
-      "from": 4482,
-      "to": 3650
-    },
-    {
-      "ticker": "HDSY",
-      "date": "2026-11-10",
-      "metric": "precio_pct",
-      "from": 4397,
-      "to": 4846
-    },
-    {
-      "ticker": "HDSY",
-      "date": "2026-11-06",
-      "metric": "precio_pct",
-      "from": 4687,
-      "to": 4265
-    },
-    {
-      "ticker": "HDSY",
-      "date": "2026-11-03",
-      "metric": "precio_pct",
-      "from": 5204,
-      "to": 4763
-    },
-    {
-      "ticker": "HDSY",
-      "date": "2026-10-22",
-      "metric": "precio_pct",
-      "from": 5250,
-      "to": 4610
-    },
-    {
-      "ticker": "HDSY",
-      "date": "2026-10-14",
-      "metric": "precio_pct",
-      "from": 5940,
-      "to": 5330
-    }
+  {
+   "ticker": "HDSY",
+   "date": "2026-12-04",
+   "metric": "precio_pct",
+   "from": 4774,
+   "to": 4312
+  },
+  {
+   "ticker": "HDSY",
+   "date": "2026-11-30",
+   "metric": "precio_pct",
+   "from": 3708,
+   "to": 4443
+  },
+  {
+   "ticker": "HDSY",
+   "date": "2026-11-25",
+   "metric": "precio_pct",
+   "from": 4482,
+   "to": 3650
+  },
+  {
+   "ticker": "HDSY",
+   "date": "2026-11-10",
+   "metric": "precio_pct",
+   "from": 4397,
+   "to": 4846
+  },
+  {
+   "ticker": "HDSY",
+   "date": "2026-11-06",
+   "metric": "precio_pct",
+   "from": 4687,
+   "to": 4265
+  },
+  {
+   "ticker": "HDSY",
+   "date": "2026-11-03",
+   "metric": "precio_pct",
+   "from": 5204,
+   "to": 4763
+  },
+  {
+   "ticker": "HDSY",
+   "date": "2026-10-22",
+   "metric": "precio_pct",
+   "from": 5250,
+   "to": 4610
+  },
+  {
+   "ticker": "HDSY",
+   "date": "2026-10-14",
+   "metric": "precio_pct",
+   "from": 5940,
+   "to": 5330
+  }
+ ],
+ "trend": {
+  "piso": 2,
+  "techo": 0,
+  "max": 7,
+  "senales_piso": [
+   "divergencia RSI alcista",
+   "reconquista de SMA20"
   ],
-  "trend": {
-    "piso": 2,
-    "techo": 0,
-    "max": 7,
-    "senales_piso": [
-      "divergencia RSI alcista",
-      "histograma MACD girando al alza"
-    ],
-    "senales_techo": []
-  },
-  "change": {
-    "day": 0.52,
-    "week": 12.79
-  },
-  "reportDate": "3 de diciembre de 2026"
+  "senales_techo": []
+ },
+ "change": {
+  "day": 4.3,
+  "week": 11.85
+ },
+ "reportDate": "15 de diciembre de 2026"
 }

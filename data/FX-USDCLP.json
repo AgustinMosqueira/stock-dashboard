@@ -1,293 +1,298 @@
 {
- "ticker": "USD/CLP",
- "company": "Dólar / Peso chileno",
- "baseCurrency": "USD",
- "statsList": [
-  [
-   "Precio",
-   "1,037.28 (10-dic-2026)"
+  "ticker": "USD/CLP",
+  "company": "Dólar / Peso chileno",
+  "baseCurrency": "USD",
+  "statsList": [
+    [
+      "Precio",
+      "1,037.28 (10-dic-2026, feed técnico); spot intradía 15-dic ~1.016,7 (BioBioChile, 15-dic-2026)"
+    ],
+    [
+      "Rango 120 días (aprox. 52 sem.)",
+      "854,25 (10-feb-2026) – ~1.040 (nov-2026, máximo desde mediados de 2022); percentil 1A 95"
+    ],
+    [
+      "TPM Chile / Fed",
+      "4,50% vs 4,00%-4,25% (Fed subió 25pb el 9-dic, 12-0; mediana 2027 en 4,6%); BCCh decide hoy 15-dic 18:00: consenso mantener, swaps con 30-40% de alza a 4,75%"
+    ],
+    [
+      "Cobre",
+      "US$5,31/lb (LME, cierre 14-dic-2026, -2,59%, Cochilco/REDIMIN); COMEX ~5,31 el 15-dic sin hora (Mitrade). ⚠️ Dato de cobre desactualizado (cotización de 14-dic-2026, hace ~30 horas) — verificar cotización intradía antes de usar este informe para decisiones."
+    ],
+    [
+      "Posicionamiento",
+      "No aplica COT (CFTC) para este par. Proxy: BCCh/SIID — no residentes netos VENDEDORES de USD en NDF por ~US$18.122M (oct-2026); próximo informe el 23-dic-2026"
+    ],
+    [
+      "Próximo evento",
+      "Reunión de Política Monetaria BCCh — 15-dic-2026, 18:00 (Chile)"
+    ],
+    [
+      "Técnico (auto)",
+      "RSI 63.5 · MACD +11.88 / señal +12.07 (TradingView, 10-dic-2026)"
+    ]
   ],
-  [
-   "Rango 120 días (aprox. 52 sem.)",
-   "854,25 (10-feb-2026) – ~1.040 (nov-2026, máximo desde mediados de 2022); percentil 1A 95"
+  "events": [
+    {
+      "date": "2026-12-15",
+      "label": "Reunión de Política Monetaria BCCh",
+      "kind": "macro",
+      "time": "18:00",
+      "info": "Consenso: mantener la TPM en 4,5% (EOF y GPM, 14-dic-2026); swaps asignan 30-40% a un alza de 25pb a 4,75% (BioBioChile, 15-dic-2026). IPC nov 4,8% a/a vs PIB T3 -1,1% a/a. Mantención con tono duro limita el efecto; un alza llevaría el dólar hacia 1.010-1.015."
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Informe Mensual de Derivados BCCh (SIID, noviembre)",
+      "kind": "macro",
+      "info": "Actualizará la posición de no residentes en NDF (neta vendedora de ~US$18.122M en octubre). Un cambio relevante señalaría un giro del posicionamiento offshore frente al peso; no hay consenso publicado."
+    }
   ],
-  [
-   "TPM Chile / Fed",
-   "4,50% vs 4,00%-4,25% (Fed subió 25pb el 9-dic, 12-0; dos alzas más proyectadas en 2027); BCCh: mediana EOF en mantención el 15-dic, ~25% ve alza a 4,75%"
+  "customSections": [
+    {
+      "title": "Resumen ejecutivo",
+      "nav": "Resumen",
+      "body": "HECHO: la referencia técnica del par es 1.037,28 (feed técnico, 10-dic-2026, percentil 1A 95), cerca del máximo desde 2022; el spot intradía del 15-dic cayó a ~1.016,7 (BioBioChile, 15-dic-2026), tras cerrar 1.032,1 el 14-dic (DF/Bloomberg). La Fed subió 25pb a 4,00%-4,25% el 9-dic (12-0) con mediana 2027 de 4,6% (Chase/CNBC, 9-dic-2026); DXY ~105,5. El cobre LME cayó a US$5,31/lb el 14-dic (Cochilco). El BCCh decide hoy a las 18:00; resultado aún no publicado. LECTURA: sesgo alcista de fondo por Fed y cobre, pero par extendido y con datos técnicos de hace 5 días. Confianza: media."
+    },
+    {
+      "title": "Diferencial de tasas y política monetaria",
+      "nav": "Tasas",
+      "body": "HECHO: Fed en 4,00%-4,25% tras alza de 25pb el 9-dic (12-0); mediana 2027 en 4,6% (Chase, 9-dic-2026). TPM BCCh 4,50%: el diferencial a favor de Chile es de solo 25-50pb. El GPM recomendó mantener (La Nación, 14-dic-2026); la EOF espera 4,5% y swaps asignan 30-40% a un alza (BioBioChile, 15-dic-2026). IPC nov 4,8% a/a; PIB T3 -1,1% a/a. Resultado de la reunión de hoy: PENDIENTE (decisión 18:00 Chile, no publicada al cierre de este informe). LECTURA: mantención dura es neutral; alza sorpresiva es bajista para el par; recorte, alcista."
+    },
+    {
+      "title": "Balanza de pagos y flujos",
+      "nav": "Flujos",
+      "body": "HECHO: Hacienda liquida hasta US$1.000M semanales en diciembre y el BCCh mantiene su acumulación de reservas (prensa financiera chilena, dic-2026). LECTURA: ese flujo fiscal y la caída del dólar a ~1.017 el 15-dic sugieren amortiguación de picos. Cobre bajo US$5,31 y menor ingreso por exportaciones presionan el CLP. Sin datos nuevos verificables de AFP o exportadores esta semana."
+    },
+    {
+      "title": "Posicionamiento",
+      "nav": "Posicionamiento",
+      "body": "No aplica COT para este par. Proxy forwards de no residentes del BCCh (SIID): no residentes netos VENDEDORES de USD en NDF por ~US$18.122M en oct-2026 (vs ~US$18.432M en sep.), estable. El informe de noviembre sale el 23-dic-2026 (BCCh/SIID); sin lectura más reciente."
+    },
+    {
+      "title": "Análisis técnico",
+      "nav": "Técnico",
+      "body": "Referencia técnica 1.037,28 (feed técnico, 10-dic-2026; +1,81% d/d, +0,55% semanal), sobre SMA20 (1.015,5), SMA50 (994,2) y SMA200 (931,6). RSI 63,5; MACD +11,88 bajo su señal +12,07 (cruce bajista leve). Percentil 1A 95, vol. 30d 17,7%, drawdown máx. 1A -9,85%, vol. relativo 0,97; sin señales de piso ni techo. LECTURA: el spot del 15-dic (~1.017, BioBioChile) ya retrocedió hasta la SMA20, la corrección sana prevista; los indicadores están desfasados ~5 días."
+    },
+    {
+      "title": "Intervención y riesgo de banco central",
+      "nav": "Intervención",
+      "body": "HECHO: flotación libre desde 1999; la presidenta del BCCh, Rosanna Costa, reiteró que no planea intervenir (prensa chilena, 2-dic-2026); sin declaraciones posteriores encontradas. El episodio de 2026 mostró intervención con el par apenas sobre 947-948. LECTURA: con el par en 1.017-1.037, cerca de máximos de 2022, el riesgo de acción existe pero se gatilla por volatilidad, no por nivel; contrapeso activo: liquidación fiscal de Hacienda. Esto limita el alza del USD."
+    },
+    {
+      "title": "Correlaciones macro",
+      "nav": "Correlaciones",
+      "body": "Cobre: correlación históricamente negativa con el par (-0,6 a -0,8). HECHO: LME US$5,31/lb el 14-dic-2026 (-2,59%, mínimo de dos semanas; Cochilco/REDIMIN); COMEX ~5,31 el 15-dic sin hora (Mitrade), con caída trimestral de 18,7%. ⚠️ Dato de cobre desactualizado (cotización de 14-dic-2026, hace ~30 horas) — verificar cotización intradía antes de usar este informe para decisiones. DXY ~105,5 (BioBioChile, 15-dic-2026), correlación positiva con el par. LECTURA: cobre débil y dólar global fuerte siguen siendo viento alcista para el par."
+    },
+    {
+      "title": "Conclusión",
+      "nav": "Conclusión",
+      "body": "USD/CLP: referencia técnica 1.037,28 (percentil 1A 95), con spot del 15-dic ~1.017 tras retroceder. A favor del USD: Fed alcista (mediana 2027 4,6%), DXY ~105,5 y cobre en US$5,31. En contra: Hacienda, diferencial a favor de Chile y posible alza del BCCh hoy (30-40% en swaps; resultado PENDIENTE). Composite 58/100: sesgo alcista moderado, poca asimetría para entrar largos; esperar 1.000-1.015. Señal: neutral/observar. Confianza: media."
+    }
   ],
-  [
-   "Cobre",
-   "US$5,53/lb (LME, 9-dic-2026, +0,82%) — cerca del mínimo de ~1 año (US$5,31, 25-nov); ⚠️ dato de ~1 día, verificar cotización intradía"
+  "scores": {
+    "tasas": {
+      "score": 66,
+      "just": "Fed en 4,00%-4,25% con mediana 2027 de 4,6% (Chase, 9-dic-2026) pero diferencial aún a favor de Chile (TPM 4,5%). Swaps dan 30-40% a un alza del BCCh hoy (BioBioChile, 15-dic-2026); resultado pendiente. Balance levemente favorable al USD."
+    },
+    "macro": {
+      "score": 72,
+      "just": "Cobre LME US$5,31/lb (14-dic, Cochilco), caída trimestral de 18,7% en COMEX (Mitrade, 15-dic-2026) y DXY ~105,5: fuerte presión sobre el CLP. Contrapeso: PIB débil que frena al BCCh no mejora al peso. Dato de cobre con ~30 horas."
+    },
+    "tecnico": {
+      "score": 46,
+      "just": "Tendencia alcista sobre SMA20/50/200 con percentil 1A de 95 y MACD bajo su señal; sin evidencia de cambio de carácter. El spot de ~1.017 el 15-dic sugiere corrección hacia la SMA20; indicadores con 5 días de desfase."
+    },
+    "posicionamiento": {
+      "score": 46,
+      "just": "Proxy NDF de no residentes (BCCh/SIID): vendedores netos de USD ~US$18.122M en oct-2026, estable. Sin señal nueva hasta el informe del 23-dic. No aplica COT."
+    },
+    "intervencion": {
+      "score": 48,
+      "just": "Par cerca del máximo desde 2022 con vol. 30d de 17,7%; el BCCh dice no intervenir (2-dic-2026) pero ya actuó en 2026 con el par bajo 950, y Hacienda vende hasta US$1.000M semanales. Techo implícito para el USD: puntaje bajo."
+    }
+  },
+  "customCats": [
+    {
+      "key": "tasas",
+      "name": "Tasas",
+      "weight": 30
+    },
+    {
+      "key": "macro",
+      "name": "Macro",
+      "weight": 20
+    },
+    {
+      "key": "tecnico",
+      "name": "Técnico",
+      "weight": 20
+    },
+    {
+      "key": "posicionamiento",
+      "name": "Posicionamiento",
+      "weight": 15
+    },
+    {
+      "key": "intervencion",
+      "name": "Intervención",
+      "weight": 15
+    }
   ],
-  [
-   "Posicionamiento",
-   "No aplica COT (CFTC) para este par. Proxy: BCCh/SIID — no residentes netos VENDEDORES de USD en NDF por ~US$18.122M (oct-2026); próximo informe el 23-dic-2026"
+  "scoreIndex": 8,
+  "sources": [
+    "Banco Central de Chile, Base de Datos Estadísticos - Dólar observado",
+    "Banco Central de Chile, Comunicado Reunión de Política Monetaria octubre 2026 / calendario RPM 2026",
+    "Banco Central de Chile / SIID, Informe Mensual del Mercado de Derivados Financieros (octubre 2026; informe de noviembre programado para el 23-dic-2026)",
+    "Banco Central de Chile, Cuentas Nacionales - PIB tercer trimestre 2026, 18-nov-2026",
+    "Federal Reserve, FOMC Statement octubre 2026",
+    "CME FedWatch, probabilidades reunión FOMC diciembre 2026, 27-nov-2026 y 3-dic-2026",
+    "Instituto Nacional de Estadísticas (INE), IPC octubre 2026; Imacec octubre 2026",
+    "Banco Central de Chile, Encuesta de Operadores Financieros (EOF), noviembre 2026",
+    "REDIMIN / Cochilco, cierre cobre LME, 3-dic-2026",
+    "Prensa económica chilena (El Periodista/Chócale), declaraciones presidenta del BCCh Rosanna Costa sobre intervención, finales de nov. y 2-dic-2026",
+    "Ministerio de Hacienda / Dipres, programa de liquidación de dólares diciembre 2026 (US$1.000M semanales)",
+    "FinScans, DXY en máximos de 20-21 meses, 3-dic-2026",
+    "Infobae / Portal Innova / La Tercera, cotización de cierre y apertura del dólar en Chile, 1 al 3-dic-2026",
+    "TradingView / Vantage Markets, datos técnicos USD/CLP, 2-dic-2026",
+    "INE, IPC noviembre 2026 (boletín n°337), 7-dic-2026",
+    "FXStreet / Investing.com / El Financiero, decisión FOMC 9-dic-2026 (alza a 4,00%-4,25%, 12-0)",
+    "Prensa Digital / La Tercera / Bloomberg Línea, cierre del dólar en Chile, 9-dic-2026",
+    "Portal Innova, dólar tras la Fed, 10-dic-2026",
+    "BioBioChile, 'Dólar cae con fuerza hacia los $1.015...' y 'Desaceleración y alta inflación...', 15-dic-2026",
+    "REDIMIN / Cochilco, cobre LME 14-dic-2026; Mitrade, cobre COMEX 15-dic-2026",
+    "Chase / CNBC, decisión de la Fed del 9-dic-2026",
+    "La Nación, GPM recomienda mantener TPM en 4,5%, 14-dic-2026; DF/Bloomberg y La Tercera, cierre del dólar 14-dic-2026"
   ],
-  [
-   "Próximo evento",
-   "Reunión de Política Monetaria BCCh — 15-dic-2026"
-  ],
-  [
-   "Técnico (auto)",
-   "RSI 63.5 · MACD +11.88 / señal +12.07 (TradingView, 10-dic-2026)"
-  ]
- ],
- "events": [
-  {
-   "date": "2026-12-15",
-   "label": "Reunión de Política Monetaria BCCh",
-   "kind": "macro",
-   "info": "La mediana de la Encuesta de Operadores Financieros espera mantención de la TPM en 4,5%, con ~25% de los operadores viendo alza a 4,75% (EOF BCCh, nov-2026). El IPC de noviembre (+0,6% m/m; 4,8% a/a) superó el consenso y aumenta la probabilidad de alza, aunque el PIB T3 (-1,1% a/a) frena al Consejo."
+  "opportunity": {
+    "cats": {
+      "valuacion_hist": {
+        "score": 30,
+        "just": "Percentil 1A de 95 y +15,7% YTD: comprar USD a este nivel es caro vs su propia historia de 12 meses y cerca del máximo desde mediados de 2022."
+      },
+      "calidad": {
+        "score": 55,
+        "just": "Régimen macro del USD sólido: Fed alcista, DXY ~105,5 y cobre bajo US$5,31 (14-dic, dato de ~30 horas); Hacienda y un posible alza del BCCh aportan contrapesos."
+      },
+      "asimetria": {
+        "score": 35,
+        "just": "Desde 1.037 el upside al techo ~1.050-1.060 (1,5-2,5%) compite con downside a SMA20/SMA50 (2%-4%); el spot ya en ~1.017 reduce el potencial alcista inmediato."
+      },
+      "catalizadores": {
+        "score": 65,
+        "just": "BCCh hoy 18:00 (mantención vs alza), informe NDF del 23-dic, cobre en mínimos y alzas de la Fed en 2027; fechas cercanas y dos direcciones posibles."
+      },
+      "contrarian": {
+        "score": 40,
+        "just": "El alza de la Fed ya estaba descontada (~99% de probabilidad) y el DXY en máximos; el posicionamiento NDF es estable. Sin pesimismo extremo en ninguno de los extremos."
+      }
+    },
+    "plan": {
+      "recomendacion": "Mantener / Observar",
+      "zona_compra": "1.000-1.015 (SMA20/zona de corrección) para posiciones largas de USD",
+      "invalidacion": "Cierre sostenido bajo 960 (rotura de SMA50 y reversión) o intervención confirmada del BCCh",
+      "gatillos": [
+        "BCCh 15-dic-2026: mantención en 4,5% (neutral/alcista para USD) vs alza a 4,75% (bajista)",
+        "Cobre: recuperación sobre US$5,80/lb (bajista USD) o ruptura bajo US$5,30 (alcista)",
+        "Cierre sobre 1.050 confirmando ruptura de techo, o retroceso a 1.000-1.015 con RSI <50"
+      ],
+      "horizonte": "6-18 meses",
+      "tamano": "Posición táctica reducida (3-5% de la cartera FX) dada la volatilidad de ~18% anualizada y la posición alta en el rango anual",
+      "confianza": "media"
+    }
   },
-  {
-   "date": "2026-12-23",
-   "label": "Informe Mensual de Derivados BCCh (SIID, noviembre)",
-   "kind": "macro",
-   "info": "Actualizará la posición de no residentes en NDF (neta vendedora de ~US$18.122M en octubre). Un cambio relevante señalaría un giro del posicionamiento offshore frente al peso; no hay consenso publicado."
-  }
- ],
- "customSections": [
-  {
-   "title": "Resumen ejecutivo",
-   "nav": "Resumen",
-   "body": "HECHO: el USD/CLP marca 1.037,28 (feed Vantage/TradingView, 10-dic-2026, +1,81% d/d, +0,55% en la semana), cerca del máximo desde 2022 (~1.035-1.040 a fines de nov.). La Fed subió 25pb a 4,00%-4,25% el 9-dic (12-0) y proyecta dos alzas más en 2027; el DXY superó 105 (FXStreet/Investing, 9-dic-2026). El IPC de noviembre sorprendió al alza (+0,6% m/m vs +0,4% esperado; 4,8% a/a, INE, 7-dic-2026), pero el PIB T3 (-1,1% a/a) limita al BCCh. Cobre en US$5,53/lb (LME, 9-dic). LECTURA: sesgo alcista de fondo, pero con percentil 1A de 95 y MACD bajo su señal el par está extendido; el 15-dic del BCCh es el gatillo clave. Confianza: media."
+  "perfil": "El par expresa cuántos pesos chilenos se entregan por un dólar: comprarlo es comprar dólares y vender pesos, así que un alza es depreciación del CLP. Su nivel responde a tres fuerzas: el diferencial entre la TPM del Banco Central de Chile y la tasa de la Fed, los términos de intercambio y el ciclo global del dólar. El canal dominante es el cobre: representa cerca de la mitad de las exportaciones chilenas y Chile aporta un cuarto de la producción mundial, por lo que la correlación del par con el metal es negativa y habitualmente entre -0,6 y -0,8 — el peso opera como proxy líquido del cobre y del ciclo chino. Los actores que mueven el mercado son el BCCh (flotación libre desde 1999, pero con intervenciones explícitas de USD 20.000 y 25.000 millones en 2019, 2022 y 2026), las AFP con sus cambios de cobertura cambiaria, los exportadores mineros y la banca offshore vía NDF. Qué considerar siempre: es de las monedas emergentes más volátiles (10-15% anualizado), el riesgo de intervención es real y asimétrico —suele gatillarse por volatilidad excesiva, no por un nivel fijo, aunque el episodio de 2026 mostró que puede activarse con el par recién sobre 947-948—, y la liquidez local se concentra entre las 9:00 y 13:30 de Chile.",
+  "technical": {
+    "price": 1037.28,
+    "change_1d_pct": 1.81,
+    "change_1w_pct": 0.55,
+    "rsi": 63.5,
+    "macd": 11.8814,
+    "macd_signal": 12.0651,
+    "sma20": 1015.478,
+    "sma50": 994.1502,
+    "sma200": 931.5684,
+    "ema12": 1022.9993,
+    "ema26": 1011.1179,
+    "pct_vs_sma20": 2.15,
+    "pct_vs_sma50": 4.34,
+    "pct_vs_sma200": 11.35,
+    "volume_today": 2178,
+    "volume_avg20": 2251.0,
+    "volume_ratio": 0.97,
+    "volatility_30d": 17.67,
+    "sharpe": 3.46,
+    "sortino": 3.68,
+    "max_drawdown_1y": -9.85,
+    "price_percentile_1y": 95.0,
+    "vs_benchmark_30d_pct": 3.2,
+    "perf_1m_pct": 7.11,
+    "perf_ytd_pct": 15.67
   },
-  {
-   "title": "Diferencial de tasas y política monetaria",
-   "nav": "Tasas",
-   "body": "HECHO: la Fed subió a 4,00%-4,25% el 9-dic (voto 12-0) y el dot plot apunta a dos alzas más en 2027 (Investing.com/FXStreet, 9-dic-2026). TPM BCCh 4,50%, por lo que el diferencial se reduce a ~25-50pb. El IPC de noviembre (+0,6% m/m; 4,8% a/a; subyacente sin alimentos y energía +0,5%) superó el consenso de +0,4% (INE/Emol, 7-dic-2026). LECTURA: la inflación sobre la meta aumenta la probabilidad de un alza del BCCh el 15-dic (antes ~25% de los operadores), aunque el PIB T3 (-1,1% a/a) y el Imacec de octubre (-1,7%) frenan al Consejo. Una mantención con Fed alcista sería negativa para el CLP."
-  },
-  {
-   "title": "Balanza de pagos y flujos",
-   "nav": "Flujos",
-   "body": "HECHO: Hacienda liquida hasta US$1.000 millones semanales de dólares en diciembre (vs US$600M en octubre) y el BCCh mantiene su programa de acumulación de reservas (prensa financiera chilena, dic-2026). LECTURA: el flujo fiscal amortigua los picos, pero el 10-dic el par volvió a 1.037 pese a ello, así que no revierte la tendencia mientras el cobre y el DXY presionen. No encontré datos nuevos de flujos de AFP o exportadores para esta semana (no verificable)."
-  },
-  {
-   "title": "Posicionamiento",
-   "nav": "Posicionamiento",
-   "body": "No aplica COT (CFTC) para este par. Proxy: Informe Mensual de Derivados del BCCh (SIID): no residentes netos VENDEDORES de USD en NDF por ~US$18.122 millones en oct-2026 (vs ~US$18.432M en sep.), estable. El informe de noviembre sale el 23-dic-2026, por lo que no hay actualización más reciente (BCCh/SIID)."
-  },
-  {
-   "title": "Análisis técnico",
-   "nav": "Técnico",
-   "body": "Precio 1.037,28 (TradingView, 10-dic-2026), +1,81% d/d. Sobre SMA20 (1.015,5, +2,15%), SMA50 (994,2, +4,34%) y SMA200 (931,6, +11,35%): tendencia alcista intacta. RSI 63,5 (neutral-alto) y MACD +11,88 bajo su señal +12,07: cruce bajista leve, el momentum se agota aunque el precio sube. Percentil 1A 95,0 (sobreextensión), volatilidad 30d 17,7%, drawdown máx. 1A -9,85%. Volumen relativo 0,97. Sin señales de piso ni de techo en el detector. LECTURA: zona de resistencia ~1.035-1.050; un retroceso a SMA20 sería la corrección sana."
-  },
-  {
-   "title": "Intervención y riesgo de banco central",
-   "nav": "Intervención",
-   "body": "Chile opera con flotación libre desde 1999 y con intervenciones en 2019, 2022 y 2026. HECHO: la presidenta del BCCh, Rosanna Costa, reiteró que no planea intervenir pese al cruce de $1.030-1.035 (prensa económica chilena, 2-dic-2026); no encontré declaraciones nuevas posteriores. LECTURA: el riesgo de un techo artificial sigue bajo y el contrapeso activo es la liquidación fiscal de Hacienda (US$1.000M semanales); una intervención se gatillaría por volatilidad excesiva, no por un nivel fijo."
-  },
-  {
-   "title": "Correlaciones macro",
-   "nav": "Correlaciones",
-   "body": "Correlación con el cobre históricamente negativa (-0,6 a -0,8): el cobre (US$5,53/lb LME al 9-dic, +0,82% ese día, cerca del mínimo de ~1 año de US$5,31 del 25-nov tras caer -15,7% en noviembre) sigue sin dar alivio al CLP. ⚠️ Dato de cobre del 9-dic (~1 día de antigüedad): verificar cotización intradía antes de decidir. Correlación positiva con el DXY (>105 tras el alza de la Fed, máximos de ~20 meses) sigue reforzada. La brecha entre cobre débil y dólar global fuerte mantiene un viento de cola alcista para el par."
-  },
-  {
-   "title": "Conclusión",
-   "nav": "Conclusión",
-   "body": "El USD/CLP sube a 1.037,28 (percentil 1A 95), empujado por una Fed que subió a 4,00%-4,25% con dos alzas más proyectadas, un DXY sobre 105 y un cobre cerca de mínimos de un año. Contrapesos: liquidaciones de Hacienda (US$1.000M semanales) y una inflación chilena de 4,8% que acerca un alza del BCCh el 15-dic. Sesgo alcista de fondo, pero el par está extendido (MACD bajo señal) y es asimétrico para entrar ahora: mejor esperar correcciones hacia 1.000-1.015. Confianza: media."
-  }
- ],
- "scores": {
-  "tasas": {
-   "score": 70,
-   "just": "La Fed subió a 4,00%-4,25% (12-0) y proyecta dos alzas más en 2027, estrechando el diferencial con la TPM chilena (4,5%) a ~25-50pb (Investing/FXStreet, 9-dic-2026). El IPC de 4,8% a/a da al BCCh motivo para subir el 15-dic, pero el PIB débil lo frena; balance favorable al USD."
-  },
-  "macro": {
-   "score": 62,
-   "just": "Cobre en US$5,53/lb (LME, 9-dic), cerca del mínimo de ~1 año tras caer 15,7% en noviembre, y DXY sobre 105: ambos presionan al CLP. El IPC sorpresivo (+0,6% m/m) y la caída del PIB T3 (-1,1%) suman un panorama de estanflación local."
-  },
-  "tecnico": {
-   "score": 48,
-   "just": "Tendencia alcista sobre SMA20/50/200 pero con percentil 1A en 95 y sobreextensión; MACD (+11,88) cruzó bajo su señal (+12,07) y RSI 63,5 baja desde 65. Sin evidencia de cambio de carácter; la nota es neutral por extensión."
-  },
-  "posicionamiento": {
-   "score": 46,
-   "just": "Proxy SIID: no residentes netos vendedores de USD en NDF, estable en ~US$18.122M (oct-2026); el informe de noviembre sale el 23-dic. Sin señal nueva."
-  },
-  "intervencion": {
-   "score": 58,
-   "just": "El BCCh reiteró que no intervendrá (2-dic-2026), pero el par está a ~1.037, cerca del máximo desde 2022 y con vol. 30d de 17,7%; Hacienda liquida US$1.000M semanales como contrapeso. Riesgo de intervención bajo-medio."
-  }
- },
- "customCats": [
-  {
-   "key": "tasas",
-   "name": "Tasas",
-   "weight": 30
-  },
-  {
-   "key": "macro",
-   "name": "Macro",
-   "weight": 20
-  },
-  {
-   "key": "tecnico",
-   "name": "Técnico",
-   "weight": 20
-  },
-  {
-   "key": "posicionamiento",
-   "name": "Posicionamiento",
-   "weight": 15
-  },
-  {
-   "key": "intervencion",
-   "name": "Intervención",
-   "weight": 15
-  }
- ],
- "scoreIndex": 8,
- "sources": [
-  "Banco Central de Chile, Base de Datos Estadísticos - Dólar observado",
-  "Banco Central de Chile, Comunicado Reunión de Política Monetaria octubre 2026 / calendario RPM 2026",
-  "Banco Central de Chile / SIID, Informe Mensual del Mercado de Derivados Financieros (octubre 2026; informe de noviembre programado para el 23-dic-2026)",
-  "Banco Central de Chile, Cuentas Nacionales - PIB tercer trimestre 2026, 18-nov-2026",
-  "Federal Reserve, FOMC Statement octubre 2026",
-  "CME FedWatch, probabilidades reunión FOMC diciembre 2026, 27-nov-2026 y 3-dic-2026",
-  "Instituto Nacional de Estadísticas (INE), IPC octubre 2026; Imacec octubre 2026",
-  "Banco Central de Chile, Encuesta de Operadores Financieros (EOF), noviembre 2026",
-  "REDIMIN / Cochilco, cierre cobre LME, 3-dic-2026",
-  "Prensa económica chilena (El Periodista/Chócale), declaraciones presidenta del BCCh Rosanna Costa sobre intervención, finales de nov. y 2-dic-2026",
-  "Ministerio de Hacienda / Dipres, programa de liquidación de dólares diciembre 2026 (US$1.000M semanales)",
-  "FinScans, DXY en máximos de 20-21 meses, 3-dic-2026",
-  "Infobae / Portal Innova / La Tercera, cotización de cierre y apertura del dólar en Chile, 1 al 3-dic-2026",
-  "TradingView / Vantage Markets, datos técnicos USD/CLP, 2-dic-2026",
-  "INE, IPC noviembre 2026 (boletín n°337), 7-dic-2026",
-  "FXStreet / Investing.com / El Financiero, decisión FOMC 9-dic-2026 (alza a 4,00%-4,25%, 12-0)",
-  "Prensa Digital / La Tercera / Bloomberg Línea, cierre del dólar en Chile, 9-dic-2026",
-  "Portal Innova, dólar tras la Fed, 10-dic-2026"
- ],
- "opportunity": {
-  "cats": {
-   "valuacion_hist": {
-    "score": 30,
-    "just": "Percentil 1A de 95 y +15,7% YTD: comprar USD a este nivel es caro vs su propia historia de 12 meses y cerca del máximo desde mediados de 2022."
-   },
-   "calidad": {
-    "score": 55,
-    "just": "Régimen macro del USD sólido: Fed alcista (4,00%-4,25% y dos alzas proyectadas) y DXY >105. El cobre débil favorece al USD, pero Hacienda y un posible alza del BCCh aportan contrapesos."
-   },
-   "asimetria": {
-    "score": 35,
-    "just": "A 1.037: upside al techo ~1.050-1.060 (~1,5-2,5%) vs downside a SMA20 (1.015) o SMA50 (994), de 2,1%-4,2%. Riesgo/retorno desfavorable para abrir largos de USD ahora."
-   },
-   "catalizadores": {
-    "score": 65,
-    "just": "BCCh el 15-dic (mantención vs alza a 4,75%), informe NDF del BCCh el 23-dic, trayectoria del cobre y alzas de la Fed proyectadas en 2027; ruta clara pero con fechas cercanas y dos direcciones posibles."
-   },
-   "contrarian": {
-    "score": 40,
-    "just": "El alza de la Fed ya estaba descontada (~99% de probabilidad) y el DXY en máximos; el posicionamiento NDF es estable. Sin pesimismo extremo en ninguno de los extremos."
-   }
-  },
-  "plan": {
-   "recomendacion": "Mantener / Observar",
-   "zona_compra": "1.000-1.015 (SMA20/zona de corrección) para posiciones largas de USD",
-   "invalidacion": "Cierre sostenido bajo 960 (rotura de SMA50 y reversión) o intervención confirmada del BCCh",
-   "gatillos": [
-    "BCCh 15-dic-2026: mantención en 4,5% (alcista para USD) vs alza a 4,75% (bajista)",
-    "Cobre: recuperación sobre US$5,80/lb (bajista para USD) o ruptura bajo US$5,31 (alcista)",
-    "Cierre sobre 1.050 con volumen confirmando ruptura de techo, o retroceso a 1.000-1.015 con RSI <50"
-   ],
-   "horizonte": "6-18 meses",
-   "tamano": "Posición táctica reducida (3-5% de la cartera FX) dada la volatilidad de ~18% anualizada y la posición alta en el rango anual",
-   "confianza": "media"
-  }
- },
- "perfil": "El par expresa cuántos pesos chilenos se entregan por un dólar: comprarlo es comprar dólares y vender pesos, así que un alza es depreciación del CLP. Su nivel responde a tres fuerzas: el diferencial entre la TPM del Banco Central de Chile y la tasa de la Fed, los términos de intercambio y el ciclo global del dólar. El canal dominante es el cobre: representa cerca de la mitad de las exportaciones chilenas y Chile aporta un cuarto de la producción mundial, por lo que la correlación del par con el metal es negativa y habitualmente entre -0,6 y -0,8 — el peso opera como proxy líquido del cobre y del ciclo chino. Los actores que mueven el mercado son el BCCh (flotación libre desde 1999, pero con intervenciones explícitas de USD 20.000 y 25.000 millones en 2019, 2022 y 2026), las AFP con sus cambios de cobertura cambiaria, los exportadores mineros y la banca offshore vía NDF. Qué considerar siempre: es de las monedas emergentes más volátiles (10-15% anualizado), el riesgo de intervención es real y asimétrico —suele gatillarse por volatilidad excesiva, no por un nivel fijo, aunque el episodio de 2026 mostró que puede activarse con el par recién sobre 947-948—, y la liquidez local se concentra entre las 9:00 y 13:30 de Chile.",
- "technical": {
-  "price": 1037.28,
-  "change_1d_pct": 1.81,
-  "change_1w_pct": 0.55,
-  "rsi": 63.5,
-  "macd": 11.8814,
-  "macd_signal": 12.0651,
-  "sma20": 1015.478,
-  "sma50": 994.1502,
-  "sma200": 931.5684,
-  "ema12": 1022.9993,
-  "ema26": 1011.1179,
-  "pct_vs_sma20": 2.15,
-  "pct_vs_sma50": 4.34,
-  "pct_vs_sma200": 11.35,
-  "volume_today": 2178,
-  "volume_avg20": 2251.0,
-  "volume_ratio": 0.97,
-  "volatility_30d": 17.67,
-  "sharpe": 3.46,
-  "sortino": 3.68,
-  "max_drawdown_1y": -9.85,
-  "price_percentile_1y": 95.0,
-  "vs_benchmark_30d_pct": 3.19,
-  "perf_1m_pct": 7.11,
-  "perf_ytd_pct": 15.67
- },
- "risk": {
-  "volatility_30d": 17.67,
-  "sharpe": 3.46,
-  "sortino": 3.68,
-  "max_drawdown_1y": -9.85,
-  "n_days": 380,
-  "window": 30
- },
- "benchmark": {
-  "ticker": "TVC:DXY",
-  "label": "DXY",
-  "relative_performance_30d": 3.19,
-  "relative_performance_ytd": 8.07,
-  "price_percentile_1y": 95.0,
-  "partial": false
- },
- "sourcesMeta": {
-  "price": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T16:44:18-03:00"
-  },
-  "rsi_macd": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T16:44:18-03:00"
-  },
-  "smas_volume": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T16:44:18-03:00"
+  "risk": {
+    "volatility_30d": 17.67,
+    "sharpe": 3.46,
+    "sortino": 3.68,
+    "max_drawdown_1y": -9.85,
+    "n_days": 380,
+    "window": 30
   },
   "benchmark": {
-   "origin": "TradingView scanner",
-   "symbol": "TVC:DXY",
-   "fetched_at": "2026-12-10T16:44:18-03:00"
+    "ticker": "TVC:DXY",
+    "label": "DXY",
+    "relative_performance_30d": 3.2,
+    "relative_performance_ytd": 8.07,
+    "price_percentile_1y": 95.0,
+    "partial": false
   },
-  "risk_metrics": {
-   "origin": "data/history/FX-USDCLP.json",
-   "n_days": 380
-  }
- },
- "metricChanges": [
-  {
-   "ticker": "USD/CLP",
-   "date": "2026-12-03",
-   "metric": "score",
-   "from": 48,
-   "to": 60
+  "sourcesMeta": {
+    "price": {
+      "origin": "TradingView scanner",
+      "fetched_at": "2026-12-10T20:38:57-03:00"
+    },
+    "rsi_macd": {
+      "origin": "TradingView scanner",
+      "fetched_at": "2026-12-10T20:38:57-03:00"
+    },
+    "smas_volume": {
+      "origin": "TradingView scanner",
+      "fetched_at": "2026-12-10T20:38:57-03:00"
+    },
+    "benchmark": {
+      "origin": "TradingView scanner",
+      "symbol": "TVC:DXY",
+      "fetched_at": "2026-12-10T20:38:57-03:00"
+    },
+    "risk_metrics": {
+      "origin": "data/history/FX-USDCLP.json",
+      "n_days": 380
+    }
   },
-  {
-   "ticker": "USD/CLP",
-   "date": "2026-10-05",
-   "metric": "rsi",
-   "from": 77.01,
-   "to": 61.17
-  }
- ],
- "trend": {
-  "piso": 0,
-  "techo": 0,
-  "max": 7,
-  "senales_piso": [],
-  "senales_techo": []
- },
- "change": {
-  "day": 1.81,
-  "week": 0.55
- },
- "reportDate": "10 de diciembre de 2026"
+  "metricChanges": [
+    {
+      "ticker": "USD/CLP",
+      "date": "2026-12-03",
+      "metric": "score",
+      "from": 48,
+      "to": 60
+    },
+    {
+      "ticker": "USD/CLP",
+      "date": "2026-10-05",
+      "metric": "rsi",
+      "from": 77.01,
+      "to": 61.17
+    }
+  ],
+  "trend": {
+    "piso": 0,
+    "techo": 0,
+    "max": 7,
+    "senales_piso": [],
+    "senales_techo": []
+  },
+  "change": {
+    "day": 1.81,
+    "week": 0.55
+  },
+  "reportDate": "15 de diciembre de 2026"
 }
