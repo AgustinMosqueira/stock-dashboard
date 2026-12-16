@@ -4,15 +4,15 @@
  "statsList": [
   [
    "Precio",
-   "$5.13 (10-dic-2026)"
+   "$4.24 (15-dic-2026)"
   ],
   [
    "Rango 52 sem.",
-   "$4.42–$23.60 aprox. (nuevo mínimo histórico tras desplome de BTC el 3-dic; Yahoo Finance/Investing.com, dic-2026)"
+   "$4.24–$23.60 aprox. (nuevo mínimo histórico; TradingView/Yahoo Finance, dic-2026)"
   ],
   [
    "Market cap",
-   "≈$1.3-1.5 mil millones (≈257M acciones; estimación a precio de $5.13, stockanalysis.com 2-3-dic-2026 para acciones)"
+   "≈$1.1-1.3 mil millones (≈257M acciones × $4.24; estimación propia)"
   ],
   [
    "Hashrate",
@@ -20,7 +20,7 @@
   ],
   [
    "BTC en tesorería",
-   "13,530 BTC totales (11,720 en balance + colateral) al 30-sep-2026; valor ≈$812M con BTC bajo $60k (The Block, 24-nov-2026; CleanSpark 8-K, 24-nov-2026)"
+   "13,530 BTC totales al 30-sep-2026; valor ≈$630M con BTC ≈$46.8k (CleanSpark 8-K, 24-nov-2026; Fortune, 14-dic-2026)"
   ],
   [
    "Próx. earnings",
@@ -28,172 +28,182 @@
   ],
   [
    "Técnico (auto)",
-   "RSI 39.9 · MACD -0.71 / señal -0.83 (TradingView, 10-dic-2026)"
+   "RSI 33.2 · MACD -0.75 / señal -0.79 (TradingView, 15-dic-2026)"
   ]
  ],
  "events": [
   {
    "date": "2026-12-17",
-   "label": "Audiencia de la Comisión de Servicios Públicos de Texas (PUCT)",
+   "label": "Reunión abierta de la PUCT (auditoría ERCOT de grandes cargas)",
    "kind": "corporate",
-   "info": "Reglas para centros de datos de gran consumo en Texas; condiciona los 885 MW de Sealy/Brazoria. Fecha tomada del informe previo; no re-verificada en esta búsqueda (Blockspace Media, nov-dic-2026). Sin cifras de consenso."
+   "info": "La PUCT discute la auditoría de ERCOT (cerrada el 10-dic, 18 proyectos descalificados, 11.2 GW). Define si los 585 MW de CleanSpark conservan estatus Batch Zero; el estudio se reinicia en ene-2027 (TIKR, dic-2026; fecha y MW de fuente secundaria única). Sin consenso numérico."
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Needham Growth Conference (participación de CleanSpark)",
+   "kind": "corporate",
+   "info": "Presentación a inversionistas; se espera tono sobre financiamiento HPC y Texas. Sin cifras de consenso (búsqueda web, dic-2026)."
   },
   {
    "date": "2027-01-27",
    "label": "Reunión del FOMC (decisión de tasas)",
    "kind": "macro",
    "time": "16:00",
-   "info": "Primera reunión de 2027 (26-27 ene, fechas tentativas según la Fed, federalreserve.gov, consultado 15-dic-2026). La reunión de dic (8-9) ya ocurrió. Tasas altas pesan sobre mineros apalancados como CLSK."
+   "info": "Primera reunión de 2027 (26-27 ene, fechas tentativas, federalreserve.gov). Tasas altas pesan sobre mineros apalancados como CLSK."
   }
  ],
  "sections": {
-  "resumen": "CLSK cotiza a $5.13 (10-dic), cerca de mínimos históricos y -55.8% bajo su SMA200, tras el colapso de BTC bajo $60k (The Block, 24-nov-2026; TIKR, 3-dic-2026). HECHO: Q4 FY2026 (24-nov): ingresos $120.9M (-46% YoY), pérdida anual -$987.1M, 13,530 BTC totales y liquidez ~$1.3B (CleanSpark, 24-nov-2026). El pivote IA/HPC avanza: Sandersville (20 años, $6.6B) y 585 MW con estatus Batch Zero condicional en Texas. LAGUNA: no hallé noticias propias de CLSK del 5-15 dic ni confirmación del resultado de la reunión ERCOT del 10-dic. LECTURA: balance apalancado y barato frente a tesorería BTC, pero con riesgo regulatorio y de BTC.",
-  "fundamental": "- HECHO: Q4 FY2026: ingresos $120.9M (-46% YoY); FY2026 $576.5M (-25%), pérdida neta -$987.1M por mark-to-market de BTC (CleanSpark/The Block, 24-nov-2026).\n- HECHO: hashrate promedio FY26 36.0 EH/s (-21% YoY); BTC minado 7,253 (-8%) (CleanSpark, 24-nov-2026).\n- HECHO: 13,530 BTC totales y liquidez ~$1.3B al 30-sep-2026; con BTC <$60k el valor de la tesorería bajó a ~$812M (The Block, 24-nov-2026).\n- HECHO: Sandersville, contrato de 20 años y $6.6B con tecnológica de alto grado de inversión; entregas de capacidad desde 4T-2027 (CleanSpark, jul/nov-2026).\n- LECTURA: el negocio minero se encoge mientras el valor migra a IA/HPC, aún sin ingresos.",
-  "valuacion": "- HECHO: market cap ≈$1.3-1.5B frente a tesorería BTC de ~$0.8B a precios actuales (The Block, 24-nov-2026; estimación propia sobre ~257M acciones).\n- HECHO: price targets recortados post-earnings: H.C. Wainwright $18, Needham $15, Maxim $14, Cantor $14, KBW $9.50 Market Perform, B. Riley $21 (Investing.com, dic-2026).\n- LECTURA: el mercado asigna poco al pilar IA/HPC tras restar tesorería, pero la deuda >$1.78B (reportada previamente) reduce el valor al accionista.\n- Los targets son anteriores al piso de BTC y probablemente se revisen a la baja.",
-  "tecnico": "- RSI 39.9, MACD -0.71 vs señal -0.83: bajista pero con brecha cerrándose (TradingView, 10-dic-2026).\n- Precio -7.3% vs SMA20, -32.0% vs SMA50, -55.8% vs SMA200: tendencia bajista estructural.\n- Percentil 1Y 4.9%, drawdown -72.9%, volatilidad 30d 127%, Sharpe -0.81; volumen 0.8x del promedio (sin capitulación de volumen).\n- LECTURA: señal de piso incipiente (divergencia RSI alcista), pero sin cruce MACD ni recuperación de SMA20; +13.9% vs BTC a 30d muestra fortaleza relativa.",
-  "catalizadores": "**Catalizadores:**\n- Resultado regulatorio de ERCOT (10-dic, no verificado) y audiencia PUCT (17-dic) sobre carga base en Texas (Blockspace Media, nov-2026).\n- Estabilización o rebote de BTC desde mínimos de un año (The Block, 24-nov-2026).\n- Ejecución de Sandersville y financiamiento de IA/HPC (CleanSpark, 24-nov-2026).\n- Q1 FY2027 (~feb-2027, estimado) con producción y avance HPC.\n\n**Riesgos (por materialidad):**\n- Nueva caída de BTC con deuda >$1.78B y colateral en BTC.\n- Retrasos o límites regulatorios en Texas (auditoría de Abbott a data centers; KBW, ago-2026).\n- Caída de hashrate (-21%) e ingresos; pérdidas GAAP.\n- Dilución por financiamiento de capex IA/HPC (LECTURA).",
-  "sentimiento": "- HECHO: analistas recortaron targets pero la mayoría mantiene Buy; KBW es la voz más cauta ($9.50, Market Perform) (Investing.com, dic-2026).\n- HECHO: la acción subió ~12% en la semana al 3-dic por rebote de BTC (TIKR, 3-dic-2026).\n- LECTURA: pesimismo extendido (mínimos, precio en percentil 4.9) con datos operativos estables es señal contraria moderada.\n- LAGUNA: sin datos verificados de short interest ni flujos institucionales.",
-  "conclusion": "CLSK es una apuesta apalancada a BTC con opción real en IA/HPC (Sandersville financiado, 585 MW en Texas condicionales), cotizando cerca de mínimos históricos. Score de oportunidad 60.5: esperar gatillo, con piso técnico incipiente pero sin confirmación y sin resultado verificado de ERCOT. Señal: Esperar gatillo / posición pequeña. Confianza: media-baja, por lagunas de noticias de diciembre y dependencia de BTC."
+  "resumen": "CLSK cotiza a $4.24 (15-dic), nuevo mínimo histórico, -63% bajo su SMA200 y -37% en un mes, arrastrada por BTC ≈$46.8k (Fortune, 14-dic-2026), que ya rompió el nivel de $50k que usábamos como invalidación. HECHO: Q4 FY2026 (24-nov): ingresos $120.9M (-46% YoY), pérdida anual -$987.1M, 13,530 BTC y liquidez ~$1.3B (CleanSpark, 24-nov-2026). ERCOT cerró su auditoría el 10-dic (18 proyectos descalificados); la PUCT lo discute el 17-dic y define si los 585 MW de CLSK siguen en Batch Zero (TIKR, dic-2026). LECTURA: barata vs tesorería, pero la tesis quedó invalidada por precio; esperar estabilización.",
+  "fundamental": "- HECHO: Q4 FY2026: ingresos $120.9M (-46% YoY); FY2026 $576.5M (-25%), pérdida neta -$987.1M por mark-to-market de BTC (CleanSpark/The Block, 24-nov-2026).\n- HECHO: hashrate promedio FY26 36.0 EH/s (-21% YoY); BTC minado 7,253 (-8%) (CleanSpark, 24-nov-2026).\n- HECHO: 13,530 BTC totales al 30-sep-2026; con BTC ≈$46.8k la tesorería vale ~$630M, bajo el market cap (CleanSpark, 24-nov-2026; Fortune, 14-dic-2026).\n- HECHO: Sandersville, contrato de 20 años y $6.6B con tecnológica grado de inversión; capacidad desde 4T-2027 (CleanSpark, nov-2026).\n- LECTURA: el negocio minero se encoge mientras el valor migra a IA/HPC, aún sin ingresos.",
+  "valuacion": "- HECHO: market cap ≈$1.1-1.3B vs tesorería BTC ≈$0.63B a precios actuales (estimación propia sobre ~257M acciones).\n- HECHO: price targets recortados post-earnings: H.C. Wainwright $18, Needham $15, Maxim $14, Cantor $14, KBW $9.50 Market Perform (Investing.com, dic-2026); el CFO admitió que la acción está \"nowhere close to a respectable valuation\" (TIKR, dic-2026).\n- LECTURA: tras restar tesorería el mercado asigna poco al pilar HPC, pero la deuda >$1.78B reduce el valor al accionista.\n- Los targets son previos al nuevo piso de BTC y probablemente bajen.",
+  "tecnico": "- RSI 33.2, MACD -0.75 vs señal -0.79: bajista, brecha casi cerrada (TradingView, 15-dic-2026).\n- Precio -18.5% vs SMA20, -39.9% vs SMA50, -63.3% vs SMA200: tendencia bajista estructural; nuevo mínimo histórico.\n- Percentil 1Y 0.9%, drawdown -77.5%, volatilidad 30d 136%, Sharpe -0.76; volumen 0.5x del promedio (sin capitulación).\n- LECTURA: divergencia RSI alcista (única señal de piso), pero el cierre bajo $4.40 anuló el soporte; -8% vs BTC a 30d.",
+  "catalizadores": "**Catalizadores:**\n- Reunión PUCT 17-dic: estatus de los 585 MW en Texas (TIKR, dic-2026).\n- Estabilización de BTC sobre $50-60k (Fortune, 14-dic-2026).\n- Ejecución y financiamiento de Sandersville (CleanSpark, nov-2026).\n- Q1 FY2027 (~feb-2027, estimado) y Needham 12-ene.\n\n**Riesgos (por materialidad):**\n- Nueva caída de BTC con deuda >$1.78B y colateral en BTC.\n- Pérdida de Batch Zero o límites regulatorios en Texas.\n- Caída de hashrate (-21%) y pérdidas GAAP.\n- Dilución por financiamiento de capex IA/HPC (LECTURA).",
+  "sentimiento": "- HECHO: la acción cayó ~11% en un viernes de dic y ~11.4% el 4-dic por el desplome de BTC y temores cuánticos; está ~76% bajo su máximo de 52 sem. (TIKR/KoalaGains, dic-2026).\n- HECHO: analistas recortaron targets pero mayoría mantiene Buy; KBW más cauta (Investing.com, dic-2026).\n- LECTURA: pesimismo extremo con operación estable es señal contraria, pero el mercado aún no muestra capitulación de volumen.\n- LAGUNA: sin datos verificados de short interest ni flujos institucionales.",
+  "conclusion": "CLSK es una apuesta apalancada a BTC con opción en IA/HPC, en mínimos históricos y bajo el nivel de invalidación del plan previo (cierre <$4.40; BTC <$50k). Oportunidad ~51: esperar gatillo, sin comprar hasta ver resultado de la PUCT (17-dic) y recuperación de $5.20 o estabilización de BTC. Señal: Esperar gatillo / no agregar. Confianza: media-baja (fuentes secundarias, sin short interest)."
  },
  "scores": {
   "tecnica": {
-   "score": 42,
-   "just": "Divergencia RSI alcista y RSI 39.9 con MACD cerrando brecha sugieren cambio de carácter incipiente. Sin embargo, sigue -55.8% bajo SMA200 y sin cruce confirmado."
+   "score": 40,
+   "just": "Divergencia RSI alcista y MACD cerrando brecha, pero nuevo mínimo histórico, -63% bajo SMA200 y volumen sin capitulación. Piso aún no confirmado."
   },
   "fundamental": {
-   "score": 38,
-   "just": "Ingresos -46% YoY, pérdida GAAP -$987M y hashrate -21%. Compensa tesorería de 13,530 BTC y contrato Sandersville financiado."
+   "score": 36,
+   "just": "Ingresos -46% YoY, pérdida GAAP -$987M, hashrate -21%. Compensa tesorería de 13,530 BTC y contrato Sandersville de $6.6B."
   },
   "sentimiento": {
-   "score": 60,
-   "just": "Precio en percentil 4.9 con analistas aún mayoritariamente Buy y datos estables: lectura contraria moderadamente favorable. Limitada por falta de datos de posicionamiento."
+   "score": 58,
+   "just": "Precio en percentil 0.9 con targets aún altos: lectura contraria favorable. Limitada por falta de capitulación y de datos de posicionamiento."
   },
   "riesgo": {
-   "score": 30,
-   "just": "Deuda >$1.78B, colateral en BTC, dependencia de BTC y de aprobaciones en Texas, riesgo de dilución. Alta puntuación de riesgo implica baja nota; el drawdown ya ocurrido no se castiga."
+   "score": 28,
+   "just": "Deuda >$1.78B, colateral en BTC con BTC ≈$46.8k, dependencia binaria de Texas y riesgo de dilución. Nota baja = riesgo alto."
   },
   "conviccion": {
-   "score": 52,
-   "just": "Asimetría razonable: market cap cercano al valor de tesorería más opción HPC. Tesis falsable: BTC bajo $50k o cierre bajo $4.40 la invalida."
+   "score": 40,
+   "just": "Market cap ~2x la tesorería BTC y opción HPC, pero los niveles de invalidación previos se rompieron; asimetría menos clara hasta resolver Texas."
   }
  },
  "sources": [
-  "SEC EDGAR - 8-K, 10-K y 10-Q CleanSpark Inc., 24-nov-2026",
-  "investors.cleanspark.com - Comunicado resultados Q4/FY2026, 24-nov-2026",
-  "The Motley Fool / Investing.com - Transcripción earnings call Q4 2026, 24-nov-2026",
-  "PRNewswire / StockTitan - Participación en conferencias de inversionistas, nov-dic 2026",
-  "Benzinga / MarketBeat / KuCoin - Movimientos de precio y caída 3-dic-2026",
-  "CoinDesk / CNBC / Cointelegraph - Crash de BTC por temores de criptografía post-cuántica, 3-dic-2026",
-  "Investing.com - Recortes de price target (H.C. Wainwright, Cantor Fitzgerald, Needham, Maxim, B. Riley), dic-2026",
-  "Blockspace Media - Actualización regulatoria Texas (ERCOT/PUCT), nov-dic 2026",
-  "stockanalysis.com / Yahoo Finance / Morningstar - Estadísticas de mercado, 2-3-dic-2026",
-  "TradingView scanner (datos técnicos), 2-dic-2026"
+  "CleanSpark, resultados Q4/FY2026 y 8-K, 24-nov-2026",
+  "The Block, 24-nov-2026",
+  "TIKR, 'December 17 Could Unlock Its Unleased Texas Sites', dic-2026",
+  "KoalaGains, caída 4-dic-2026",
+  "Investing.com, recortes de price target, dic-2026",
+  "Fortune, precio de Bitcoin 14-dic-2026",
+  "TradingView scanner (datos técnicos), 15-dic-2026"
  ],
  "opportunity": {
   "cats": {
    "valuacion_hist": {
-    "score": 74,
-    "just": "Mínimos históricos, percentil 1Y 4.9% y market cap cercano a tesorería BTC más opcionalidad HPC."
+    "score": 70,
+    "just": "Mínimos históricos, percentil 1Y 0.9%; market cap ≈2x tesorería BTC más opcionalidad HPC."
    },
    "calidad": {
-    "score": 45,
-    "just": "Pérdidas GAAP e ingresos en caída; contrapesa contrato de 20 años con contraparte de alto grado de inversión."
+    "score": 40,
+    "just": "Pérdidas GAAP, ingresos en caída y deuda; contrapesa contrato de 20 años con contraparte de alto grado de inversión."
    },
    "asimetria": {
-    "score": 60,
-    "just": "Downside parcial por tesorería BTC, pero deuda y BTC volátil; upside si Texas y BTC se estabilizan."
+    "score": 35,
+    "just": "Soporte $4.40 roto y BTC bajo $50k: sin piso claro. Upside si Texas y BTC se estabilizan, pero downside abierto."
    },
    "catalizadores": {
-    "score": 55,
-    "just": "PUCT 17-dic y ERCOT pendientes; Q1 FY27 en feb (estimado); sin catalizador confirmado fuerte."
+    "score": 50,
+    "just": "PUCT 17-dic y estudio Batch Zero en ene-2027; Q1 FY27 en feb (estimado)."
    },
    "contrarian": {
-    "score": 65,
-    "just": "Pesimismo en mínimos con operación estable; sin datos de short interest para reforzar."
+    "score": 60,
+    "just": "Pesimismo extremo con operación estable, aunque sin capitulación de volumen ni datos de short interest."
    }
   },
   "plan": {
    "recomendacion": "Esperar gatillo",
-   "zona_compra": "$4.40-$5.30 (en escalones pequeños; mínimo de 52 sem. $4.42)",
-   "invalidacion": "Cierre semanal bajo $4.40 o BTC bajo $50,000 sostenido",
+   "zona_compra": "N/A hasta recuperar $5.20; luego $4.80-$5.40 en escalones pequeños",
+   "invalidacion": "Cierre semanal bajo $4.00 con BTC bajo $45,000, o pérdida de Batch Zero en Texas",
    "gatillos": [
-    "Resolución favorable de ERCOT/PUCT sobre carga base en Texas",
-    "Cruce alcista del MACD y recuperación de SMA20 (~$5.53)",
-    "BTC estabilizado sobre $60,000"
+    "Resolución favorable de PUCT/ERCOT (17-dic) sobre los 585 MW",
+    "Recuperación de SMA20 (~$5.20) y cruce alcista del MACD",
+    "BTC estabilizado sobre $50,000"
    ],
    "horizonte": "6-18 meses",
-   "tamano": "Posición pequeña (1-3% de cartera cripto-equity), dado apalancamiento financiero, binariedad regulatoria y nuevo riesgo de narrativa cuántica",
+   "tamano": "Posición pequeña (1-2% de cartera cripto-equity) y solo tras gatillo, por apalancamiento y binariedad regulatoria",
    "confianza": "media-baja"
   }
  },
  "perfil": "CleanSpark opera como minera industrial de Bitcoin: despliega ASICs en centros propios (Georgia, Tennessee, Mississippi, Wyoming) para resolver bloques y recibir recompensas en BTC más comisiones de transacción. El dinero sale de dos vías: venta parcial del BTC minado para cubrir costos operativos (energía, depreciación, intereses) y, cada vez más, de un nuevo pilar de arrendamiento de infraestructura a clientes de IA/HPC (contrato Sandersville con Meta). Depende críticamente del precio de BTC, del costo de la energía contratada y de la dificultad de red, que sube con cada ajuste y erosiona márgenes si el precio de BTC no acompaña. Su moat es la eficiencia operativa (ASICs modernos, acceso a energía barata bajo contratos de largo plazo) frente a competidores con costos más altos. Es cíclica: tras cada halving, los márgenes se comprimen hasta que la dificultad o el precio de BTC se ajustan, y el apalancamiento financiero amplifica tanto las subas como las caídas.",
  "technical": {
-  "price": 5.13,
-  "change_1d_pct": -3.75,
-  "change_1w_pct": 3.22,
-  "rsi": 39.9,
-  "macd": -0.7122,
-  "macd_signal": -0.8346,
-  "sma20": 5.5325,
-  "sma50": 7.5432,
-  "sma200": 11.6155,
-  "ema12": 5.2908,
-  "ema26": 6.003,
-  "pct_vs_sma20": -7.28,
-  "pct_vs_sma50": -31.99,
-  "pct_vs_sma200": -55.83,
-  "volume_today": 18288290,
-  "volume_avg20": 22947924.0,
-  "volume_ratio": 0.8,
-  "volatility_30d": 127.16,
-  "sharpe": -0.81,
-  "sortino": -0.66,
-  "max_drawdown_1y": -72.89,
-  "price_percentile_1y": 4.9,
-  "vs_benchmark_30d_pct": 13.87,
-  "perf_1m_pct": -23.55,
-  "perf_ytd_pct": -50.65
+  "price": 4.235,
+  "change_1d_pct": -0.35,
+  "change_1w_pct": -7.63,
+  "rsi": 33.2,
+  "macd": -0.7466,
+  "macd_signal": -0.7862,
+  "sma20": 5.1965,
+  "sma50": 7.0498,
+  "sma200": 11.5261,
+  "ema12": 4.9151,
+  "ema26": 5.6618,
+  "pct_vs_sma20": -18.5,
+  "pct_vs_sma50": -39.93,
+  "pct_vs_sma200": -63.26,
+  "volume_today": 11147610,
+  "volume_avg20": 22498474.0,
+  "volume_ratio": 0.5,
+  "volatility_30d": 136.3,
+  "sharpe": -0.76,
+  "sortino": -0.6,
+  "max_drawdown_1y": -77.49,
+  "price_percentile_1y": 0.9,
+  "vs_benchmark_30d_pct": -7.98,
+  "perf_1m_pct": -37.26,
+  "perf_ytd_pct": -59.26
  },
  "risk": {
-  "volatility_30d": 127.16,
-  "sharpe": -0.81,
-  "sortino": -0.66,
-  "max_drawdown_1y": -72.89,
-  "n_days": 388,
+  "volatility_30d": 136.3,
+  "sharpe": -0.76,
+  "sortino": -0.6,
+  "max_drawdown_1y": -77.49,
+  "n_days": 389,
   "window": 30
  },
  "benchmark": {
   "ticker": "CRYPTO:BTCUSD",
   "label": "Bitcoin",
-  "relative_performance_30d": 13.87,
-  "relative_performance_ytd": -4.45,
-  "price_percentile_1y": 4.9,
+  "relative_performance_30d": -7.98,
+  "relative_performance_ytd": -11.02,
+  "price_percentile_1y": 0.9,
   "partial": false
  },
  "sourcesMeta": {
   "price": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
+   "fetched_at": "2026-12-15T17:51:10-03:00"
   },
   "rsi_macd": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
+   "fetched_at": "2026-12-15T17:51:10-03:00"
   },
   "smas_volume": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
+   "fetched_at": "2026-12-15T17:51:10-03:00"
   },
   "benchmark": {
    "origin": "TradingView scanner",
    "symbol": "CRYPTO:BTCUSD",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
+   "fetched_at": "2026-12-15T17:51:10-03:00"
   },
   "risk_metrics": {
    "origin": "data/history/CLSK.json",
-   "n_days": 388
+   "n_days": 389
   }
  },
  "metricChanges": [
+  {
+   "ticker": "CLSK",
+   "date": "2026-12-15",
+   "metric": "precio_pct",
+   "from": 5.13,
+   "to": 4.29
+  },
   {
    "ticker": "CLSK",
    "date": "2026-12-10",
@@ -289,8 +299,8 @@
   "senales_techo": []
  },
  "change": {
-  "day": -3.75,
-  "week": 3.22
+  "day": -0.35,
+  "week": -7.63
  },
- "reportDate": "15 de diciembre de 2026"
+ "reportDate": "16 de diciembre de 2026"
 }
