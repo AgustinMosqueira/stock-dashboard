@@ -1,248 +1,250 @@
 {
- "ticker": "CENCOSUD",
- "company": "Cencosud S.A. (CENCOSUD, Bolsa de Santiago)",
- "statsList": [
-  [
-   "Precio",
-   "$1.715,5 CLP (10-dic-2026)"
+  "ticker": "CENCOSUD",
+  "company": "Cencosud S.A. (CENCOSUD, Bolsa de Santiago)",
+  "statsList": [
+    [
+      "Precio",
+      "$1.675,1 CLP (16-dic-2026)"
+    ],
+    [
+      "Rango 52 sem.",
+      "$1.611,2 - $3.238,0 CLP (stockanalysis.com/Investing.com, nov-dic-2026)"
+    ],
+    [
+      "Market cap",
+      "~CLP 4,5-5,0 billones (~US$4,8-4,9 mil M), dic-2026 (stockanalysis.com/Investing.com)"
+    ],
+    [
+      "P/E y P/B",
+      "P/E ~24-26x · P/B ~0,85-0,9x (Investing.com/stockanalysis.com, dic-2026); sigue distorsionado por partidas no-recurrentes (revalorización de activos, ajustes Argentina)"
+    ],
+    [
+      "Target consenso",
+      "Dispersión amplia CLP ~2.400-3.300; BCI, Bice Inversiones y MBI reiteran/elevan 'sobreponderar' (MBI pasó de neutral a sobreponderar, target CLP 2.700); Credicorp compra CLP 2.850-3.150; consenso agregado (13 casas, MarketScreener) ronda CLP 2.690 con recomendación tipo 'Hold'"
+    ],
+    [
+      "Próx. earnings",
+      "4T2026/año completo 2026, estimado 5-feb-2027 (no confirmado)"
+    ],
+    [
+      "Técnico (auto)",
+      "RSI 44.6 · MACD -16.01 / señal -19.64 (TradingView, 16-dic-2026)"
+    ]
   ],
-  [
-   "Rango 52 sem.",
-   "$1.611,2 - $3.238,0 CLP (stockanalysis.com/Investing.com, nov-dic-2026)"
+  "events": [
+    {
+      "date": "2027-02-05",
+      "label": "Publicación resultados 4T2026 / año completo 2026 (fecha estimada)",
+      "kind": "earnings",
+      "info": "Fecha estimada según calendario histórico, no confirmada por la compañía. Prueba del guidance 2026 (EBITDA ajustado US$1.815M; Cenco Day, 14-ene-2026) y del margen en Chile. Consenso de cifras no verificado (búsqueda dic-2026 sin datos)."
+    }
   ],
-  [
-   "Market cap",
-   "~CLP 4,5-5,0 billones (~US$4,8-4,9 mil M), dic-2026 (stockanalysis.com/Investing.com)"
+  "sections": {
+    "resumen": "Al 16-dic-2026 la búsqueda web no halla resolución del CADE (St. Marche, Brasil) ni de la SIC (Makro Colombia, trámite radicado 24-jul-2026; Forbes, sep-2026 la describe pendiente). No hubo anuncio corporativo relevante el 13-16 dic. La acción cotiza a $1.675,1, -42% YTD, percentil 1 año 5,7% y -7,9% vs ECH en 30d. Las utilidades 9M26 cayeron 65% con un 3T positivo (La Tercera, nov-2026). El sell-side local sigue en sobreponderar; el consenso amplio, en 'hold'.",
+    "fundamental": "- HECHO: 9M26 con utilidades -65% a/a por la debilidad del 1S, aunque el 3T revirtió pérdidas (La Tercera, nov-2026).\n- HECHO: el TDLC condenó el 27-nov a Cencosud y Walmart por colusión del pollo (~CLP 34-35 mil millones para Cencosud) (Emol/Cooperativa, 27/11/2026); pasivo legado no operacional.\n- HECHO: Don Salva (hard discount) apunta a ~40 locales en Chile a fin de 2026 como respuesta a la guerra promocional (Peru Retail, 2026).\n- HECHO: aprobaciones pendientes sin resolución verificada: CADE + recuperación judicial (St. Marche, 32 tiendas) y SIC (Makro, US$158M, 21 tiendas) (Emol 24/06/2026; Portafolio/La República, 2026).\n- LECTURA: el guidance 2026 (EBITDA US$1.815M) sigue sin ratificación oficial desde el 3T; el 4T26 es la prueba.",
+    "valuacion": "- HECHO: P/B ~0,85-0,9x; P/E ~24-26x distorsionado por partidas no recurrentes (Investing.com/stockanalysis.com, dic-2026).\n- HECHO: MBI sube a sobreponderar, target CLP 2.700; BCI y Bice constructivos; Credicorp CLP 2.850-3.150 (DF.cl/La Tercera, nov-dic-2026).\n- HECHO: consenso de 13 casas ~CLP 2.690, recomendación 'hold' (2,90/5) (MarketScreener, dic-2026).\n- LECTURA: el precio actual implica ~55% de upside al consenso, pero los targets no se han ajustado al ritmo de la caída; tomar el potencial con cautela.",
+    "tecnico": "- RSI 44,6 neutral; MACD -16,0 sobre señal -19,6 (brecha negativa que se cierra) (TradingView, 16/12/2026).\n- Precio $1.675,1: -1,0% vs SMA20, -4,6% vs SMA50, -19,4% vs SMA200; tendencia mayor bajista; YTD -42,1%.\n- Percentil 1 año 5,7%, drawdown máx. -49,7%, volatilidad 30d 53,9%, Sharpe -1,17.\n- Volumen 0,24x el promedio 20d: baja sin presión vendedora fuerte.\n- LECTURA: señales de piso (divergencia RSI alcista, secado de volumen) pero -7,9% vs ECH en 30d: base posible sin confirmación.",
+    "catalizadores": "**Catalizadores:**\n- Resolución CADE/homologación judicial de St. Marche (sin fecha oficial verificada).\n- Resolución SIC sobre Makro Colombia (sin fecha oficial verificada).\n- Resultados 4T26 (estimado 5-feb-2027) con prueba de margen Chile y guidance.\n- Efecto de la recompra autorizada de hasta 5% (DF.cl, jul-2026) y Don Salva defendiendo participación.\n\n**Riesgos (por materialidad):**\n- Guerra promocional en Chile prolongada: incumplimiento del guidance de EBITDA.\n- Argentina: hiperinflación NIC 29, tipo de cambio y provisiones.\n- Rechazo o condicionamientos de CADE/SIC, o demora en sinergias.\n- Pasivos legados de competencia (TDLC pollo) y nuevas revisiones de la FNE.",
+    "sentimiento": "HECHO: la acción es la segunda más débil del IPSA en 2026 (La Tercera, nov-2026) y Investing.com marca 'venta fuerte' técnica; en contraste, las corredoras locales recomiendan sobreponderar (La Tercera, nov-2026). HECHO: el 11-dic cayó 1,95% a $1.682,1 (Rankia, 11/12/2026). LECTURA: pesimismo extendido con volumen seco y datos que no empeoran sugiere agotamiento parcial, aunque el consenso amplio sigue en 'hold' y falta un catalizador.",
+    "conclusion": "Score compuesto de oportunidad ~54: señal 'Esperar gatillo', confianza media. Valuación deprimida (P/B ~0,9x, percentil 1y 5,7%) y sell-side local favorable, pero sin confirmación de piso en márgenes Chile, con CADE/SIC sin resolución verificada y guidance sin ratificar. Acumular solo ante estabilización del margen en 4T26 o aprobaciones regulatorias; invalidación bajo CLP 1.550."
+  },
+  "scores": {
+    "tecnica": {
+      "score": 42,
+      "just": "RSI 44,6 y divergencia alcista única como señal de piso, pero bajo SMA20/50/200, MACD negativo y peor que ECH (-7,9% 30d). Sin cambio de carácter confirmado; volumen seco (0,24x)."
+    },
+    "fundamental": {
+      "score": 48,
+      "just": "Utilidades 9M -65% con 3T positivo; margen Chile presionado por promociones. Guidance sin ratificar y pasivos legados."
+    },
+    "sentimiento": {
+      "score": 58,
+      "just": "Pesimismo marcado (segunda peor del IPSA, percentil 8%) con sell-side local constructivo y datos sin deterioro adicional: lectura contraria moderadamente favorable."
+    },
+    "riesgo": {
+      "score": 52,
+      "just": "Volatilidad alta (53,9%) y drawdown -49,7%, pero deuda manejable y negocio defensivo; riesgos de pérdida permanente: Argentina, litigios (TDLC pollo) y ejecución de dos adquisiciones."
+    },
+    "conviccion": {
+      "score": 50,
+      "just": "Asimetría positiva por valuación y consenso por sobre el precio, pero tesis depende de margen Chile y regulación; falsable con el 4T26."
+    }
+  },
+  "sources": [
+    "DF.cl - 'FNE archiva investigación a Cencosud, Tottus, SMU y Walmart que solicitó la Suprema: no encontró colusión' (9-nov-2026)",
+    "El Mostrador - 'Colusión del pollo: TDLC ordena a Cencosud y Walmart indemnizar a consumidores por US$65 millones' (27-nov-2026)",
+    "Cooperativa.cl - 'Colusión del pollo: Cencosud y Walmart deberán pagar casi $70 mil millones a los consumidores' (27-nov-2026)",
+    "Emol - 'Colusión del pollo fresco: TDLC ordena a Cencosud y Walmart pagar cerca de US$65 millones en indemnizaciones' (27-nov-2026)",
+    "Peru Retail / La República (Colombia) - expansión Don Salva, hard discount Chile (ago-dic-2026)",
+    "La República (Colombia) / Pulzo - estado trámite SIC sobre Makro Colombia, Resolución SIC 3898/2026 (nov-dic-2026, sin resolución final confirmada)",
+    "Mercado&Consumo / Capital Aberto / SuperVarejo - St. Marche, recuperación judicial y condición CADE (jun-oct-2026, sin aprobación final confirmada)",
+    "DF.cl / MBI - 'MBI recomienda sobreponderar Cencosud y calcula sobre 20% de potencial alcista' (nov-dic-2026)",
+    "La Tercera - 'Cencosud es la segunda acción Ipsa que más cae en el año, pero las corredoras recomiendan sobreponderar' (oct-nov-2026)",
+    "MarketScreener - Target Price Consensus and Analysts Recommendations, Cencosud S.A. (dic-2026)",
+    "Cencosud IR / Businesswire - Plan de Inversiones y Guidance 2026, Cenco Day (14-ene-2026)",
+    "Investing.com / stockanalysis.com - Precio, P/E, P/B, market cap Cencosud (dic-2026)",
+    "TradingView - Técnico Cencosud (2-dic-2026)",
+    "Rankia - Cencosud cotización (11-dic-2026)",
+    "La Tercera - 9M26 utilidades -65% (nov-2026)",
+    "DF.cl - recompra hasta 5% (jul-2026)",
+    "Emol / Portafolio - St. Marche y Makro (jun-sep-2026)",
+    "TradingView - Técnico Cencosud (16-dic-2026); búsquedas web 16-dic-2026 sin resolución CADE/SIC"
   ],
-  [
-   "P/E y P/B",
-   "P/E ~24-26x · P/B ~0,85-0,9x (Investing.com/stockanalysis.com, dic-2026); sigue distorsionado por partidas no-recurrentes (revalorización de activos, ajustes Argentina)"
-  ],
-  [
-   "Target consenso",
-   "Dispersión amplia CLP ~2.400-3.300; BCI, Bice Inversiones y MBI reiteran/elevan 'sobreponderar' (MBI pasó de neutral a sobreponderar, target CLP 2.700); Credicorp compra CLP 2.850-3.150; consenso agregado (13 casas, MarketScreener) ronda CLP 2.690 con recomendación tipo 'Hold'"
-  ],
-  [
-   "Próx. earnings",
-   "4T2026/año completo 2026, estimado 5-feb-2027"
-  ],
-  [
-   "Técnico (auto)",
-   "RSI 48.4 · MACD -14.63 / señal -25.46 (TradingView, 10-dic-2026)"
-  ]
- ],
- "events": [
-  {
-   "date": "2027-02-05",
-   "label": "Publicación resultados 4T2026 / año completo 2026 (fecha estimada)",
-   "kind": "earnings",
-   "info": "Fecha estimada según calendario histórico, no confirmada por la compañía. Se verá si se cumple el guidance 2026 (EBITDA ajustado US$1.815M, ingresos US$18.413M; Cenco Day, 14-ene-2026). Sin cifras de consenso verificadas."
-  }
- ],
- "sections": {
-  "resumen": "Al 15-dic-2026 no hay evidencia pública de resolución del CADE (St. Marche, Brasil) ni de la SIC (Makro Colombia): las búsquedas solo muestran el anuncio de junio y la apertura de la revisión SIC (radicada 24-jul-2026); ambas fechas (15 y 20-dic) eran estimaciones sin respaldo oficial, por lo que se retiran del calendario. Las 9M26 muestran utilidades -65% pese a un 3T con ganancia (La Tercera, nov-2026). La acción cerró en $1.682,1 el 11-dic (-1,95%; Rankia, 11/12/2026), cerca de mínimos de 52 semanas. El sell-side local sigue en sobreponderar; el consenso amplio, en 'hold'.",
-  "fundamental": "- HECHO: 9M26 con utilidades -65% a/a por la debilidad del 1S, aunque el 3T revirtió pérdidas (La Tercera, nov-2026).\n- HECHO: el TDLC condenó el 27-nov a Cencosud y Walmart por colusión del pollo (~CLP 34-35 mil millones para Cencosud) (Emol/Cooperativa, 27/11/2026); pasivo legado no operacional.\n- HECHO: Don Salva (hard discount) apunta a ~40 locales en Chile a fin de 2026 como respuesta a la guerra promocional (Peru Retail, 2026).\n- HECHO: aprobaciones pendientes sin resolución verificada: CADE + recuperación judicial (St. Marche, 32 tiendas) y SIC (Makro, US$158M, 21 tiendas) (Emol 24/06/2026; Portafolio/La República, 2026).\n- LECTURA: el guidance 2026 (EBITDA US$1.815M) sigue sin ratificación oficial desde el 3T; el 4T26 es la prueba.",
-  "valuacion": "- HECHO: P/B ~0,85-0,9x; P/E ~24-26x distorsionado por partidas no recurrentes (Investing.com/stockanalysis.com, dic-2026).\n- HECHO: MBI sube a sobreponderar, target CLP 2.700; BCI y Bice constructivos; Credicorp CLP 2.850-3.150 (DF.cl/La Tercera, nov-dic-2026).\n- HECHO: consenso de 13 casas ~CLP 2.690, recomendación 'hold' (2,90/5) (MarketScreener, dic-2026).\n- LECTURA: el precio actual implica ~55% de upside al consenso, pero los targets no se han ajustado al ritmo de la caída; tomar el potencial con cautela.",
-  "tecnico": "- RSI 48,4 neutral; MACD -14,6 sobre señal -25,5 (brecha negativa que se cierra) (TradingView, 10/12/2026).\n- Precio $1.715,5: +0,18% vs SMA20, -3,3% vs SMA50, -18,4% vs SMA200; tendencia mayor bajista; YTD -40,7%.\n- Percentil 1 año 8,1%, drawdown máx. -49,7%, volatilidad 30d 53,8%, Sharpe -1,06.\n- Volumen 0,48x el promedio 20d: la baja reciente ocurre sin presión vendedora fuerte.\n- LECTURA: señal de piso única (divergencia RSI alcista) y +4,4% vs ECH en 30d; base posible pero sin confirmación.",
-  "catalizadores": "**Catalizadores:**\n- Resolución CADE/homologación judicial de St. Marche (sin fecha oficial verificada).\n- Resolución SIC sobre Makro Colombia (sin fecha oficial verificada).\n- Resultados 4T26 (estimado 5-feb-2027) con prueba de margen Chile y guidance.\n- Efecto de la recompra autorizada de hasta 5% (DF.cl, jul-2026) y Don Salva defendiendo participación.\n\n**Riesgos (por materialidad):**\n- Guerra promocional en Chile prolongada: incumplimiento del guidance de EBITDA.\n- Argentina: hiperinflación NIC 29, tipo de cambio y provisiones.\n- Rechazo o condicionamientos de CADE/SIC, o demora en sinergias.\n- Pasivos legados de competencia (TDLC pollo) y nuevas revisiones de la FNE.",
-  "sentimiento": "HECHO: la acción es la segunda más débil del IPSA en 2026 (La Tercera, nov-2026) y Investing.com marca 'venta fuerte' técnica; en contraste, las corredoras locales recomiendan sobreponderar (La Tercera, nov-2026). HECHO: el 11-dic cayó 1,95% a $1.682,1 (Rankia, 11/12/2026). LECTURA: pesimismo extendido con volumen seco y datos que no empeoran sugiere agotamiento parcial, aunque el consenso amplio sigue en 'hold' y falta un catalizador.",
-  "conclusion": "Score compuesto de oportunidad ~54: señal 'Esperar gatillo', confianza media. Valuación deprimida (P/B ~0,9x, percentil 8% anual) y sell-side local favorable, pero sin confirmación de piso en márgenes Chile, con CADE/SIC sin resolución verificada y guidance sin ratificar. Preferible acumular solo ante estabilización del margen en el 4T26 o aprobaciones regulatorias; invalidación bajo CLP 1.550."
- },
- "scores": {
-  "tecnica": {
-   "score": 45,
-   "just": "RSI neutral 48,4 y divergencia alcista única como señal de piso, pero bajo SMA50/SMA200 y MACD negativo. Sin confirmación de cambio de carácter; volumen bajo."
+  "opportunity": {
+    "cats": {
+      "valuacion_hist": {
+        "score": 63,
+        "just": "P/B ~0,85-0,9x y precio en percentil 1y muy bajo (5,7%) sugieren valorización históricamente baja; reforzado por upgrade de MBI a sobreponderar sumándose a BCI, Bice y Credicorp."
+      },
+      "calidad": {
+        "score": 47,
+        "just": "Negocio defensivo (consumo esencial) con marca fuerte en Chile, pero calidad de ganancias comprometida por volatilidad argentina (hiperinflación/FX), erosión de margen chileno y pasivos legados por litigios de competencia."
+      },
+      "asimetria": {
+        "score": 50,
+        "just": "El upside remanente depende de que Chile estabilice márgenes en 4T26 y de resolución favorable de Makro/St. Marche; el drawdown ya realizado (-49,7%) limita el downside, pero la alta volatilidad de corto plazo reduce el margen de seguridad inmediato."
+      },
+      "catalizadores": {
+        "score": 52,
+        "just": "CADE/SIC sin fecha verificada (fechas del 15 y 20-dic eran estimaciones); el hito firme es el 4T26 (estimado feb-2027)."
+      },
+      "contrarian": {
+        "score": 55,
+        "just": "Pesimismo uniforme en precio y técnicos frente a sell-side local en sobreponderar y datos estables; ángulo contrarian moderado."
+      }
+    },
+    "plan": {
+      "recomendacion": "Esperar gatillo",
+      "zona_compra": "CLP 1.600-1.760 (cerca del mínimo de 52 sem. ~1.611; evitar perseguir sobre SMA50 ~1.757)",
+      "invalidacion": "Cierre semanal sostenido bajo CLP 1.550 (nuevo mínimo post-rally) o confirmación de incumplimiento de guidance 2026 en el reporte 4T26",
+      "gatillos": [
+        "Resolución CADE + homologación judicial St. Marche (sin fecha oficial)",
+        "Resolución SIC sobre Makro Colombia (sin fecha oficial)",
+        "Señales de estabilización de margen EBITDA en Chile en el reporte 4T26 (estimado 5-feb-2027)",
+        "Nuevos upgrades formales de recomendación o aumento de ponderación táctica por casas aún cautas (ej. Itaú)"
+      ],
+      "horizonte": "6-18 meses",
+      "tamano": "Posición pequeña-moderada (3-5% de cartera de renta variable chilena), dado el riesgo estructural Argentina/regulatorio aún abierto",
+      "confianza": "media"
+    }
   },
-  "fundamental": {
-   "score": 48,
-   "just": "Utilidades 9M -65% con 3T positivo; margen Chile presionado por promociones. Guidance sin ratificar y pasivos legados."
+  "perfil": "Cencosud es un operador retail multiformato con presencia en Chile, Argentina, Brasil, Perú, Colombia y Estados Unidos, con un portafolio que abarca supermercados (Jumbo, Santa Isabel, Disco, Vea), formatos de descuento (Don Salva), mejoramiento del hogar (Easy), tiendas por departamento y servicios financieros (Paris), centros comerciales (Costanera Center, Unicenter) y formatos mayoristas (Spid35, Makro). Chile es el mercado ancla, con la mayor contribución a ingresos y márgenes históricamente de doble dígito en supermercados, aunque expuesto a ciclos de intensa competencia promocional. Argentina aporta crecimiento volátil, afectado por inflación, tipo de cambio y ajustes contables por hiperinflación (NIC 29/21), pero con sinergias crecientes tras la integración de Makro. La compañía ha buscado expandirse regionalmente mediante adquisiciones como St. Marche (supermercados premium en Brasil) y Makro Colombia, ambas sujetas a aprobaciones regulatorias. El negocio combina defensividad (consumo esencial) con sensibilidad a tipo de cambio, inflación regional y competencia de precios.",
+  "technical": {
+    "price": 1675.1,
+    "change_1d_pct": -1.46,
+    "change_1w_pct": 0.19,
+    "rsi": 44.6,
+    "macd": -16.0071,
+    "macd_signal": -19.6413,
+    "sma20": 1692.54,
+    "sma50": 1756.58,
+    "sma200": 2077.3265,
+    "ema12": 1700.9963,
+    "ema26": 1717.0034,
+    "pct_vs_sma20": -1.03,
+    "pct_vs_sma50": -4.64,
+    "pct_vs_sma200": -19.36,
+    "volume_today": 724242,
+    "volume_avg20": 3034772.0,
+    "volume_ratio": 0.24,
+    "volatility_30d": 53.88,
+    "sharpe": -1.17,
+    "sortino": -0.93,
+    "max_drawdown_1y": -49.69,
+    "price_percentile_1y": 5.7,
+    "vs_benchmark_30d_pct": -7.88,
+    "perf_1m_pct": -9.4,
+    "perf_ytd_pct": -42.12
   },
-  "sentimiento": {
-   "score": 58,
-   "just": "Pesimismo marcado (segunda peor del IPSA, percentil 8%) con sell-side local constructivo y datos sin deterioro adicional: lectura contraria moderadamente favorable."
-  },
-  "riesgo": {
-   "score": 52,
-   "just": "Volatilidad alta (53,8%) pero deuda y negocio defensivo; riesgos permanentes: Argentina, litigios y ejecución de dos adquisiciones."
-  },
-  "conviccion": {
-   "score": 50,
-   "just": "Asimetría positiva por valuación y consenso por sobre el precio, pero tesis depende de margen Chile y regulación; falsable con el 4T26."
-  }
- },
- "sources": [
-  "DF.cl - 'FNE archiva investigación a Cencosud, Tottus, SMU y Walmart que solicitó la Suprema: no encontró colusión' (9-nov-2026)",
-  "El Mostrador - 'Colusión del pollo: TDLC ordena a Cencosud y Walmart indemnizar a consumidores por US$65 millones' (27-nov-2026)",
-  "Cooperativa.cl - 'Colusión del pollo: Cencosud y Walmart deberán pagar casi $70 mil millones a los consumidores' (27-nov-2026)",
-  "Emol - 'Colusión del pollo fresco: TDLC ordena a Cencosud y Walmart pagar cerca de US$65 millones en indemnizaciones' (27-nov-2026)",
-  "Peru Retail / La República (Colombia) - expansión Don Salva, hard discount Chile (ago-dic-2026)",
-  "La República (Colombia) / Pulzo - estado trámite SIC sobre Makro Colombia, Resolución SIC 3898/2026 (nov-dic-2026, sin resolución final confirmada)",
-  "Mercado&Consumo / Capital Aberto / SuperVarejo - St. Marche, recuperación judicial y condición CADE (jun-oct-2026, sin aprobación final confirmada)",
-  "DF.cl / MBI - 'MBI recomienda sobreponderar Cencosud y calcula sobre 20% de potencial alcista' (nov-dic-2026)",
-  "La Tercera - 'Cencosud es la segunda acción Ipsa que más cae en el año, pero las corredoras recomiendan sobreponderar' (oct-nov-2026)",
-  "MarketScreener - Target Price Consensus and Analysts Recommendations, Cencosud S.A. (dic-2026)",
-  "Cencosud IR / Businesswire - Plan de Inversiones y Guidance 2026, Cenco Day (14-ene-2026)",
-  "Investing.com / stockanalysis.com - Precio, P/E, P/B, market cap Cencosud (dic-2026)",
-  "TradingView - Técnico Cencosud (2-dic-2026)",
-  "Rankia - Cencosud cotización (11-dic-2026)",
-  "La Tercera - 9M26 utilidades -65% (nov-2026)",
-  "DF.cl - recompra hasta 5% (jul-2026)",
-  "Emol / Portafolio - St. Marche y Makro (jun-sep-2026)"
- ],
- "opportunity": {
-  "cats": {
-   "valuacion_hist": {
-    "score": 63,
-    "just": "P/B ~0,85-0,9x y precio en percentil 1y muy bajo (7,6%) sugieren valorización históricamente baja; reforzado por upgrade de MBI a sobreponderar sumándose a BCI, Bice y Credicorp."
-   },
-   "calidad": {
-    "score": 47,
-    "just": "Negocio defensivo (consumo esencial) con marca fuerte en Chile, pero calidad de ganancias comprometida por volatilidad argentina (hiperinflación/FX), erosión de margen chileno y pasivos legados por litigios de competencia."
-   },
-   "asimetria": {
-    "score": 50,
-    "just": "El upside remanente depende de que Chile estabilice márgenes en 4T26 y de resolución favorable de Makro/St. Marche; el drawdown ya realizado (-49,7%) limita el downside, pero la alta volatilidad de corto plazo reduce el margen de seguridad inmediato."
-   },
-   "catalizadores": {
-    "score": 52,
-    "just": "CADE/SIC sin fecha verificada (fechas del 15 y 20-dic eran estimaciones); el hito firme es el 4T26 (estimado feb-2027)."
-   },
-   "contrarian": {
-    "score": 55,
-    "just": "Pesimismo uniforme en precio y técnicos frente a sell-side local en sobreponderar y datos estables; ángulo contrarian moderado."
-   }
-  },
-  "plan": {
-   "recomendacion": "Esperar gatillo",
-   "zona_compra": "CLP 1.600-1.800 (rango de consolidación reciente, evitando perseguir sobre SMA50 ~1.799)",
-   "invalidacion": "Cierre semanal sostenido bajo CLP 1.550 (nuevo mínimo post-rally) o confirmación de incumplimiento de guidance 2026 en el reporte 4T26",
-   "gatillos": [
-    "Resolución CADE + homologación judicial St. Marche (sin fecha oficial)",
-    "Resolución SIC sobre Makro Colombia (sin fecha oficial)",
-    "Señales de estabilización de margen EBITDA en Chile en el reporte 4T26 (estimado 5-feb-2027)",
-    "Nuevos upgrades formales de recomendación o aumento de ponderación táctica por casas aún cautas (ej. Itaú)"
-   ],
-   "horizonte": "6-18 meses",
-   "tamano": "Posición pequeña-moderada (3-5% de cartera de renta variable chilena), dado el riesgo estructural Argentina/regulatorio aún abierto",
-   "confianza": "media"
-  }
- },
- "perfil": "Cencosud es un operador retail multiformato con presencia en Chile, Argentina, Brasil, Perú, Colombia y Estados Unidos, con un portafolio que abarca supermercados (Jumbo, Santa Isabel, Disco, Vea), formatos de descuento (Don Salva), mejoramiento del hogar (Easy), tiendas por departamento y servicios financieros (Paris), centros comerciales (Costanera Center, Unicenter) y formatos mayoristas (Spid35, Makro). Chile es el mercado ancla, con la mayor contribución a ingresos y márgenes históricamente de doble dígito en supermercados, aunque expuesto a ciclos de intensa competencia promocional. Argentina aporta crecimiento volátil, afectado por inflación, tipo de cambio y ajustes contables por hiperinflación (NIC 29/21), pero con sinergias crecientes tras la integración de Makro. La compañía ha buscado expandirse regionalmente mediante adquisiciones como St. Marche (supermercados premium en Brasil) y Makro Colombia, ambas sujetas a aprobaciones regulatorias. El negocio combina defensividad (consumo esencial) con sensibilidad a tipo de cambio, inflación regional y competencia de precios.",
- "technical": {
-  "price": 1715.5,
-  "change_1d_pct": -1.41,
-  "change_1w_pct": -0.55,
-  "rsi": 48.4,
-  "macd": -14.6341,
-  "macd_signal": -25.4568,
-  "sma20": 1712.425,
-  "sma50": 1773.74,
-  "sma200": 2101.554,
-  "ema12": 1712.4015,
-  "ema26": 1727.0356,
-  "pct_vs_sma20": 0.18,
-  "pct_vs_sma50": -3.28,
-  "pct_vs_sma200": -18.37,
-  "volume_today": 1499631,
-  "volume_avg20": 3132141.0,
-  "volume_ratio": 0.48,
-  "volatility_30d": 53.79,
-  "sharpe": -1.06,
-  "sortino": -0.81,
-  "max_drawdown_1y": -49.69,
-  "price_percentile_1y": 8.1,
-  "vs_benchmark_30d_pct": 4.39,
-  "perf_1m_pct": -0.78,
-  "perf_ytd_pct": -40.72
- },
- "risk": {
-  "volatility_30d": 53.79,
-  "sharpe": -1.06,
-  "sortino": -0.81,
-  "max_drawdown_1y": -49.69,
-  "n_days": 379,
-  "window": 30
- },
- "benchmark": {
-  "ticker": "CBOE:ECH",
-  "label": "ECH (proxy Chile/IPSA)",
-  "relative_performance_30d": 4.39,
-  "relative_performance_ytd": -24.9,
-  "price_percentile_1y": 8.1,
-  "partial": false
- },
- "sourcesMeta": {
-  "price": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
-  },
-  "rsi_macd": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
-  },
-  "smas_volume": {
-   "origin": "TradingView scanner",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
+  "risk": {
+    "volatility_30d": 53.88,
+    "sharpe": -1.17,
+    "sortino": -0.93,
+    "max_drawdown_1y": -49.69,
+    "n_days": 381,
+    "window": 30
   },
   "benchmark": {
-   "origin": "TradingView scanner",
-   "symbol": "CBOE:ECH",
-   "fetched_at": "2026-12-10T20:38:57-03:00"
+    "ticker": "CBOE:ECH",
+    "label": "ECH (proxy Chile/IPSA)",
+    "relative_performance_30d": -7.88,
+    "relative_performance_ytd": -28.17,
+    "price_percentile_1y": 5.7,
+    "partial": false
   },
-  "risk_metrics": {
-   "origin": "data/history/CENCOSUD.json",
-   "n_days": 379
-  }
- },
- "metricChanges": [
-  {
-   "ticker": "CENCOSUD",
-   "date": "2026-11-30",
-   "metric": "rsi",
-   "from": 33.68,
-   "to": 49.71
+  "sourcesMeta": {
+    "price": {
+      "origin": "TradingView scanner",
+      "fetched_at": "2026-12-16T14:04:58-03:00"
+    },
+    "rsi_macd": {
+      "origin": "TradingView scanner",
+      "fetched_at": "2026-12-16T14:04:58-03:00"
+    },
+    "smas_volume": {
+      "origin": "TradingView scanner",
+      "fetched_at": "2026-12-16T14:04:58-03:00"
+    },
+    "benchmark": {
+      "origin": "TradingView scanner",
+      "symbol": "CBOE:ECH",
+      "fetched_at": "2026-12-16T14:04:58-03:00"
+    },
+    "risk_metrics": {
+      "origin": "data/history/CENCOSUD.json",
+      "n_days": 381
+    }
   },
-  {
-   "ticker": "CENCOSUD",
-   "date": "2026-11-25",
-   "metric": "precio_pct",
-   "from": 1848.9,
-   "to": 1610
-  },
-  {
-   "ticker": "CENCOSUD",
-   "date": "2026-11-25",
-   "metric": "rsi",
-   "from": 55.75,
-   "to": 33.68
-  },
-  {
-   "ticker": "CENCOSUD",
-   "date": "2026-10-09",
-   "metric": "score",
-   "from": 58,
-   "to": 46
-  },
-  {
-   "ticker": "CENCOSUD",
-   "date": "2026-10-07",
-   "metric": "score",
-   "from": 44,
-   "to": 58
-  }
- ],
- "trend": {
-  "piso": 1,
-  "techo": 0,
-  "max": 7,
-  "senales_piso": [
-   "divergencia RSI alcista"
+  "metricChanges": [
+    {
+      "ticker": "CENCOSUD",
+      "date": "2026-11-30",
+      "metric": "rsi",
+      "from": 33.68,
+      "to": 49.71
+    },
+    {
+      "ticker": "CENCOSUD",
+      "date": "2026-11-25",
+      "metric": "precio_pct",
+      "from": 1848.9,
+      "to": 1610
+    },
+    {
+      "ticker": "CENCOSUD",
+      "date": "2026-11-25",
+      "metric": "rsi",
+      "from": 55.75,
+      "to": 33.68
+    },
+    {
+      "ticker": "CENCOSUD",
+      "date": "2026-10-09",
+      "metric": "score",
+      "from": 58,
+      "to": 46
+    },
+    {
+      "ticker": "CENCOSUD",
+      "date": "2026-10-07",
+      "metric": "score",
+      "from": 44,
+      "to": 58
+    }
   ],
-  "senales_techo": []
- },
- "change": {
-  "day": -1.41,
-  "week": -0.55
- },
- "reportDate": "15 de diciembre de 2026"
+  "trend": {
+    "piso": 2,
+    "techo": 0,
+    "max": 7,
+    "senales_piso": [
+      "divergencia RSI alcista",
+      "secado del volumen vendedor"
+    ],
+    "senales_techo": []
+  },
+  "change": {
+    "day": -1.46,
+    "week": 0.19
+  },
+  "reportDate": "15 de diciembre de 2026"
 }
