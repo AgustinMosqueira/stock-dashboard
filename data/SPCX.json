@@ -1,256 +1,260 @@
 {
-  "ticker": "SPCX",
-  "company": "Space Exploration Technologies Corp. (SpaceX) — SPCX",
-  "statsList": [
-    [
-      "Precio",
-      "$145.47 (16-dic-2026)"
-    ],
-    [
-      "Rango desde IPO",
-      "$104.83 (03-ago-2026) – $225.64 (16-jun-2026); cierre 14-dic: $146.95, ~35% bajo el máximo (HeyGoTrade, 14/12/2026)"
-    ],
-    [
-      "Listado",
-      "Nasdaq: SPCX, IPO 12-jun-2026 a US$135 (incluye xAI, fusión cerrada 02-feb-2026)"
-    ],
-    [
-      "Market cap",
-      "~US$1.9 billones (trillion); ~13.58 mil M acciones en circulación (HeyGoTrade/24-7 Wall St, 14/12/2026)"
-    ],
-    [
-      "P/E (TTM)",
-      "N/A (fuentes discrepan sobre resultado neto GAAP del Q3: pérdida US$541M según Fox5 vs ganancia US$4.0-4.4B según otros); P/S ~33x sobre ingresos anualizados Q3 (US$14.6B x4) (Fox5/Broadband Breakfast, oct-2026)"
-    ],
-    [
-      "Target consenso",
-      "Mediana ~US$245, rango $70-$800 (StockAnalysis, 11/12/2026); Goldman $245, MS $300, Deutsche $250, UBS $230, Jefferies $210 (10/12), Wells Fargo $240 (desde $274), BNP Paribas Sell $100 (inicio 09/12/2026)"
-    ],
-    [
-      "Próx. earnings",
-      "Q4/FY2026 sin fecha oficial; estimaciones 02-feb a 25-feb-2027 (CME Elite/days.to/Investing.com, 03/12/2026). Q3 reportado 20-oct-2026"
-    ],
-    [
-      "Técnico (auto)",
-      "RSI 55.6 · MACD +1.32 / señal -0.60 (TradingView, 16-dic-2026)"
-    ]
+ "ticker": "SPCX",
+ "company": "Space Exploration Technologies Corp. (SpaceX) — SPCX",
+ "statsList": [
+  [
+   "Precio",
+   "$152.41 (17-dic-2026)"
   ],
-  "events": [
-    {
-      "date": "2026-12-17",
-      "label": "Starship Flight 16 (NET, ventana 16-22 dic, Starbase)",
-      "kind": "corporate",
-      "info": "Fecha exacta no confirmada: ventanas FAA 16-22 dic; static fire completo del Booster 23 el 12-dic (Tikr, 14/12/2026; Fox Weather, 09/12/2026). No hallé resultado de lanzamiento al 16-dic. Puede deslizarse."
-    },
-    {
-      "date": "2027-01-27",
-      "label": "Reunión del FOMC (decisión de tasas)",
-      "kind": "macro",
-      "time": "16:00",
-      "info": "Reunión 26-27 ene-2027; la de dic-2026 (8-9 dic) ya ocurrió. Hora Chile (UTC-3 vigente) para decisión ~14:00 ET (Federal Reserve calendar, 09/12/2026)."
-    },
-    {
-      "date": "2027-06-12",
-      "label": "Fin del lockup de Elon Musk (~6.4 mil M acciones)",
-      "kind": "corporate",
-      "info": "Las acciones de Musk siguen bloqueadas hasta el aniversario del IPO. Además, 351.9M acciones adicionales se liberan tras el reporte Q4 (fecha no anunciada) (HeyGoTrade/24-7 Wall St, 14/12/2026)."
-    }
+  [
+   "Rango desde IPO",
+   "$104.83 (03-ago-2026) – $225.64 (16-jun-2026); cierre 14-dic: $146.95, ~35% bajo el máximo (HeyGoTrade, 14/12/2026)"
   ],
-  "sections": {
-    "resumen": "HECHO: las conversaciones de fusión SpaceX-Tesla terminaron el 07-dic; SpaceX seguirá su estrategia independiente (Axios, 07/12/2026). HECHO: el lockup de 797.6M acciones venció el 08-dic y SPCX cerró 5 sesiones al alza hasta $146.95 el 14-dic (HeyGoTrade, 14/12/2026). HECHO: Q3 ingresos $14.6B (+161% a/a) vs consenso ~$13.0B; capex Q4 guiado $35-40B (Broadband Breakfast/LSEG, 20-21/10/2026). Starship Flight 16 se espera NET 16-dic, sin confirmar. LECTURA: se eliminó el riesgo de dilución por fusión y el lockup se absorbió sin quiebre; queda el overhang de otras 351.9M acciones tras Q4.",
-    "fundamental": "- HECHO: Q3-2026 ingresos $14.6B (+161% a/a) vs consenso $12.7-13.0B; Starlink $5.2B con 13.6M suscriptores y ARPU $69 (LSEG/Broadband Breakfast, 20-21/10/2026).\n- HECHO: guía Q1-2027 de ingresos $33-37B y meta de $100B anualizados a fin de 2026; capex Q4 $35-40B vs $19.6B en Q3 (Advanced Television/Khaleej Times, 21/10/2026).\n- HECHO: resultado neto Q3 discrepante entre fuentes (pérdida $541M según Fox5 vs ganancia $4.0-4.4B según Broadband Breakfast/Advanced Television); no verificado cuál es GAAP.\n- HECHO: NYT demandó a SpaceX Super Intelligence el 07-dic por entrenar Grok con sus artículos (HeyGoTrade, 14/12/2026); Arizona aprobó campus de IA de $50B (Yahoo Finance, 14/12/2026).\n- LECTURA: crecimiento excepcional pero con concentración de clientes en IA y capex que consume la caja generada.",
-    "valuacion": "- HECHO: P/E N/A por discrepancia sobre resultado GAAP; se usa P/S ~33x sobre ingresos anualizados Q3 ($58B) a market cap ~US$1.9 billones (trillion) (fuentes arriba, oct-dic/2026).\n- LECTURA: sobre la guía Q1-2027 ($33-37B, ~$140B anualizado) el P/S baja a ~14x, pero exige cumplir una guía que más que duplica el trimestre previo.\n- HECHO: consenso ~$252 (42 analistas) implica ~+81% sobre $139 y ~+72% sobre $146.95; rango extremo: BNP Sell $100 vs MS $300 (Yahoo Finance/Benzinga, 14/12/2026).\n- HECHO: Wells Fargo recortó target a $240 desde $274 manteniendo Overweight (Yahoo Finance, 14/12/2026).\n- LECTURA: la valuación descuenta ejecución casi perfecta; el precio sigue cerca del IPO ($135), sin prima de múltiplo comprimida.",
-    "tecnico": "- HECHO: precio $145.47 (-2.5% en el día), RSI 55.6, MACD +1.32 sobre señal -0.60 (TradingView, 16-dic-2026).\n- HECHO: sobre SMA20 ($137.15, +6.1%) y SMA50 ($142.43, +2.1%); percentil 1 año 33.6; sin SMA200 (116 días de historia) (TradingView, 16-dic-2026).\n- HECHO: volatilidad 30d 56%, Sharpe -1.31, drawdown máx -46%; cierre 14-dic $146.95 (+1.5%) en 5 alzas consecutivas, volumen 109.7M vs 102.8M promedio (HeyGoTrade, 14/12/2026).\n- LECTURA: piso en $127-135 con reconquista del precio de IPO y histograma MACD girando al alza (señal de piso 1/7); aún sin cierre sobre SMA50 que confirme el cambio.\n- LECTURA: el rebote no está sobreextendido (RSI neutral), pero el nivel de $144-149 es resistencia inmediata.",
-    "catalizadores": "**Catalizadores:**\n- Starship Flight 16 (NET ventana 16-22 dic; static fire del booster 12-dic, Tikr 14/12/2026): primer vuelo tras el catch de la nave en Flight 15; 5.º vuelo V3 (Fox Weather, 09/12/2026); resultado aún no verificado.\n- Resultados Q4/FY2026 (feb-2027 estimado): prueba de la guía Q1-2027 de $33-37B y de la meta de $100B anualizados (Advanced Television, 21/10/2026).\n- Soporte de analistas: consenso ~$252, Goldman ve oportunidades de billones de dólares, Ackman elogia el perfil diferenciado (Benzinga/Stocktwits, 14/12/2026).\n- Autonomía estratégica tras terminar la fusión con Tesla: sin dilución por canje (Axios, 07/12/2026).\n\n**Riesgos (por materialidad):**\n- Capex $35-40B en un trimestre y concentración de ingresos de IA en pocos clientes (Broadband Breakfast, oct-2026).\n- Overhang: 351.9M acciones se liberan tras Q4 y 6.4 mil M de Musk en jun-2027 (24-7 Wall St, 14/12/2026).\n- Fallo de Flight 16 o retraso FAA; en Flight 15 se perdió el booster (CNBC, 14/11/2026).\n- Litigios y regulación de IA (demanda NYT, 07/12/2026) y posibilidad de que la ruptura con Tesla sea parte de una negociación (Axios, 07/12/2026).",
-    "sentimiento": "HECHO: consenso 'Buy' con target ~$252 (42 analistas), pero con disidencia clara: BNP Paribas Exane Sell $100 y Wells Fargo recorta a $240 (StockAnalysis 11/12/2026; Yahoo Finance/Benzinga 14/12/2026; Jefferies Buy $210, 10/12). HECHO: short interest ~3% del float antes del lockup de diciembre, desde máximos de ~34% en agosto (Motley Fool, 17/11/2026; Webull, ago-2026); no hallé dato posterior al lockup. HECHO: Ackman y Goldman con tono positivo (Benzinga/Stocktwits, 14/12/2026). LECTURA: el posicionamiento ya no es pesimista ni extremo; el sentimiento es mayormente optimista, lo que resta valor contrario.",
-    "conclusion": "Score compuesto de oportunidad ~53 (Esperar gatillo), confianza media. HECHO: fusión con Tesla descartada (07-dic), lockup de diciembre absorbido y Q3 con ingresos +161% a/a. LECTURA: se eliminó la incertidumbre binaria dominante, pero la valuación sigue exigente (P/S ~33x anualizado), el capex es extremo y quedan overhangs (351.9M acciones tras Q4). Esperar Flight 16 y el Q4 antes de acumular; zona de compra US$115-130. Falsable: cierre semanal bajo $100 o guía Q1 incumplida."
-  },
-  "scores": {
-    "tecnica": {
-      "score": 54,
-      "just": "RSI neutral 51.7, precio sobre SMA20 y bajo SMA50, histograma MACD girando al alza y reconquista del precio de IPO tras piso en $127. Señal de estabilización, sin confirmación de cambio de tendencia ni sobreextensión."
-    },
-    "fundamental": {
-      "score": 68,
-      "just": "Ingresos Q3 $14.6B (+161% a/a), Starlink 13.6M suscriptores y guía Q1-2027 de $33-37B. Penalizan capex de $35-40B por trimestre, concentración de clientes en IA y resultado neto GAAP no aclarado."
-    },
-    "sentimiento": {
-      "score": 50,
-      "just": "Consenso positivo (~$252) pero sin pesimismo extremo; short interest ~3% y 5 alzas seguidas limitan el valor contrario. Hay disidencia (BNP Sell $100, recorte de Wells Fargo)."
-    },
-    "riesgo": {
-      "score": 40,
-      "just": "Desaparece el riesgo de dilución por fusión, pero persisten capex extremo, dependencia de pocos clientes de IA, overhang de lockups (351.9M tras Q4, Musk jun-2027), litigios y ejecución de Starship. Volatilidad 56% y drawdown -46% ya ocurrido no se castigan."
-    },
-    "conviccion": {
-      "score": 55,
-      "just": "Asimetría moderada: consenso ~$252 (+81%) frente a Sell $100 (-28% desde $139) y caso bajista creíble si la guía Q1 falla. Tesis falsable con el Q4 y Flight 16; precio cerca del IPO."
-    }
-  },
-  "sources": [
-    "HeyGoTrade - SpaceX (SPCX) cierra 5 sesiones al alza, 14-dic (15/12/2026)",
-    "Axios - Tesla, SpaceX won't merge after failing to agree to terms (07/12/2026)",
-    "Fox Weather - Starship Flight 16 countdown (dic-2026)",
-    "NewSpaceEconomy - Starship Flight 16 listed NET Dec 16 (09/12/2026)",
-    "Yahoo Finance - Wells Fargo recorta target a $240; Goldman Sachs (dic-2026)",
-    "Benzinga - Ackman sobre SpaceX (dic-2026)",
-    "24/7 Wall St - SpaceX rally into lockup expiration (09/12/2026)",
-    "Broadband Breakfast / Advanced Television / Khaleej Times (LSEG) - resultados Q3 2026 (20-21/10/2026)",
-    "Fox5 DC - SpaceX reporta pérdida de $541M en Q3 (oct-2026)",
-    "CME Elite Group - SpaceX Earnings Date (03/12/2026)",
-    "Federal Reserve - calendario FOMC 2027 (09/12/2026)",
-    "Motley Fool - short interest ~3% del float antes del lockup (17/11/2026)",
-    "CNBC - Flight 15 catch de la nave (14/11/2026)"
+  [
+   "Listado",
+   "Nasdaq: SPCX, IPO 12-jun-2026 a US$135 (incluye xAI, fusión cerrada 02-feb-2026)"
   ],
-  "opportunity": {
-    "cats": {
-      "valuacion_hist": {
-        "score": 38,
-        "just": "P/S ~33x anualizado Q3 (~14x sobre guía Q1-2027, aún no cumplida); P/E N/A. Sin historial largo (IPO jun-2026); el precio ronda el de IPO, no en zona de descuento."
-      },
-      "calidad": {
-        "score": 64,
-        "just": "Ingresos +161% a/a, Starlink 13.6M suscriptores y moat en reutilización de cohetes; capex $35-40B por trimestre y concentración de clientes de IA limitan la calidad."
-      },
-      "asimetria": {
-        "score": 58,
-        "just": "Consenso ~$252 (+72% desde $146.95) vs Sell $100 (-32%); lockups futuros y ejecución de guía pesan en el lado bajista."
-      },
-      "catalizadores": {
-        "score": 60,
-        "just": "Flight 16 (NET 16-dic) y Q4 con prueba de guía Q1 de $33-37B; la fusión con Tesla ya no es catalizador; overhang de 351.9M acciones tras Q4."
-      },
-      "contrarian": {
-        "score": 45,
-        "just": "Short interest bajo (~3%) y analistas mayormente alcistas; la ruptura con Tesla y el rebote desde $127 quitaron pesimismo. Disidencia puntual (BNP Sell)."
-      }
-    },
-    "plan": {
-      "recomendacion": "Esperar gatillo",
-      "zona_compra": "US$115-130 (entre mínimo de agosto $104.83 y precio de IPO $135)",
-      "invalidacion": "Cierre semanal bajo $100 (nuevo mínimo histórico), incumplimiento de guía Q1-2027 de $33-37B, o fallo mayor en Starship que retrase el cronograma más de 2 trimestres",
-      "gatillos": [
-        "Flight 16 exitoso (NET 16-dic-2026, sin confirmar) con recuperación de ambas etapas",
-        "Resultados Q4/FY2026 (feb-2027 estimado) que confirmen la guía Q1 de $33-37B y aclaren el resultado GAAP",
-        "Cierre semanal sobre SMA50 (~$144) con volumen, o retroceso a US$115-130 para entrada escalonada",
-        "Absorción ordenada de la liberación de 351.9M acciones tras Q4"
-      ],
-      "horizonte": "6-18 meses",
-      "tamano": "Posición inicial pequeña (1-3% de cartera) por volatilidad ~56% y overhangs; ampliar tras Q4 y absorción del siguiente unlock",
-      "confianza": "media"
-    }
+  [
+   "Market cap",
+   "~US$1.9 billones (trillion); ~13.58 mil M acciones en circulación (HeyGoTrade/24-7 Wall St, 14/12/2026)"
+  ],
+  [
+   "P/E (TTM)",
+   "N/A (fuentes discrepan sobre resultado neto GAAP del Q3: pérdida US$541M según Fox5 vs ganancia US$4.0-4.4B según otros); P/S ~33x sobre ingresos anualizados Q3 (US$14.6B x4) (Fox5/Broadband Breakfast, oct-2026)"
+  ],
+  [
+   "Target consenso",
+   "Mediana ~US$245, rango $70-$800 (StockAnalysis, 11/12/2026); Goldman $245, MS $300, Deutsche $250, UBS $230, Jefferies $210 (10/12), Wells Fargo $240 (desde $274), BNP Paribas Sell $100 (inicio 09/12/2026)"
+  ],
+  [
+   "Próx. earnings",
+   "Q4/FY2026 sin fecha oficial; estimaciones 02-feb a 25-feb-2027 (CME Elite/days.to/Investing.com, 03/12/2026). Q3 reportado 20-oct-2026"
+  ],
+  [
+   "Técnico (auto)",
+   "RSI 61.5 · MACD +2.24 / señal -0.01 (TradingView, 17-dic-2026)"
+  ]
+ ],
+ "events": [
+  {
+   "date": "2026-12-20",
+   "label": "Starship Flight 16 (objetivo; respaldo 21-22 dic)",
+   "kind": "corporate",
+   "time": "17:00",
+   "info": "Ventana de 75 min desde las 15:00 CT (17:00 Chile, verificar desfase); sujeto a aprobación FAA. SpaceX busca recuperar nave y booster, lo que sería la primera recuperación total de un sistema orbital (Advanced Television, 14/12/2026). Un éxito apoya la tesis Starship; un fallo o retraso presiona la acción. Puede deslizarse."
   },
-  "perfil": "SpaceX diseña y opera vehículos de lanzamiento (Falcon 9 y Starship), cápsulas Dragon, la constelación de banda ancha Starlink y la línea gubernamental Starshield; desde feb-2026 consolida además el negocio de IA xAI/Grok (unidad SpaceXAI) tras una fusión 100% en acciones que valoró xAI en ~US$250 mil millones. El dinero no viene del cohete sino del ancho de banda y, cada vez más, del cómputo: Starlink sigue siendo motor central de ingresos (más de 13 millones de suscriptores), mientras que el negocio de IA (Super Intelligence) ya supera a Starlink en ingresos trimestrales con crecimiento acelerado. Starship es la apuesta estructural de largo plazo: reducir el costo marginal de lanzamiento y habilitar despliegue masivo de satélites y cómputo orbital de próxima generación. Dependencias críticas: ejecución técnica de Starship, aprobaciones regulatorias (FCC/FAA para espectro, lanzamientos y data centers), y la capacidad de monetizar el cómputo de IA a escala. El negocio combina alta ciclicidad tecnológica con moat defendible en reutilización de cohetes y escala de constelación.",
-  "technical": {
-    "price": 145.468,
-    "change_1d_pct": -2.53,
-    "change_1w_pct": 0.49,
-    "rsi": 55.6,
-    "macd": 1.3248,
-    "macd_signal": -0.5961,
-    "sma20": 137.1452,
-    "sma50": 142.4309,
-    "sma200": null,
-    "ema12": 141.0946,
-    "ema26": 139.7698,
-    "pct_vs_sma20": 6.07,
-    "pct_vs_sma50": 2.13,
-    "pct_vs_sma200": null,
-    "volume_today": 51415184,
-    "volume_avg20": 91381093.0,
-    "volume_ratio": 0.56,
-    "volatility_30d": 53.37,
-    "sharpe": -0.3,
-    "sortino": -0.26,
-    "max_drawdown_1y": -46.35,
-    "price_percentile_1y": 33.6,
-    "vs_benchmark_30d_pct": 13.0,
-    "perf_1m_pct": 5.23,
-    "perf_ytd_pct": -2.84
+  {
+   "date": "2027-01-27",
+   "label": "Reunión del FOMC (decisión de tasas)",
+   "kind": "macro",
+   "time": "16:00",
+   "info": "Reunión 26-27 ene-2027; hora Chile para decisión ~14:00 ET (Federal Reserve calendar, 09/12/2026). Relevante para una acción de alta valuación y beta elevada."
   },
-  "risk": {
-    "volatility_30d": 53.37,
-    "sharpe": -0.3,
-    "sortino": -0.26,
-    "max_drawdown_1y": -46.35,
-    "n_days": 116,
-    "window": 30
+  {
+   "date": "2027-02-15",
+   "label": "Resultados Q4/FY2026 (fecha aproximada, sin confirmar)",
+   "kind": "earnings",
+   "info": "Estimaciones 02-25 feb-2027 (CME Elite/days.to, 03/12/2026). Se prueba la guía Q1-2027 de ingresos $33-37B y capex; tras el reporte se liberan otras 351,9M acciones (24-7 Wall St, 14/12/2026)."
+  },
+  {
+   "date": "2027-06-12",
+   "label": "Fin del lockup de Elon Musk (~6.4 mil M acciones)",
+   "kind": "corporate",
+   "info": "Las acciones de Musk siguen bloqueadas hasta el aniversario del IPO (HeyGoTrade/24-7 Wall St, 14/12/2026). Overhang potencial de oferta."
+  }
+ ],
+ "sections": {
+  "resumen": "HECHO: SPCX cerró en $152,41 el 17-dic (+3,5% día, +5,3% semana), ~13% sobre el precio de IPO ($135) y ~32% bajo el máximo de $225,64 (TradingView, 17-dic-2026). HECHO: terminaron las conversaciones de fusión con Tesla (Axios, 07/12/2026) y el lockup de 797,6M acciones del 08-dic se absorbió sin quiebre (24-7 Wall St, 09/12/2026). HECHO: Starship Flight 16 apunta ahora al domingo 20-dic (ventana 15:00 CT, respaldo 21-22 dic) con intento de recuperar nave y booster (Advanced Television, 14/12/2026; SpacePolicyOnline, dic-2026). LECTURA: sin riesgo de dilución por fusión, el foco pasa a Flight 16 y al Q4 (feb-2027); persiste el overhang de 351,9M acciones tras Q4.",
+  "fundamental": "- HECHO: Q3-2026 ingresos $14.6B (+161% a/a) vs consenso $12.7-13.0B; Starlink $5.2B con 13.6M suscriptores y ARPU $69 (LSEG/Broadband Breakfast, 20-21/10/2026).\n- HECHO: guía Q1-2027 de ingresos $33-37B y meta de $100B anualizados a fin de 2026; capex Q4 $35-40B vs $19.6B en Q3 (Advanced Television/Khaleej Times, 21/10/2026).\n- HECHO: resultado neto Q3 discrepante entre fuentes (pérdida $541M según Fox5 vs ganancia $4.0-4.4B según Broadband Breakfast/Advanced Television); no verificado cuál es GAAP.\n- HECHO: NYT demandó a SpaceX Super Intelligence el 07-dic por entrenar Grok con sus artículos (HeyGoTrade, 14/12/2026); Arizona aprobó campus de IA de $50B (Yahoo Finance, 14/12/2026).\n- LECTURA: crecimiento excepcional pero con concentración de clientes en IA y capex que consume la caja generada.",
+  "valuacion": "- HECHO: P/E N/A por discrepancia sobre resultado GAAP; se usa P/S ~33x sobre ingresos anualizados Q3 ($58B) a market cap ~US$1.9 billones (trillion) (fuentes arriba, oct-dic/2026).\n- LECTURA: sobre la guía Q1-2027 ($33-37B, ~$140B anualizado) el P/S baja a ~14x, pero exige cumplir una guía que más que duplica el trimestre previo.\n- HECHO: consenso ~$252 (42 analistas) implica ~+81% sobre $139 y ~+72% sobre $146.95; rango extremo: BNP Sell $100 vs MS $300 (Yahoo Finance/Benzinga, 14/12/2026).\n- HECHO: Wells Fargo recortó target a $240 desde $274 manteniendo Overweight (Yahoo Finance, 14/12/2026).\n- LECTURA: la valuación descuenta ejecución casi perfecta; el precio sigue cerca del IPO ($135), sin prima de múltiplo comprimida.",
+  "tecnico": "- HECHO: precio $152.41 (+3,5% día), RSI 61.5, MACD +2.24 sobre señal -0.01 (TradingView, 17-dic-2026).\n- HECHO: sobre SMA20 ($137.15, +6.1%) y SMA50 ($142.43, +2.1%); percentil 1 año 33.6; sin SMA200 (116 días de historia) (TradingView, 16-dic-2026).\n- HECHO: volatilidad 30d 56%, Sharpe -1.31, drawdown máx -46%; cierre 14-dic $146.95 (+1.5%) en 5 alzas consecutivas, volumen 109.7M vs 102.8M promedio (HeyGoTrade, 14/12/2026).\n- LECTURA: piso en $127-135 con reconquista del precio de IPO y histograma MACD girando al alza (señal de piso 1/7); aún sin cierre sobre SMA50 que confirme el cambio.\n- LECTURA: el rebote no está sobreextendido (RSI neutral), pero el nivel de $144-149 es resistencia inmediata.",
+  "catalizadores": "**Catalizadores:**\n- Starship Flight 16 (objetivo dom. 20-dic, 15:00 CT; respaldo 21-22 dic, sujeto a FAA): intento de recuperar nave y booster en el sitio de lanzamiento (Advanced Television, 14/12/2026); resultado aún no ocurrido.\n- Resultados Q4/FY2026 (feb-2027 estimado): prueba de la guía Q1-2027 de $33-37B y de la meta de $100B anualizados (Advanced Television, 21/10/2026).\n- Soporte de analistas: consenso ~$252, Goldman ve oportunidades de billones de dólares, Ackman elogia el perfil diferenciado (Benzinga/Stocktwits, 14/12/2026).\n- Autonomía estratégica tras terminar la fusión con Tesla: sin dilución por canje (Axios, 07/12/2026).\n\n**Riesgos (por materialidad):**\n- Capex $35-40B en un trimestre y concentración de ingresos de IA en pocos clientes (Broadband Breakfast, oct-2026).\n- Overhang: 351.9M acciones se liberan tras Q4 y 6.4 mil M de Musk en jun-2027 (24-7 Wall St, 14/12/2026).\n- Fallo de Flight 16 o retraso FAA; en Flight 15 se perdió el booster (CNBC, 14/11/2026).\n- Litigios y regulación de IA (demanda NYT, 07/12/2026) y posibilidad de que la ruptura con Tesla sea parte de una negociación (Axios, 07/12/2026).",
+  "sentimiento": "HECHO: consenso 'Buy' con target ~$252 (42 analistas), pero con disidencia clara: BNP Paribas Exane Sell $100 y Wells Fargo recorta a $240 (StockAnalysis 11/12/2026; Yahoo Finance/Benzinga 14/12/2026; Jefferies Buy $210, 10/12). HECHO: short interest ~3% del float antes del lockup de diciembre, desde máximos de ~34% en agosto (Motley Fool, 17/11/2026; Webull, ago-2026); no hallé dato posterior al lockup. HECHO: Ackman y Goldman con tono positivo (Benzinga/Stocktwits, 14/12/2026). LECTURA: el posicionamiento ya no es pesimista ni extremo; el sentimiento es mayormente optimista, lo que resta valor contrario.",
+  "conclusion": "Score compuesto de oportunidad ~53 (Esperar gatillo), confianza media. HECHO: fusión con Tesla descartada (07-dic), lockup de diciembre absorbido y Q3 con ingresos +161% a/a. LECTURA: se eliminó la incertidumbre binaria dominante, pero la valuación sigue exigente (P/S ~33x anualizado), el capex es extremo y quedan overhangs (351.9M acciones tras Q4). Esperar Flight 16 (20-dic) y el Q4 antes de acumular; zona de compra US$115-130. Falsable: cierre semanal bajo $100 o guía Q1 incumplida."
+ },
+ "scores": {
+  "tecnica": {
+   "score": 54,
+   "just": "RSI neutral 51.7, precio sobre SMA20 y bajo SMA50, histograma MACD girando al alza y reconquista del precio de IPO tras piso en $127. Señal de estabilización, sin confirmación de cambio de tendencia ni sobreextensión."
+  },
+  "fundamental": {
+   "score": 68,
+   "just": "Ingresos Q3 $14.6B (+161% a/a), Starlink 13.6M suscriptores y guía Q1-2027 de $33-37B. Penalizan capex de $35-40B por trimestre, concentración de clientes en IA y resultado neto GAAP no aclarado."
+  },
+  "sentimiento": {
+   "score": 50,
+   "just": "Consenso positivo (~$252) pero sin pesimismo extremo; short interest ~3% y 5 alzas seguidas limitan el valor contrario. Hay disidencia (BNP Sell $100, recorte de Wells Fargo)."
+  },
+  "riesgo": {
+   "score": 40,
+   "just": "Desaparece el riesgo de dilución por fusión, pero persisten capex extremo, dependencia de pocos clientes de IA, overhang de lockups (351.9M tras Q4, Musk jun-2027), litigios y ejecución de Starship. Volatilidad 56% y drawdown -46% ya ocurrido no se castigan."
+  },
+  "conviccion": {
+   "score": 55,
+   "just": "Asimetría moderada: consenso ~$252 (+81%) frente a Sell $100 (-28% desde $139) y caso bajista creíble si la guía Q1 falla. Tesis falsable con el Q4 y Flight 16; precio cerca del IPO."
+  }
+ },
+ "sources": [
+  "HeyGoTrade - SpaceX (SPCX) cierra 5 sesiones al alza, 14-dic (15/12/2026)",
+  "Axios - Tesla, SpaceX won't merge after failing to agree to terms (07/12/2026)",
+  "Fox Weather - Starship Flight 16 countdown (dic-2026)",
+  "NewSpaceEconomy - Starship Flight 16 listed NET Dec 16 (09/12/2026)",
+  "Yahoo Finance - Wells Fargo recorta target a $240; Goldman Sachs (dic-2026)",
+  "Benzinga - Ackman sobre SpaceX (dic-2026)",
+  "24/7 Wall St - SpaceX rally into lockup expiration (09/12/2026)",
+  "Broadband Breakfast / Advanced Television / Khaleej Times (LSEG) - resultados Q3 2026 (20-21/10/2026)",
+  "Fox5 DC - SpaceX reporta pérdida de $541M en Q3 (oct-2026)",
+  "CME Elite Group - SpaceX Earnings Date (03/12/2026)",
+  "Federal Reserve - calendario FOMC 2027 (09/12/2026)",
+  "Motley Fool - short interest ~3% del float antes del lockup (17/11/2026)",
+  "CNBC - Flight 15 catch de la nave (14/11/2026)",
+  "Advanced Television (14/12/2026) - Next Starship launch on Dec 20?; SpacePolicyOnline - IFT-16 Dec 20"
+ ],
+ "opportunity": {
+  "cats": {
+   "valuacion_hist": {
+    "score": 38,
+    "just": "P/S ~33x anualizado Q3 (~14x sobre guía Q1-2027, aún no cumplida); P/E N/A. Sin historial largo (IPO jun-2026); el precio ronda el de IPO, no en zona de descuento."
+   },
+   "calidad": {
+    "score": 64,
+    "just": "Ingresos +161% a/a, Starlink 13.6M suscriptores y moat en reutilización de cohetes; capex $35-40B por trimestre y concentración de clientes de IA limitan la calidad."
+   },
+   "asimetria": {
+    "score": 58,
+    "just": "Consenso ~$252 (+72% desde $146.95) vs Sell $100 (-32%); lockups futuros y ejecución de guía pesan en el lado bajista."
+   },
+   "catalizadores": {
+    "score": 60,
+    "just": "Flight 16 (objetivo 20-dic, doble recuperación) y Q4 con prueba de guía Q1 de $33-37B; la fusión con Tesla ya no es catalizador; overhang de 351.9M acciones tras Q4."
+   },
+   "contrarian": {
+    "score": 45,
+    "just": "Short interest bajo (~3%) y analistas mayormente alcistas; la ruptura con Tesla y el rebote desde $127 quitaron pesimismo. Disidencia puntual (BNP Sell)."
+   }
+  },
+  "plan": {
+   "recomendacion": "Esperar gatillo",
+   "zona_compra": "US$115-130 (entre mínimo de agosto $104.83 y precio de IPO $135)",
+   "invalidacion": "Cierre semanal bajo $100 (nuevo mínimo histórico), incumplimiento de guía Q1-2027 de $33-37B, o fallo mayor en Starship que retrase el cronograma más de 2 trimestres",
+   "gatillos": [
+    "Flight 16 exitoso (objetivo 20-dic-2026, respaldo 21-22) con recuperación de ambas etapas",
+    "Resultados Q4/FY2026 (feb-2027 estimado) que confirmen la guía Q1 de $33-37B y aclaren el resultado GAAP",
+    "Cierre semanal sobre SMA50 (~$144) con volumen, o retroceso a US$115-130 para entrada escalonada",
+    "Absorción ordenada de la liberación de 351.9M acciones tras Q4"
+   ],
+   "horizonte": "6-18 meses",
+   "tamano": "Posición inicial pequeña (1-3% de cartera) por volatilidad ~56% y overhangs; ampliar tras Q4 y absorción del siguiente unlock",
+   "confianza": "media"
+  }
+ },
+ "perfil": "SpaceX diseña y opera vehículos de lanzamiento (Falcon 9 y Starship), cápsulas Dragon, la constelación de banda ancha Starlink y la línea gubernamental Starshield; desde feb-2026 consolida además el negocio de IA xAI/Grok (unidad SpaceXAI) tras una fusión 100% en acciones que valoró xAI en ~US$250 mil millones. El dinero no viene del cohete sino del ancho de banda y, cada vez más, del cómputo: Starlink sigue siendo motor central de ingresos (más de 13 millones de suscriptores), mientras que el negocio de IA (Super Intelligence) ya supera a Starlink en ingresos trimestrales con crecimiento acelerado. Starship es la apuesta estructural de largo plazo: reducir el costo marginal de lanzamiento y habilitar despliegue masivo de satélites y cómputo orbital de próxima generación. Dependencias críticas: ejecución técnica de Starship, aprobaciones regulatorias (FCC/FAA para espectro, lanzamientos y data centers), y la capacidad de monetizar el cómputo de IA a escala. El negocio combina alta ciclicidad tecnológica con moat defendible en reutilización de cohetes y escala de constelación.",
+ "technical": {
+  "price": 152.41,
+  "change_1d_pct": 3.53,
+  "change_1w_pct": 5.28,
+  "rsi": 61.5,
+  "macd": 2.2366,
+  "macd_signal": -0.0073,
+  "sma20": 137.6778,
+  "sma50": 142.1619,
+  "sma200": null,
+  "ema12": 143.0622,
+  "ema26": 140.8256,
+  "pct_vs_sma20": 10.7,
+  "pct_vs_sma50": 7.21,
+  "pct_vs_sma200": null,
+  "volume_today": 114060142,
+  "volume_avg20": 96088167.0,
+  "volume_ratio": 1.19,
+  "volatility_30d": 53.96,
+  "sharpe": 0.53,
+  "sortino": 0.48,
+  "max_drawdown_1y": -46.35,
+  "price_percentile_1y": 39.4,
+  "vs_benchmark_30d_pct": 12.9,
+  "perf_1m_pct": 10.0,
+  "perf_ytd_pct": 1.61
+ },
+ "risk": {
+  "volatility_30d": 53.96,
+  "sharpe": 0.53,
+  "sortino": 0.48,
+  "max_drawdown_1y": -46.35,
+  "n_days": 117,
+  "window": 30
+ },
+ "benchmark": {
+  "ticker": "SP:SPX",
+  "label": "S&P 500",
+  "relative_performance_30d": 12.9,
+  "relative_performance_ytd": -3.02,
+  "price_percentile_1y": 39.4,
+  "partial": false
+ },
+ "sourcesMeta": {
+  "price": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-17T22:40:30-03:00"
+  },
+  "rsi_macd": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-17T22:40:30-03:00"
+  },
+  "smas_volume": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-17T22:40:30-03:00"
   },
   "benchmark": {
-    "ticker": "SP:SPX",
-    "label": "S&P 500",
-    "relative_performance_30d": 13.0,
-    "relative_performance_ytd": -3.6,
-    "price_percentile_1y": 33.6,
-    "partial": false
+   "origin": "TradingView scanner",
+   "symbol": "SP:SPX",
+   "fetched_at": "2026-12-17T22:40:30-03:00"
   },
-  "sourcesMeta": {
-    "price": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-16T14:04:58-03:00"
-    },
-    "rsi_macd": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-16T14:04:58-03:00"
-    },
-    "smas_volume": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-16T14:04:58-03:00"
-    },
-    "benchmark": {
-      "origin": "TradingView scanner",
-      "symbol": "SP:SPX",
-      "fetched_at": "2026-12-16T14:04:58-03:00"
-    },
-    "risk_metrics": {
-      "origin": "data/history/SPCX.json",
-      "n_days": 116
-    }
+  "risk_metrics": {
+   "origin": "data/history/SPCX.json",
+   "n_days": 117
+  }
+ },
+ "metricChanges": [
+  {
+   "ticker": "SPCX",
+   "date": "2026-11-30",
+   "metric": "precio_pct",
+   "from": 127.44,
+   "to": 137.92
   },
-  "metricChanges": [
-    {
-      "ticker": "SPCX",
-      "date": "2026-11-30",
-      "metric": "precio_pct",
-      "from": 127.44,
-      "to": 137.92
-    },
-    {
-      "ticker": "SPCX",
-      "date": "2026-11-25",
-      "metric": "precio_pct",
-      "from": 139.11,
-      "to": 127.44
-    },
-    {
-      "ticker": "SPCX",
-      "date": "2026-10-22",
-      "metric": "precio_pct",
-      "from": 159.31,
-      "to": 144.75
-    },
-    {
-      "ticker": "SPCX",
-      "date": "2026-10-19",
-      "metric": "score",
-      "from": 44,
-      "to": 56
-    }
-  ],
-  "trend": {
-    "piso": 1,
-    "techo": 1,
-    "max": 7,
-    "senales_piso": [
-      "histograma MACD girando al alza"
-    ],
-    "senales_techo": [
-      "pérdida de SMA50"
-    ]
+  {
+   "ticker": "SPCX",
+   "date": "2026-11-25",
+   "metric": "precio_pct",
+   "from": 139.11,
+   "to": 127.44
   },
-  "change": {
-    "day": -2.53,
-    "week": 0.49
+  {
+   "ticker": "SPCX",
+   "date": "2026-10-22",
+   "metric": "precio_pct",
+   "from": 159.31,
+   "to": 144.75
   },
-  "reportDate": "15 de diciembre de 2026"
+  {
+   "ticker": "SPCX",
+   "date": "2026-10-19",
+   "metric": "score",
+   "from": 44,
+   "to": 56
+  }
+ ],
+ "trend": {
+  "piso": 0,
+  "techo": 0,
+  "max": 7,
+  "senales_piso": [],
+  "senales_techo": []
+ },
+ "change": {
+  "day": 3.53,
+  "week": 5.28
+ },
+ "reportDate": "16 de diciembre de 2026"
 }
