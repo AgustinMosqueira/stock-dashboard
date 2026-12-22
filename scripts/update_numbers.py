@@ -73,6 +73,7 @@ MAP = {
     "COPPER/USD": ("COMEX:HG1!", ("$", "", 2, ",", ".")),
     "MALL": ("BCS:MALLPLAZA", ("$", " CLP", 1, ".", ",")),
     "SQM": ("NYSE:SQM", ("$", "", 2, ",", ".")),
+    "ANTHROPIC": ("NASDAQ:ANT", ("$", "", 2, ",", ".")),
     "BTC/USD": ("CRYPTO:BTCUSD", ("$", "", 0, ",", ".")),
     # OJO: FX_IDC (ICE) viene ~0,35% desviado vs el cierre real chileno (verificado
     # 29-jul-2026 contra er-api, currency-api y cierre de mercado); VANTAGE calza.
@@ -116,6 +117,7 @@ BENCH = {
     "COPPER/USD": ("SP:SPX", "S&P 500"),
     "MALL": ("CBOE:ECH", "ECH (proxy Chile/IPSA)"),
     "SQM": ("SP:SPX", "S&P 500"),
+    "ANTHROPIC": ("SP:SPX", "S&P 500"),
     "HDSY": ("TVC:NI225", "Nikkei 225"),
     "USD/CLP": ("TVC:DXY", "DXY"),
     "EUR/USD": ("TVC:DXY", "DXY"),
