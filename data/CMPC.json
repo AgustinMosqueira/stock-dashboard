@@ -1,246 +1,235 @@
 {
-  "ticker": "CMPC",
-  "company": "Empresas CMPC S.A.",
-  "statsList": [
-    [
-      "Precio",
-      "$924,0 CLP (17-dic-2026)"
-    ],
-    [
-      "Rango 52 sem.",
-      "~$890-904 (mín., nov-2026) / ~$1.500-1.600 (máx. aprox., 1S2026)"
-    ],
-    [
-      "Market cap",
-      "~CLP 2,3-2,4 billones (~US$2.300-2.450M)"
-    ],
-    [
-      "P/B y EV-EBITDA",
-      "P/B ~0,22x · EV/EBITDA ~7,9-9,5x (stockanalysis/Yahoo Finance, nov-dic-2026)"
-    ],
-    [
-      "Deuda neta-EBITDA",
-      "4,23x al 3T2026 (sin dato de 4T aún); rating S&P BBB- y Moody's Baa3, ambos con outlook negativo; objetivo compañía 2,5-3,5x"
-    ],
-    [
-      "Próx. earnings",
-      "28-ene-2027 (resultados 4T2026/anual, confirmado por IR de CMPC)"
-    ],
-    [
-      "Técnico (auto)",
-      "RSI 43.5 · MACD +0.25 / señal +2.41 (TradingView, 17-dic-2026)"
-    ]
+ "ticker": "CMPC",
+ "company": "Empresas CMPC S.A.",
+ "statsList": [
+  [
+   "Precio",
+   "$905,0 CLP (23-dic-2026)"
   ],
-  "events": [
-    {
-      "date": "2027-01-28",
-      "label": "Resultados 4T2026 / cierre de ejercicio anual",
-      "kind": "earnings",
-      "info": "Primera lectura del ratio deuda neta/EBITDA tras 4,23x del 3T26, con el aporte de la venta forestal en Argentina (US$170M) sumada a Maule y Corrugados (>US$950M acumulados); clave para sostener BBB-/Baa3 (CMPC IR, calendario 4T26). Sin cifras de consenso publicadas en lo revisado. Moraga (VP Finanzas) apunta a volver al límite de deuda a inicios de 2027."
-    },
-    {
-      "date": "2027-04-30",
-      "label": "Salida efectiva de Francisco Ruiz-Tagle como gerente general",
-      "kind": "corporate",
-      "info": "Renuncia anunciada el 30-oct-2026; CMPC confirmó que Ruiz-Tagle permanecerá en el cargo hasta el 30-abril-2027 liderando la ejecución estratégica y el proceso de sucesión. Al 3-dic-2026 el comité especial del directorio (vía Egon Zehnder) aún no anuncia sucesor, manteniendo incertidumbre de liderazgo hacia 2027."
-    },
-    {
-      "date": "2027-06-30",
-      "label": "Cierre esperado de venta de Corrugados a Smurfit Westrock (US$420M)",
-      "kind": "corporate",
-      "info": "Transacción sujeta a aprobación de la FNE chilena; sin resolución reportada al 3-dic-2026, cierre sigue proyectado para el 1S2027; continúa siendo la pieza más grande del plan de desapalancamiento."
-    }
+  [
+   "Rango 52 sem.",
+   "~$890-904 (mín., nov-2026) / ~$1.500-1.600 (máx. aprox., 1S2026)"
   ],
-  "sections": {
-    "resumen": "CMPC cotiza a $920,5 CLP (16-dic-2026, TradingView), -34,9% YTD y en el percentil 7 de su rango anual. Desinversiones avanzan (Maule, Corrugados, forestal Argentina US$170M; >US$950M acumulados; EMOL, 16/11/2026). El riesgo central no cambió: deuda neta/EBITDA 4,23x (3T26) y rating BBB-/Baa3 con outlook negativo (Rio Times, 3/12/2026); Fitch ya está en BBB- con outlook estable (Fitch, 1-abr-2026). Licencia previa de Natureza otorgada en octubre (Sul21, 22-23/10/2026); no hay reporte público verificable del ingreso/otorgamiento de la licencia de instalación en dic-2026. El VP de Finanzas, Sebastián Moraga, proyecta volver al límite de deuda propio a inicios de 2027 (Bloomberg Línea, 2026; fecha exacta no verificada). Próximo dato duro: resultados 4T26 el 28-ene-2027.",
-    "fundamental": "- HECHO: deuda neta/EBITDA se mantiene en 4,23x (último dato disponible, 3T26; deuda financiera neta US$5.052M, EBITDA ajustado 12 meses US$1.039M); sin reporte intermedio desde el 13-nov-2026.\n- HECHO: cierre de venta forestal en Argentina (Bosques del Plata/Timbauva, 94 mil ha) a Grupo Faro Verde por US$170M, pago en diciembre-2026, elevando desinversiones acumuladas a más de US$950M (Maule + Corrugados + Argentina).\n- HECHO: en Investor Day (1-dic-2026) CMPC señaló que explorará adquisiciones y alianzas internacionales en celulosa, silvicultura y tissue como alternativas de crecimiento adicionales a Natureza, en un contexto de mayor incertidumbre del mercado de celulosa.\n- HECHO: CMPC preveía ingresar la solicitud de licencia de instalación de Natureza ante FEPAM en la 2ª semana de dic-2026 (The Clinic, 1-dic-2026); búsqueda al 18-dic no encontró confirmación de ingreso ni fecha de la licencia de instalación (laguna). La licencia previa (22-23/10/2026) no autoriza construir; operación estimada a fines de 2029 (Sul21/The Clinic, oct-2026).\n- LECTURA: el ritmo de desinversiones (Argentina se suma a Maule y Corrugados) refuerza la ejecución del plan de desapalancamiento, pero el dato de apalancamiento sigue sin confirmarse a la baja hasta el reporte de 4T26 (28-ene-2027); Natureza sigue siendo la variable de mayor incertidumbre estratégica.",
-    "valuacion": "- HECHO: P/B ~0,22x, muy por debajo de 1x; EV/EBITDA ~7,9-9,5x según fuente.\n- HECHO: market cap ~CLP 2,3-2,4 billones (~US$2.300-2.450M).\n- HECHO: dispersión de precios objetivo: JPMorgan $1.400 (recortado desde $1.600, Neutral); MBI $2.077 (recortado desde $2.417, Sobreponderar); promedio Bloomberg/consenso ~$1.519-1.860; todos por sobre el precio actual de ~$940-955.\n- LECTURA: el descuento en P/B sigue siendo propio de mínimos de ciclo forestal, pero la dispersión de targets (de $1.400 a >$2.000) refleja alta incertidumbre sobre velocidad de desapalancamiento y recuperación de celulosa, no consenso de valor.\n- LECTURA: Credicorp y BICE moviéndose hacia preferencia por Copec/otras alternativas sugiere que parte del sell-side ve mejor relación riesgo-retorno fuera de CMPC en el corto plazo, aunque mantienen recomendación de compra de fondo.",
-    "tecnico": "- HECHO: precio $920,5 (-1,76% día, -3,1% semana), RSI 42,2, MACD +1,51 bajo señal +2,91 (TradingView, 16-dic-2026).\n- HECHO: -1,7% vs SMA50, -12,4% vs SMA200; percentil 1 año 7%, drawdown máx. -40,85%, YTD -34,9%.\n- HECHO: volumen relativo 0,20x del promedio 20d (sin presión vendedora, pero sin demanda).\n- LECTURA: rebote de noviembre agotado; MACD girando a la baja y precio devolviéndose hacia mínimos (~$890-905) sin confirmación de reversión.\n- LECTURA: +5,0% vs ECH a 30 días, pero Sharpe -1,45: retorno ajustado aún negativo.",
-    "catalizadores": "**Catalizadores:**\n- Confirmación en resultados 4T26 (28-ene-2027) de una baja efectiva del ratio deuda neta/EBITDA por debajo de 4,23x, impulsada por las desinversiones (Maule + Corrugados + Argentina, >US$950M).\n- Sostenimiento o alza del BHKP China: último índice PIX hallado ~US$545,6/t (Fastmarkets vía prensa brasileña, fecha no verificada, posiblemente ene-2026); alza propuesta por Suzano de +US$20/t sin confirmar para dic-2026/ene-2027.\n- Confirmación del ingreso y avance de la licencia de instalación de Natureza (prevista 2da semana dic-2026; sin confirmación pública al 16-dic).\n- Anuncio de M&A o alianza en celulosa que diversifique el crecimiento más allá de Natureza, reduciendo percepción de riesgo concentrado en Brasil.\n\n**Riesgos (por materialidad):**\n- Rebaja efectiva de rating por debajo de investment grade (S&P/Moody's ambos en outlook negativo) si el apalancamiento no mejora en 4T26.\n- Natureza sin sucesor de liderazgo claro (Ruiz-Tagle sale 30-abril-2027) ni avance en licencia de instalación, prolongando la incertidumbre estratégica.\n- Nueva entrada de capacidad global de celulosa (China sustituyendo ~5Mt de BHKP importado hacia 2027) profundizando sobreoferta pese a cierres de ~2,2Mt en 2026.\n- Resultados 4T26 mostrando deterioro adicional de EBITDA o nueva pérdida neta, reforzando cautela de casas como Credicorp/BICE que ya rotan preferencia hacia Copec.",
-    "sentimiento": "- HECHO: JPMorgan Neutral, PT $1.400 (antes $1.600) por sobreoferta de celulosa (DF.cl, nov-2026).\n- HECHO: MBI Sobreponderar, PT $2.077 (antes $2.417) (DF.cl/Redimin, nov-2026).\n- HECHO: Credicorp prefiere Copec sobre CMPC; BICE retiró CMPC de su portafolio recomendado (Rankia, nov-2026).\n- LECTURA: pesimismo moderado pero no uniforme; el precio ya descuenta mucho (P/B ~0,22x) y los targets están 50%+ sobre el spot, lo que da algo de lectura contraria, sin capitulación evidente.\n- Laguna: sin cambios de recomendación ni datos de flujos de dic-2026 encontrados al 16-dic.",
-    "conclusion": "Score compuesto de oportunidad ~57: señal \"Esperar gatillo\". CMPC combina valoración deprimida (P/B ~0,22x, percentil 9 anual) y desinversiones sostenidas con un balance aún al límite (4,23x, BBB-/Baa3 negativo). El precio cerca de $920 con volumen seco y MACD a la baja no confirma reversión; riesgo de retesteo de mínimos. La tesis se prueba el 28-ene-2027: ratio bajo 4,23x la valida; rebaja de grado de inversión la invalida. Confianza: media (laguna: sin confirmar licencia de instalación de Natureza ni precio BHKP de diciembre; búsqueda al 18-dic sin noticias nuevas de CMPC)."
-  },
-  "scores": {
-    "tecnica": {
-      "score": 44,
-      "just": "RSI 42 y MACD bajo señal con precio devolviendo el rebote de noviembre; -12% bajo SMA200 y percentil 7. Volumen seco (0,20x) evita capitulación pero no hay cambio de carácter confirmado."
-    },
-    "fundamental": {
-      "score": 42,
-      "just": "Sin nuevo dato de EBITDA/deuda desde el 3T26 (4,23x); el avance en desinversiones (Argentina US$170M sumado a Maule y Corrugados, >US$950M acumulados) es constructivo pero aún no se refleja en una cifra de apalancamiento confirmada a la baja. Deterioro cíclico, ejecución del plan en curso."
-    },
-    "sentimiento": {
-      "score": 58,
-      "just": "Sell-side dividido pero con targets 50%+ sobre el spot y salida de recomendaciones (BICE) tras la caída; pesimismo no uniforme. Sin cambios de recomendación ni flujos de dic-2026 verificados."
-    },
-    "riesgo": {
-      "score": 76,
-      "just": "Riesgo crítico estructural sin variación: deuda neta/EBITDA 4,23x (sin dato más reciente) con ambas agencias (S&P BBB-, Moody's Baa3) en outlook negativo al límite del investment grade. El avance en desinversiones (Argentina) y el giro técnico moderan marginalmente el score frente al informe previo, pero la resolución efectiva depende del reporte de 4T26."
-    },
-    "conviccion": {
-      "score": 52,
-      "just": "Asimetría favorable por P/B ~0,22x y descuento anual, condicionada a un único gatillo falsable: ratio deuda/EBITDA en 4T26 y mantención del grado de inversión. Sin confirmación todavía."
-    }
-  },
-  "sources": [
-    "GuruFocus - Empresas CMPC Q3 2026 Earnings Call Highlights: US$785 million divestiture plan targets leverage as EBITDA slips 7%",
-    "The Clinic - CMPC continúa haciendo caja: vende su única operación forestal en Argentina a Grupo Faro Verde por US$170 millones (16-nov-2026)",
-    "DF.cl - CMPC vende toda su operación forestal en Argentina por US$170 millones",
-    "EMOL - Más de 90 mil hectáreas: CMPC concreta venta de su operación forestal en Argentina por US$170 millones (16-nov-2026)",
-    "The Clinic - CMPC señala que existen alternativas de crecimiento para la compañía, pero persisten las dudas sobre Natureza (01-dic-2026, Investor Day)",
-    "DF.cl - El Investor Day más esperado de CMPC",
-    "DF.cl - Francisco Ruiz-Tagle dejará la gerencia general de CMPC en abril de 2027 tras nueve años en el cargo",
-    "Investing.com (UK) - S&P downgrades Empresas CMPC to 'BBB-' on weaker results",
-    "XP Investimentos - Papel e Celulose: Suzano aumenta preços para Nov'26; preços dos cavacos seguem tendência de queda na China",
-    "DF.cl - JPMorgan recorta precios objetivo para acciones de CMPC y Copec en medio de sobreoferta de celulosa y volatilidad cambiaria",
-    "DF.cl / Redimin - Precio objetivo de CMPC baja a $2.077: MBI aún ve más de 50% de alza y mantiene Sobreponderar",
-    "DF.cl - Resultados de empresas según el análisis de Credicorp: preferencia relativa por Copec sobre CMPC",
-    "Rankia - Mejores acciones IPSA para invertir en noviembre (BICE retira CMPC de portafolio recomendado, incorpora SQM-B)",
-    "Fastmarkets - Capacity curtailments needed to improve global pulp market conditions in 2026 / Global pulp market 2026 outlook",
-    "LexLatin / Portal Frutícola - Smurfit Westrock compra negocio de Corrugados de CMPC en Chile por US$420M",
-    "CMPC Investor Relations (ir.cmpc.com) - calendario 4Q26 Earnings Release, 28-ene-2027",
-    "TradingView - BCS:CMPC previsión y cotización (2-3 dic-2026)",
-    "Moody's Ratings - CMPC Baa3 outlook negative (01-jun-2026)",
-    "Rio Times - CMPC debt, asset sales, Natureza (3-dic-2026)",
-    "The Clinic / Sul21 - Licencia previa Natureza (22-23/10/2026)",
-    "Fitch Ratings - CMPC IDR BBB- outlook estable (1-abr-2026)",
-    "The Clinic - Natureza licencia previa FEPAM; búsqueda dic-2026 sin novedades (16-dic-2026)",
-    "Prensa Latina (16-jul-2026) - Sobreoferta de celulosa; BHKP China ~US$600-610/t 1S26, +5Mt capacidad china a 2027",
-    "Fastmarkets/Suno/Status Invest - PIX BHKP China ~US$545,6/t, Suzano +US$20/t (fecha no verificada)",
-    "Bloomberg Línea (2026) - Moraga: deuda dentro del límite a inicios de 2027",
-    "Sul21 / The Clinic (oct-2026) - LP Natureza, operación estimada fines de 2029; sin licencia de instalación hallada al 18-dic-2026"
+  [
+   "Market cap",
+   "~CLP 2,26 billones (stockanalysis.com, 23-dic-2026)"
   ],
-  "opportunity": {
-    "cats": {
-      "valuacion_hist": {
-        "score": 62,
-        "just": "P/B ~0,22x sigue siendo un descuento histórico severo sobre libros; EV/EBITDA ~8-9,5x no es excepcionalmente barato dado el apalancamiento. Sin cambios relevantes desde el informe previo."
-      },
-      "calidad": {
-        "score": 46,
-        "just": "Activo forestal-industrial de calidad estructural con progreso tangible en simplificación de portafolio (venta Argentina, Corrugados), pero balance aún deteriorado y rating al límite; mejora marginal por ejecución consistente del plan de desinversión."
-      },
-      "asimetria": {
-        "score": 66,
-        "just": "Precio en percentil 7 con P/B ~0,22x y targets 50%+ arriba, pero el técnico se debilita (MACD a la baja, rebote agotado) y el apalancamiento sin confirmar; asimetría positiva condicionada al 4T26."
-      },
-      "catalizadores": {
-        "score": 58,
-        "just": "Resultados 4T26 (28-ene-2027) y licencia de instalación de Natureza son catalizadores concretos; riesgos bidireccionales por rating, FNE (Corrugados) y sucesión del CEO."
-      },
-      "contrarian": {
-        "score": 55,
-        "just": "El sentimiento ya no es de pesimismo generalizado sino de rotación de preferencias (BICE/Credicorp hacia Copec); el ángulo contrarian se modera levemente frente al informe previo al no observarse ya el mismo nivel de pesimismo extremo."
-      }
-    },
-    "plan": {
-      "recomendacion": "Esperar gatillo",
-      "zona_compra": "$850-940 CLP, con tramos adicionales si retesta mínimos de 52 semanas (~$890-905)",
-      "invalidacion": "Rebaja efectiva de rating por debajo de investment grade (sub-BBB-/Baa3) o deuda neta/EBITDA sobre 4,5x en 4T26 sin plan de mitigación creíble",
-      "gatillos": [
-        "Deuda neta/EBITDA bajando de 4,23x en resultados 4T26 (28-ene-2027)",
-        "Ingreso y avance sin trabas de la licencia de instalación de Natureza (prevista dic-2026, sin confirmar al 16-dic)",
-        "Precio BHKP China sosteniéndose o subiendo sobre US$600/t por 2+ meses",
-        "Nombramiento de sucesor de gerente general con señal de continuidad estratégica antes de abril-2027"
-      ],
-      "horizonte": "6-18 meses",
-      "tamano": "Posición pequeña-media (3-5% de cartera cíclica), ampliable por tramos",
-      "confianza": "media"
-    }
+  [
+   "P/B y EV-EBITDA",
+   "P/B ~0,23x · EV/EBITDA ~7,9x (stockanalysis.com, 23-dic-2026)"
+  ],
+  [
+   "Deuda neta-EBITDA",
+   "4,23x al 3T2026; S&P BBB- y Moody's Baa3 con outlook negativo, Fitch BBB- estable; objetivo compañía 2,5-3,5x"
+  ],
+  [
+   "Próx. earnings",
+   "28-ene-2027 (resultados 4T2026/anual, confirmado por IR de CMPC)"
+  ],
+  [
+   "Técnico (auto)",
+   "RSI 36.6 · MACD -6.60 / señal -1.78 (TradingView, 23-dic-2026)"
+  ]
+ ],
+ "events": [
+  {
+   "date": "2027-01-28",
+   "label": "Resultados 4T2026 / cierre de ejercicio anual",
+   "kind": "earnings",
+   "info": "Se mirará la deuda neta/EBITDA frente al 4,23x del 3T26, el efecto de las ventas de activos y el precio realizado de la celulosa (calendario IR de CMPC). Sin consenso numérico verificado."
   },
-  "perfil": "Empresas CMPC es un conglomerado forestal, de celulosa y packaging del grupo Matte, con operaciones integradas desde plantaciones forestales hasta productos de consumo masivo. Sus principales segmentos son Celulosa (venta de BHKP/BSKP a mercados globales, especialmente China), Softys (tissue y productos de higiene en Latinoamérica) y Biopackaging (papeles y envases, en transición tras la venta de su negocio de Corrugados a Smurfit Westrock). La compañía tiene fuerte dependencia del precio internacional de la celulosa de fibra corta (BHKP) cotizada en China, lo que genera alta ciclicidad en sus resultados. Mantiene un apalancamiento elevado que la ha llevado a estar en el límite inferior del grado de inversión crediticio, por lo que ejecuta un plan de desinversiones de activos no estratégicos (bosques, Corrugados) para reducir deuda. Opera bajo estrictas regulaciones ambientales y forestales en Chile, Brasil, Argentina y otros mercados donde tiene presencia industrial y forestal.",
-  "technical": {
-    "price": 924,
-    "change_1d_pct": 0.11,
-    "change_1w_pct": -2.74,
-    "rsi": 43.5,
-    "macd": 0.2541,
-    "macd_signal": 2.4127,
-    "sma20": 942.8905,
-    "sma50": 936.1096,
-    "sma200": 1049.2466,
-    "ema12": 938.0976,
-    "ema26": 937.8435,
-    "pct_vs_sma20": -2.0,
-    "pct_vs_sma50": -1.29,
-    "pct_vs_sma200": -11.94,
-    "volume_today": 920266,
-    "volume_avg20": 1961517.0,
-    "volume_ratio": 0.47,
-    "volatility_30d": 23.58,
-    "sharpe": -1.35,
-    "sortino": -1.2,
-    "max_drawdown_1y": -40.85,
-    "price_percentile_1y": 7.8,
-    "vs_benchmark_30d_pct": 2.59,
-    "perf_1m_pct": 1.88,
-    "perf_ytd_pct": -34.65
+  {
+   "date": "2027-04-30",
+   "label": "Salida de Francisco Ruiz-Tagle como gerente general",
+   "kind": "corporate",
+   "info": "Renuncia anunciada el 30-oct-2026; sigue hasta el 30-abr-2027 (hecho esencial). El directorio busca sucesor con Egon Zehnder; no se halló nombramiento al 23-dic (DF/The Clinic, oct-2026)."
   },
-  "risk": {
-    "volatility_30d": 23.58,
-    "sharpe": -1.35,
-    "sortino": -1.2,
-    "max_drawdown_1y": -40.85,
-    "n_days": 391,
-    "window": 30
+  {
+   "date": "2027-06-30",
+   "label": "Cierre de venta de Corrugados a Smurfit Westrock (fecha aproximada: 1S2027)",
+   "kind": "corporate",
+   "info": "Venta por US$420M sujeta a la FNE; Smurfit Westrock proyecta el cierre en el 1S2027 (Portal Frutícola, 24-sep-2026). Es la mayor pieza del plan de desapalancamiento."
+  }
+ ],
+ "sections": {
+  "resumen": "CMPC cierra en $905 (-36% YTD, percentil 5 del año). La novedad favorable es de precios: Suzano subió en diciembre US$20/t la celulosa de fibra corta en China (InfoMoney, 1-dic-2026), aunque falta ver cuánto aceptan los compradores. El problema sigue siendo el balance: deuda neta/EBITDA 4,23x y grado de inversión al límite. Las ventas de activos apuntan a llevar la deuda hacia ~3x. La prueba es el 28-ene-2027; hasta entonces, esperar gatillo.",
+  "fundamental": "- HECHO: deuda neta/EBITDA 4,23x al 30-sep, sobre el rango objetivo de 2,5-3,5x (Análisis Razonado 3T26).\n- HECHO: según el CFO, desinversiones por US$955,5M más mejoras operacionales llevarían el ratio cerca de 3x (El Fondo, dic-2026).\n- HECHO: Investor Day con plan de US$300-400M de mayor rentabilidad y caja a 2030, posibles compras o alianzas en celulosa y revisión de tres negocios menores (DF/El Fondo, dic-2026).\n- HECHO: Natureza tiene licencia previa (22-oct), sin decisión de inversión; no se halló confirmación de que se pidiera la licencia de instalación, prevista para la 2ª semana de dic (Brasil de Fato; El Fondo).\n- LECTURA: el desapalancamiento tiene ruta, pero aún no aparece en las cifras.",
+  "valuacion": "- HECHO: P/B ~0,23x y EV/EBITDA ~7,9x (stockanalysis.com, 23-dic-2026).\n- HECHO: target promedio CLP 1.184 con 'Hold' de 13 analistas, ~31% de upside (stockanalysis.com, 23-dic-2026).\n- HECHO: JPMorgan $1.400 (antes $1.600) y MBI $2.077 (antes $2.417), ambos de nov-2026 (DF).\n- LECTURA: el descuento sobre libros es severo, pero el EV/EBITDA no es una ganga con esta deuda; los targets antiguos pueden seguir bajando.",
+  "tecnico": "- HECHO: $905 (0,0% día, -1,1% semana); RSI 36,6 y MACD -6,6 bajo su señal -1,8 (TradingView, 23-dic-2026).\n- HECHO: -3,4% vs SMA20, -2,9% vs SMA50 y -13,1% vs SMA200.\n- HECHO: percentil 1 año 4,8; drawdown máximo -40,9%; volumen 0,96x el promedio.\n- HECHO: -5,2% vs ECH en 30 días.\n- LECTURA: el rebote de noviembre se deshizo y no hay señales de piso; riesgo de retesteo de mínimos.",
+  "catalizadores": "**Catalizadores:**\n- Resultados 4T26 (28-ene-2027) con baja del ratio desde 4,23x.\n- Traspaso del alza de diciembre en China (referencia FOEX US$609/t antes del alza; InfoMoney, 1-dic-2026).\n- Cierre de ventas: forestal Argentina (US$170M, previsto en diciembre, sin confirmación hallada) y Corrugados (1S2027).\n- Licencia de instalación de Natureza o una alianza en celulosa que reparta el riesgo.\n\n**Riesgos (por materialidad):**\n- Pérdida del grado de inversión si el apalancamiento no baja.\n- Nueva oferta de celulosa en 2027, como Sucuriú de Arauco, presionando precios (Hojemais, 7-oct-2026).\n- Natureza: objeción del MPF por consulta indígena y decisión de inversión pendiente.\n- Sucesión del gerente general sin nombre.",
+  "sentimiento": "- HECHO: consenso 'Hold' de 13 analistas (stockanalysis.com, 23-dic-2026).\n- HECHO: JPMorgan Neutral por sobreoferta; MBI Sobreponderar (DF, nov-2026).\n- HECHO: Credicorp prefiere Copec y BICE sacó a CMPC de su cartera recomendada (DF/Rankia, nov-2026).\n- LECTURA: pesimismo alto sin capitulación; con la celulosa firmando alzas, hay algo de señal contraria.",
+  "conclusion": "Esperar gatillo, compuesto de oportunidad 57, confianza media. La valorización está deprimida y el alza de la celulosa ayuda, pero 4,23x con dos agencias en outlook negativo exige pruebas. No hay piso técnico. El 4T26 (28-ene) valida la tesis si el ratio baja; una pérdida del grado de inversión la invalida."
+ },
+ "scores": {
+  "tecnica": {
+   "score": 36,
+   "just": "MACD negativo, RSI 36,6 y bajo todas las medias, cerca de mínimos anuales. Sin divergencias ni cambio de carácter confirmado."
+  },
+  "fundamental": {
+   "score": 43,
+   "just": "Deuda de 4,23x y ciclo aún débil; el alza de la celulosa en diciembre y el plan de desinversiones son constructivos, pero sin cifras que lo confirmen."
+  },
+  "sentimiento": {
+   "score": 60,
+   "just": "'Hold', salidas de carteras y precio en mínimos mientras la celulosa intenta subir: lectura contraria moderadamente favorable."
+  },
+  "riesgo": {
+   "score": 36,
+   "just": "Menor nota = más riesgo: 4,23x y BBB-/Baa3 en outlook negativo son riesgo de pérdida permanente. El P/B bajo da algo de margen de seguridad."
+  },
+  "conviccion": {
+   "score": 52,
+   "just": "Asimetría favorable por P/B ~0,23x, atada a un gatillo falsable: ratio de deuda en el 4T26 y mantención del grado de inversión."
+  }
+ },
+ "sources": [
+  "InfoMoney - Suzano anuncia novos reajustes da celulose (1-dic-2026)",
+  "Terra - Suzano aumenta preços de celulose em dezembro (1-dic-2026)",
+  "Hojemais - Suzano busca celulose a US$ 600, nova oferta pode pressionar 2027 (7-oct-2026)",
+  "El Fondo - CMPC targets up to $400M in cash gains and mulls pulp deals (dic-2026)",
+  "DF - CMPC explora compras y alianzas en celulosa (dic-2026)",
+  "BioBioChile - CMPC acuerda venta forestal en Argentina por US$170M (16-nov-2026)",
+  "Portal Frutícola - CMPC vende corrugados a Smurfit Westrock (24-sep-2026)",
+  "Tesis de Barrio (Substack) - CMPC: ratings y deuda según Análisis Razonado 3T26 (25-oct, act. 18-nov-2026)",
+  "Brasil de Fato - CMPC recebe licença prévia da Fepam (23-oct-2026)",
+  "DF / The Clinic - Salida de Francisco Ruiz-Tagle (30-oct-2026)",
+  "DF - JPMorgan y MBI, precios objetivo CMPC (nov-2026)",
+  "DF / Rankia - Credicorp y BICE sobre CMPC (nov-2026)",
+  "CMPC Investor Relations - calendario 4T26 (28-ene-2027)",
+  "stockanalysis.com - CMPC múltiplos, consenso (23-dic-2026)",
+  "TradingView - Técnico CMPC (23-dic-2026)"
+ ],
+ "opportunity": {
+  "cats": {
+   "valuacion_hist": {
+    "score": 64,
+    "just": "P/B ~0,23x y percentil 5 del año: barata sobre libros; EV/EBITDA ~7,9x es menos excepcional con esta deuda."
+   },
+   "calidad": {
+    "score": 45,
+    "just": "Activos forestales y de celulosa sólidos y cartera en simplificación, con balance tensionado y alta ciclicidad."
+   },
+   "asimetria": {
+    "score": 62,
+    "just": "~31% al target promedio y más si baja la deuda, contra un soporte en $890 y riesgo de rating bajo él."
+   },
+   "catalizadores": {
+    "score": 56,
+    "just": "Ruta fechada: 4T26, cierre de Corrugados y sucesión; la celulosa y el rating pueden mover en ambos sentidos."
+   },
+   "contrarian": {
+    "score": 57,
+    "just": "Pesimismo alto y precio en mínimos con alzas de celulosa en curso, sin capitulación."
+   }
+  },
+  "plan": {
+   "recomendacion": "Esperar gatillo",
+   "zona_compra": "$850-940 CLP, con tramos adicionales si retesta mínimos de 52 semanas (~$890-905)",
+   "invalidacion": "Rebaja bajo grado de inversión (bajo BBB-/Baa3) o deuda neta/EBITDA sobre 4,5x en 4T26 sin plan de mitigación creíble",
+   "gatillos": [
+    "Deuda neta/EBITDA bajo 4,23x en el 4T26 (28-ene-2027)",
+    "Referencia China de fibra corta sobre US$610/t sostenida tras el alza de diciembre",
+    "Recuperación de la SMA50 (~$932) con volumen",
+    "Licencia de instalación de Natureza presentada y sucesor de gerente general nombrado"
+   ],
+   "horizonte": "6-18 meses",
+   "tamano": "Posición pequeña-media (3-5% de cartera cíclica), ampliable por tramos",
+   "confianza": "media"
+  }
+ },
+ "perfil": "Empresas CMPC es un conglomerado forestal, de celulosa y packaging del grupo Matte, con operaciones integradas desde plantaciones forestales hasta productos de consumo masivo. Sus principales segmentos son Celulosa (venta de BHKP/BSKP a mercados globales, especialmente China), Softys (tissue y productos de higiene en Latinoamérica) y Biopackaging (papeles y envases, en transición tras la venta de su negocio de Corrugados a Smurfit Westrock). La compañía tiene fuerte dependencia del precio internacional de la celulosa de fibra corta (BHKP) cotizada en China, lo que genera alta ciclicidad en sus resultados. Mantiene un apalancamiento elevado que la ha llevado a estar en el límite inferior del grado de inversión crediticio, por lo que ejecuta un plan de desinversiones de activos no estratégicos (bosques, Corrugados) para reducir deuda. Opera bajo estrictas regulaciones ambientales y forestales en Chile, Brasil, Argentina y otros mercados donde tiene presencia industrial y forestal.",
+ "technical": {
+  "price": 905,
+  "change_1d_pct": 0,
+  "change_1w_pct": -1.09,
+  "rsi": 36.6,
+  "macd": -6.5972,
+  "macd_signal": -1.7763,
+  "sma20": 936.5205,
+  "sma50": 931.9796,
+  "sma200": 1041.8716,
+  "ema12": 923.4493,
+  "ema26": 930.0465,
+  "pct_vs_sma20": -3.37,
+  "pct_vs_sma50": -2.89,
+  "pct_vs_sma200": -13.14,
+  "volume_today": 1870585,
+  "volume_avg20": 1956330.0,
+  "volume_ratio": 0.96,
+  "volatility_30d": 22.93,
+  "sharpe": -1.58,
+  "sortino": -1.48,
+  "max_drawdown_1y": -40.85,
+  "price_percentile_1y": 4.8,
+  "vs_benchmark_30d_pct": -5.23,
+  "perf_1m_pct": -4.23,
+  "perf_ytd_pct": -36.0
+ },
+ "risk": {
+  "volatility_30d": 22.93,
+  "sharpe": -1.58,
+  "sortino": -1.48,
+  "max_drawdown_1y": -40.85,
+  "n_days": 396,
+  "window": 30
+ },
+ "benchmark": {
+  "ticker": "CBOE:ECH",
+  "label": "ECH (proxy Chile/IPSA)",
+  "relative_performance_30d": -5.23,
+  "relative_performance_ytd": -21.12,
+  "price_percentile_1y": 4.8,
+  "partial": false
+ },
+ "sourcesMeta": {
+  "price": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-23T18:48:17-03:00"
+  },
+  "rsi_macd": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-23T18:48:17-03:00"
+  },
+  "smas_volume": {
+   "origin": "TradingView scanner",
+   "fetched_at": "2026-12-23T18:48:17-03:00"
   },
   "benchmark": {
-    "ticker": "CBOE:ECH",
-    "label": "ECH (proxy Chile/IPSA)",
-    "relative_performance_30d": 2.59,
-    "relative_performance_ytd": -20.93,
-    "price_percentile_1y": 7.8,
-    "partial": false
+   "origin": "TradingView scanner",
+   "symbol": "CBOE:ECH",
+   "fetched_at": "2026-12-23T18:48:17-03:00"
   },
-  "sourcesMeta": {
-    "price": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-17T22:40:30-03:00"
-    },
-    "rsi_macd": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-17T22:40:30-03:00"
-    },
-    "smas_volume": {
-      "origin": "TradingView scanner",
-      "fetched_at": "2026-12-17T22:40:30-03:00"
-    },
-    "benchmark": {
-      "origin": "TradingView scanner",
-      "symbol": "CBOE:ECH",
-      "fetched_at": "2026-12-17T22:40:30-03:00"
-    },
-    "risk_metrics": {
-      "origin": "data/history/CMPC.json",
-      "n_days": 391
-    }
+  "risk_metrics": {
+   "origin": "data/history/CMPC.json",
+   "n_days": 396
+  }
+ },
+ "metricChanges": [
+  {
+   "ticker": "CMPC",
+   "date": "2026-12-10",
+   "metric": "rsi",
+   "from": 65.12,
+   "to": 46.12
   },
-  "metricChanges": [
-    {
-      "ticker": "CMPC",
-      "date": "2026-12-10",
-      "metric": "rsi",
-      "from": 65.12,
-      "to": 46.12
-    },
-    {
-      "ticker": "CMPC",
-      "date": "2026-11-25",
-      "metric": "rsi",
-      "from": 32.41,
-      "to": 53.31
-    }
-  ],
-  "trend": {
-    "piso": 0,
-    "techo": 0,
-    "max": 7,
-    "senales_piso": [],
-    "senales_techo": []
-  },
-  "change": {
-    "day": 0.11,
-    "week": -2.74
-  },
-  "reportDate": "16 de diciembre de 2026"
+  {
+   "ticker": "CMPC",
+   "date": "2026-11-25",
+   "metric": "rsi",
+   "from": 32.41,
+   "to": 53.31
+  }
+ ],
+ "trend": {
+  "piso": 0,
+  "techo": 0,
+  "max": 7,
+  "senales_piso": [],
+  "senales_techo": []
+ },
+ "change": {
+  "day": 0,
+  "week": -1.09
+ },
+ "reportDate": "23 de diciembre de 2026"
 }
