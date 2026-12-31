@@ -4,23 +4,23 @@
  "statsList": [
   [
    "Precio",
-   "$1.559,0 CLP (24-dic-2026)"
+   "$1.541,0 CLP (29-dic-2026)"
   ],
   [
    "Rango 52 sem.",
-   "$1.549,0 - $3.238,0 CLP (stockanalysis.com, 23-dic-2026)"
+   "$1.519,7 - $3.238,0 CLP (stockanalysis.com, 30-dic-2026)"
   ],
   [
    "Market cap",
-   "~CLP 4,3 billones (stockanalysis.com, 23-dic-2026)"
+   "~CLP 4,28 billones (stockanalysis.com, 30-dic-2026)"
   ],
   [
    "P/E y P/B",
-   "P/E 22,1x · forward 9,1x (stockanalysis.com, 23-dic-2026) · P/B ~0,85x (referencia previa, dic-2026)"
+   "P/E 22,2x · forward 8,9x · P/B 0,79x (stockanalysis.com, 30-dic-2026)"
   ],
   [
    "Target consenso",
-   "CLP 2.219, 'Hold', 12 analistas (stockanalysis.com, 23-dic-2026)"
+   "CLP 2.219, 'Hold', 12 analistas (stockanalysis.com, 30-dic-2026)"
   ],
   [
    "Próx. earnings",
@@ -28,66 +28,66 @@
   ],
   [
    "Técnico (auto)",
-   "RSI 35.3 · MACD -40.66 / señal -27.77 (TradingView, 24-dic-2026)"
+   "RSI 34.7 · MACD -48.63 / señal -34.84 (TradingView, 29-dic-2026)"
   ]
  ],
  "events": [
-  {
-   "date": "2026-12-30",
-   "label": "Chile: desempleo trimestre sep-nov (INE)",
-   "kind": "macro",
-   "time": "09:00",
-   "info": "Consenso 9,9% vs 10,0% previo (calendario económico del dashboard, dic-2026). Importa por el consumo en Chile, principal mercado de Cencosud: un alza inesperada reforzaría la cautela sobre ventas y margen."
-  },
   {
    "date": "2027-01-04",
    "label": "Chile: IMACEC de noviembre",
    "kind": "macro",
    "time": "08:30",
-   "info": "Dato previo -1,7% a/a; sin consenso publicado en el calendario del dashboard (dic-2026). Se mirará el componente comercio como señal de la demanda que enfrenta Cencosud en Chile."
+   "info": "Previo -1,7% a/a. La mediana de la Encuesta de Expectativas Económicas de diciembre espera 0% (consultada 30-dic-2026). Se mirará el comercio como señal de la demanda que enfrenta Cencosud en Chile."
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Chile: IPC de diciembre",
+   "kind": "macro",
+   "time": "08:00",
+   "info": "Consenso -0,1% mensual vs 0,6% previo (calendario económico del dashboard, dic-2026); fecha según la Agenda Estadística 2027 del INE. Define la presión para otra alza de TPM el 26-ene."
   },
   {
    "date": "2027-01-26",
    "label": "Reunión de Política Monetaria del Banco Central de Chile (TPM)",
    "kind": "macro",
-   "info": "Reunión del 25-26 ene (calendario BCCh). Viene del alza sorpresiva de 25pb a 4,75% del 15-dic con tono duro (Portal Innova, 15/12/2026). Consenso aún no verificado; más alzas presionarían consumo y costo de deuda."
+   "info": "Reunión del 25-26 ene (calendario BCCh). La Encuesta de Operadores Financieros espera un alza de 25pb, de 4,75% a 5% (DF, 30/12/2026). Más tasa presionaría el consumo y el costo de la deuda."
   },
   {
    "date": "2027-02-04",
    "label": "Resultados 4T26 / año 2026 (fecha estimada)",
    "kind": "earnings",
-   "info": "Fecha estimada, no confirmada (stockanalysis.com). Se mirará el EBITDA frente a la guía de US$1.815M, el margen en Chile y la deuda neta/EBITDA (3,8x en 3T26). La gerencia habló de tendencia positiva en 4T26 (llamada del 6/11/2026). Sin consenso numérico verificado."
+   "info": "Fecha estimada, no confirmada (stockanalysis.com, 30/12/2026). Se mirará el EBITDA frente a la guía de US$1.815M, el margen en Chile y la deuda neta/EBITDA (3,8x en 3T26). Sin consenso trimestral verificado."
   }
  ],
  "sections": {
-  "resumen": "Cencosud cerró el 24-dic en $1.559 (+0,65% día, -4,1% semana), pegada a su mínimo de 52 semanas y -46% en el año. El 3T26 volvió a la utilidad (US$23M), pero el EBITDA ajustado cayó 5,2% y la deuda neta/EBITDA está en 3,8x, sobre la meta de 3,0x. La gerencia ve un 4T26 positivo; el CFO señaló que Brasil ya aprobó St. Marche, con cierre esperado al 1T27. Está barata frente a su historia, pero el precio no muestra piso: conviene esperar estabilización o el 4T26.",
-  "fundamental": "- HECHO: 3T26 con ingresos +9,2% y EBITDA ajustado CLP 295.692M (-5,2%, margen 6,8%) por mayores gastos en Chile (comunicado 3T26; La Tercera, 5/11/2026).\n- HECHO: utilidad 3T26 de US$23M (vs pérdida de US$16M); 9M26 US$64M, -65% (La Tercera, 5/11/2026).\n- HECHO: deuda neta/EBITDA 3,8x (3,7x sin hiperinflación); la meta sigue en 3,0x (CFO, llamada 3T26, 6/11/2026).\n- HECHO: a septiembre iba cerca del 60% de la guía de EBITDA US$1.815M (DF, 4/12/2026). LECTURA: cumplirla se ve muy exigente.\n- HECHO: el CEO dice que 2026 termina mejor de lo previsto, con más tráfico (Supermercado al Día, 14/12/2026).",
-  "valuacion": "- HECHO: P/E 22,1x y forward 9,1x (stockanalysis.com, 23/12/2026); P/B ~0,85x, referencia previa de dic-2026.\n- HECHO: target promedio CLP 2.219 con 'Hold' de 12 analistas (stockanalysis.com, 23/12/2026), +43% sobre el precio.\n- HECHO: BICE $2.488 y BCI $2.400, ambos sobreponderar (La Tercera, 19/10/2026), fijados con la acción en $1.857.\n- LECTURA: el forward bajo supone una fuerte recuperación de utilidades; si el margen no vuelve, la baratura es menor.",
-  "tecnico": "- $1.559: -6,9% vs SMA20, -9,5% vs SMA50 y -23,8% vs SMA200 (TradingView, 24/12/2026).\n- RSI 35,3 y MACD -40,7 bajo su señal -27,8: el momentum sigue vendedor.\n- Percentil 1 año 1,9; drawdown máximo -51,6%; volatilidad 30d 54%.\n- -10,2% vs ECH en 30 días; volumen 0,37x el promedio, en una semana de poca liquidez.\n- LECTURA: la leve alza del 24-dic no basta para declarar un piso.",
-  "catalizadores": "**Catalizadores:**\n- Estrategia 2027, a presentar en enero (CEO, 14/12/2026; sin día confirmado).\n- Resultados 4T26 (~4-feb-2027): margen en Chile y deuda.\n- Cierre de St. Marche, esperado al 1T27 (CFO, 6/11/2026).\n- Makro Colombia (US$158M): en revisión de la SIC desde agosto (La República, ago-2026); no se halló aprobación al 23-dic.\n\n**Riesgos (por materialidad):**\n- Margen en Chile: costos logísticos, de personal y seguridad (CFO, 6/11/2026).\n- Apalancamiento sobre la meta, con TPM al alza.\n- Argentina: supermercados de cadena -3,7% a/a en noviembre (Scentia vía El Argentino, 22/12/2026).\n- Fallo del TDLC por colusión del pollo (Emol, 27/11/2026).",
-  "sentimiento": "- HECHO: en noviembre Credicorp la sacó de su cartera recomendada e Itaú bajó su ponderación de 10% a 5% (Rio Times/DF, dic-2026).\n- HECHO: el consenso de 12 analistas es 'Hold' (stockanalysis.com, 23/12/2026).\n- HECHO: el CFO señaló que los márgenes actuales no son estructurales (llamada 3T26, 6/11/2026).\n- LECTURA: el pesimismo es alto y sirve como señal contraria moderada, pero el mercado pide evidencia de ejecución.",
-  "conclusion": "Esperar gatillo, confianza media. El castigo es grande, pero la deuda de 3,8x y el margen en Chile justifican cautela. El precio está apenas sobre el nivel de invalidación de $1.550: un cierre semanal debajo anula la zona de compra y obliga a reevaluar. Gatillos: recuperar $1.690 con volumen y un 4T26 con margen al alza."
+  "resumen": "Cencosud marcó $1.541 el 29-dic (-46,8% en el año) y cerró 2026 el 30-dic en $1.553, junto a su mínimo de 52 semanas. El 3T26 volvió a la utilidad, pero el EBITDA ajustado cayó y la deuda supera la meta. El desempleo mejor de lo previsto ayuda; el mercado espera otra alza de tasa en enero. Está barata frente a su historia, pero sin piso confirmado: conviene esperar un gatillo (precio, plan 2027 o 4T26).",
+  "fundamental": "- HECHO: 3T26 con ingresos +9,2% y EBITDA ajustado CLP 295.692M (-5,2%, margen 6,8%) por mayores gastos en Chile; utilidad US$23M (comunicado 3T26; La Tercera, 5/11/2026).\n- HECHO: deuda neta/EBITDA 3,8x frente a una meta de 3,0x (llamada 3T26, 6/11/2026).\n- HECHO: a septiembre llevaba cerca del 60% de la guía de EBITDA 2026 de US$1.815M (DF, 4/12/2026). LECTURA: cumplirla se ve muy exigente.\n- HECHO: el CEO dice que el año termina mejor de lo previsto, con más clientes y tráfico (DF, 14/12/2026).\n- Laguna: no se verificaron provisiones ni participación de mercado en Argentina del 3T26.",
+  "valuacion": "- HECHO: P/E 22,2x, forward 8,9x y P/B 0,79x (stockanalysis.com, 30/12/2026).\n- HECHO: target promedio CLP 2.219, 'Hold', 12 analistas (stockanalysis.com, 30/12/2026): +44% sobre $1.541.\n- HECHO: BICE $2.488 y BCI $2.400, ambos sobreponderar, fijados con la acción en $1.857 (La Tercera, 19/10/2026).\n- LECTURA: el forward supone una fuerte recuperación de utilidades; si el margen no vuelve, la baratura es menor.",
+  "tecnico": "- $1.541: -7,4% vs SMA20 (1.664), -9,9% vs SMA50 y -24,3% vs SMA200 (TradingView, 29/12/2026).\n- RSI 34,7 y MACD -48,6 bajo su señal -34,8: el momentum sigue vendedor.\n- Percentil 1 año 1,2; drawdown máximo -51,8%; volatilidad 30d 53,7%.\n- -4,0% vs ECH en 30 días; volumen 1,14x el promedio.\n- LECTURA: hay señales incipientes de piso (RSI más alto que el 23-dic con precio más bajo), aún sin confirmación; el 30-dic subió 0,8% (stockanalysis.com).",
+  "catalizadores": "**Catalizadores:**\n- Estrategia 2027, a anunciar en enero, sin día confirmado (DF, 14/12/2026).\n- Resultados 4T26 (~4-feb-2027, estimado): margen en Chile y deuda.\n- Cierre de St. Marche, esperado al 1T27 (CFO, 6/11/2026).\n- Makro Colombia (US$158M): requiere aprobación de la SIC; no se halló resolución al 30-dic.\n\n**Riesgos (por materialidad):**\n- Margen y demanda en Chile: costos altos (CFO, 6/11/2026) y supermercados de la RM -2,7% en noviembre (CNC, dic-2026).\n- Apalancamiento sobre la meta, con TPM al alza.\n- Argentina: supermercados de cadena -3,7% a/a en noviembre (Scentia, dic-2026).\n- Colusión del pollo: el TDLC ordenó compensar unos $35.500M (Chilevisión, nov-2026); Cencosud recurrió a la Corte Suprema (The Clinic, 30/12/2026).",
+  "sentimiento": "- HECHO: en noviembre Credicorp la sacó de su cartera recomendada e Itaú bajó su ponderación de 10% a 5% (Rio Times, 4/12/2026).\n- HECHO: el consenso sigue en 'Hold' (stockanalysis.com, 30/12/2026).\n- HECHO: fue la mayor caída a 12 meses en el tablero de cierre del 30-dic (Rio Times, 30/12/2026).\n- LECTURA: el pesimismo alto es una señal contraria moderada, pero el mercado pide ejecución. No se revisaron transacciones de insiders.",
+  "conclusion": "Score 57/100: Esperar gatillo, confianza media. El castigo es grande y la valorización baja, pero la deuda y el margen en Chile justifican cautela. El cierre semanal en $1.553 apenas respetó la invalidación de $1.550; un cierre semanal debajo obliga a reevaluar. Gatillos: recuperar $1.690 con volumen y un 4T26 con mejor margen."
  },
  "scores": {
   "tecnica": {
-   "score": 32,
-   "just": "Pegada al mínimo de 52 semanas, bajo todas las medias y rezagada frente a ECH. El rebote mínimo del 24-dic no cambia la estructura."
+   "score": 35,
+   "just": "Bajo todas las medias y junto al mínimo anual. Asoman divergencia de RSI y un soporte en torno a $1.550, sin reconquista de medias."
   },
   "fundamental": {
    "score": 45,
-   "just": "Ventas y utilidad trimestral mejoran, pero el EBITDA cae, los 9M van -65% y la deuda neta/EBITDA de 3,8x supera la meta."
+   "just": "Ventas y utilidad trimestral mejoran, pero el EBITDA cae, la guía se ve exigente y la deuda neta/EBITDA de 3,8x supera la meta."
   },
   "sentimiento": {
-   "score": 62,
-   "just": "Recortes de carteras, 'Hold' y mínimos anuales con gerencia que ve un 4T26 positivo: lectura contraria favorable, sin capitulación confirmada."
+   "score": 63,
+   "just": "Recortes de carteras, 'Hold' y peor desempeño anual: lectura contraria favorable, sin capitulación confirmada."
   },
   "riesgo": {
-   "score": 45,
-   "just": "Negocio defensivo, pero apalancamiento sobre la meta, Argentina y ejecución de adquisiciones pesan. El drawdown ya ocurrido no se castiga."
+   "score": 44,
+   "just": "Consumo esencial, pero apalancamiento, tasas al alza, Argentina, el fallo del pollo y la ejecución de adquisiciones pesan."
   },
   "conviccion": {
    "score": 50,
-   "just": "Hay upside al consenso y tesis falsable en el 4T26 (margen y deuda), pero sin piso confirmado."
+   "just": "Hay upside al consenso y una tesis falsable en el 4T26 (margen y deuda), pero sin piso confirmado."
   }
  },
  "sources": [
@@ -96,46 +96,50 @@
   "La Tercera - 'Cencosud logra dar vuelta números rojos en el tercer trimestre' (5-nov-2026)",
   "La Tercera - 'Cencosud es la segunda acción Ipsa que más cae en el año' (19-oct-2026)",
   "DF - 'Las dudas que Cencosud deberá resolver en su próximo Cenco Day' (4-dic-2026)",
+  "DF - 'CEO de Cencosud: estamos terminando de mejor forma' (14-dic-2026)",
   "Rio Times - 'Cencosud Shares Down 39.8%' (4-dic-2026)",
-  "Supermercado al Día - 'Cencosud cierra 2026 mejor de lo previsto' (14-dic-2026)",
-  "El Argentino - Consumo masivo Scentia noviembre (22-dic-2026)",
-  "Emol - TDLC colusión del pollo (27-nov-2026)",
-  "stockanalysis.com - Cencosud: precio, múltiplos, consenso (23-dic-2026)",
-  "Banco Central de Chile - Calendario de Política Monetaria 2027",
-  "Federal Reserve - Calendario FOMC 2027 revisado (12-nov-2026)",
-  "TradingView - Técnico Cencosud (24-dic-2026)",
+  "Rio Times - 'Chile Stocks Rise 0.66% as Jobless Rate Falls' (30-dic-2026)",
+  "stockanalysis.com - Cencosud: precio, rango, múltiplos, consenso (30-dic-2026)",
+  "TradingView - Técnico Cencosud (29-dic-2026)",
+  "BioBioChile / El Mostrador - Desempleo INE sep-nov 9,7% (30-dic-2026)",
+  "DF - 'Operadores financieros esperan una nueva alza de tasa en enero' (30-dic-2026)",
+  "Encuesta de Expectativas Económicas BCCh de diciembre, vía economiaentresminutos.cl (consultada 30-dic-2026)",
+  "CNC - Ventas presenciales del comercio en la RM, noviembre (dic-2026)",
+  "La Nación (Argentina) - Supermercados INDEC y Scentia (28-dic-2026)",
+  "Chilevisión - Compensaciones por colusión del pollo (nov-2026)",
+  "The Clinic - Cencosud y Walmart acuden a la Corte Suprema (30-dic-2026, titular)",
   "La República (Colombia) - revisión de la SIC a la compra de Makro (ago-2026)",
-  "Calendario económico del dashboard (desempleo INE e IMACEC, dic-2026)"
+  "Banco Central de Chile - Calendario de Política Monetaria 2027"
  ],
  "opportunity": {
   "cats": {
    "valuacion_hist": {
-    "score": 70,
-    "just": "Percentil 2 del año, -52% desde el máximo de 52 semanas y P/B bajo 1x: barata frente a sí misma."
+    "score": 72,
+    "just": "Percentil 1 del año, -52% desde el máximo de 52 semanas y P/B 0,79x: barata frente a sí misma."
    },
    "calidad": {
     "score": 43,
-    "just": "Consumo esencial y marcas fuertes, con márgenes presionados, deuda neta/EBITDA 3,8x y exposición a Argentina."
+    "just": "Consumo esencial y marcas fuertes, con márgenes presionados, deuda de 3,8x y exposición a Argentina."
    },
    "asimetria": {
     "score": 53,
-    "just": "Unos +43% al consenso, contra un soporte no probado bajo $1.550; los targets pueden seguir bajando."
+    "just": "Cerca de +44% al consenso, contra un soporte frágil en torno a $1.520-1.550; los targets pueden seguir bajando."
    },
    "catalizadores": {
     "score": 52,
-    "just": "Estrategia 2027 en enero, 4T26 en febrero y cierre de St. Marche al 1T27; el desapalancamiento no tiene plazo fijo."
+    "just": "Plan 2027 en enero, 4T26 en febrero y St. Marche al 1T27; el desapalancamiento no tiene plazo fijo."
    },
    "contrarian": {
     "score": 60,
-    "just": "Pesimismo alto y recortes de carteras con ventas recuperándose; la caída del EBITDA impide llamarlo extremo injustificado."
+    "just": "Pesimismo alto y CEO que ve un mejor cierre; la caída del EBITDA impide llamarlo extremo injustificado."
    }
   },
   "plan": {
    "recomendacion": "Esperar gatillo",
-   "zona_compra": "CLP 1.550-1.690, solo tras estabilizarse (sin cierre semanal bajo 1.550 y recuperando la SMA20, ~1.674)",
-   "invalidacion": "Cierre semanal bajo CLP 1.550 (precio actual 1.559, a prueba) o 4T26 sin mejora de margen ni de deuda",
+   "zona_compra": "CLP 1.550-1.690, solo tras estabilizarse (sin cierre semanal bajo 1.550 y recuperando la SMA20, ~1.664)",
+   "invalidacion": "Cierre semanal bajo CLP 1.550 (último cierre semanal 1.553, a prueba) o 4T26 sin mejora de margen ni de deuda",
    "gatillos": [
-    "Cierre sobre CLP 1.690 (sobre la SMA20, ~1.674) con volumen",
+    "Cierre sobre CLP 1.690 (sobre la SMA20, ~1.664) con volumen",
     "4T26 con margen en Chile al alza y deuda neta/EBITDA bajo 3,8x",
     "Plan 2027 con metas de desapalancamiento y disciplina de capex"
    ],
@@ -146,69 +150,69 @@
  },
  "perfil": "Cencosud es un operador retail multiformato con presencia en Chile, Argentina, Brasil, Perú, Colombia y Estados Unidos, con un portafolio que abarca supermercados (Jumbo, Santa Isabel, Disco, Vea), formatos de descuento (Don Salva), mejoramiento del hogar (Easy), tiendas por departamento y servicios financieros (Paris), centros comerciales (Costanera Center, Unicenter) y formatos mayoristas (Spid35, Makro). Chile es el mercado ancla, con la mayor contribución a ingresos y márgenes históricamente de doble dígito en supermercados, aunque expuesto a ciclos de intensa competencia promocional. Argentina aporta crecimiento volátil, afectado por inflación, tipo de cambio y ajustes contables por hiperinflación (NIC 29/21), pero con sinergias crecientes tras la integración de Makro. La compañía ha buscado expandirse regionalmente mediante adquisiciones como St. Marche (supermercados premium en Brasil) y Makro Colombia, ambas sujetas a aprobaciones regulatorias. El negocio combina defensividad (consumo esencial) con sensibilidad a tipo de cambio, inflación regional y competencia de precios.",
  "technical": {
-  "price": 1559,
-  "change_1d_pct": 0.65,
-  "change_1w_pct": -4.06,
-  "rsi": 35.3,
-  "macd": -40.6578,
-  "macd_signal": -27.7656,
-  "sma20": 1673.98,
-  "sma50": 1723.138,
-  "sma200": 2046.5825,
-  "ema12": 1633.6678,
-  "ema26": 1674.3256,
-  "pct_vs_sma20": -6.87,
-  "pct_vs_sma50": -9.53,
-  "pct_vs_sma200": -23.82,
-  "volume_today": 1099927,
-  "volume_avg20": 3003503.0,
-  "volume_ratio": 0.37,
-  "volatility_30d": 54.17,
-  "sharpe": -1.13,
-  "sortino": -0.9,
-  "max_drawdown_1y": -51.59,
-  "price_percentile_1y": 1.9,
-  "vs_benchmark_30d_pct": -10.22,
-  "perf_1m_pct": -7.42,
-  "perf_ytd_pct": -46.13
+  "price": 1541,
+  "change_1d_pct": 0.72,
+  "change_1w_pct": -1.15,
+  "rsi": 34.7,
+  "macd": -48.6348,
+  "macd_signal": -34.8435,
+  "sma20": 1664.275,
+  "sma50": 1709.83,
+  "sma200": 2035.949,
+  "ema12": 1605.916,
+  "ema26": 1654.5508,
+  "pct_vs_sma20": -7.41,
+  "pct_vs_sma50": -9.87,
+  "pct_vs_sma200": -24.31,
+  "volume_today": 3159890,
+  "volume_avg20": 2775370.0,
+  "volume_ratio": 1.14,
+  "volatility_30d": 53.74,
+  "sharpe": -1.02,
+  "sortino": -0.82,
+  "max_drawdown_1y": -51.84,
+  "price_percentile_1y": 1.2,
+  "vs_benchmark_30d_pct": -4.02,
+  "perf_1m_pct": -5.5,
+  "perf_ytd_pct": -46.75
  },
  "risk": {
-  "volatility_30d": 54.17,
-  "sharpe": -1.13,
-  "sortino": -0.9,
-  "max_drawdown_1y": -51.59,
-  "n_days": 388,
+  "volatility_30d": 53.74,
+  "sharpe": -1.02,
+  "sortino": -0.82,
+  "max_drawdown_1y": -51.84,
+  "n_days": 391,
   "window": 30
  },
  "benchmark": {
   "ticker": "CBOE:ECH",
   "label": "ECH (proxy Chile/IPSA)",
-  "relative_performance_30d": -10.22,
-  "relative_performance_ytd": -31.3,
-  "price_percentile_1y": 1.9,
+  "relative_performance_30d": -4.02,
+  "relative_performance_ytd": -30.56,
+  "price_percentile_1y": 1.2,
   "partial": false
  },
  "sourcesMeta": {
   "price": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "rsi_macd": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "smas_volume": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "benchmark": {
    "origin": "TradingView scanner",
    "symbol": "CBOE:ECH",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "risk_metrics": {
    "origin": "data/history/CENCOSUD.json",
-   "n_days": 388
+   "n_days": 391
   }
  },
  "metricChanges": [
@@ -249,17 +253,19 @@
   }
  ],
  "trend": {
-  "piso": 1,
+  "piso": 3,
   "techo": 0,
   "max": 7,
   "senales_piso": [
-   "divergencia RSI alcista"
+   "divergencia RSI alcista",
+   "histograma MACD girando al alza",
+   "secado del volumen vendedor"
   ],
   "senales_techo": []
  },
  "change": {
-  "day": 0.65,
-  "week": -4.06
+  "day": 0.72,
+  "week": -1.15
  },
- "reportDate": "25 de diciembre de 2026"
+ "reportDate": "30 de diciembre de 2026"
 }

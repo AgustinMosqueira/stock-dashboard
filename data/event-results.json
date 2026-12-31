@@ -1,14 +1,50 @@
 [
-  {
-    "ticker": "USD/CLP",
-    "date": "2026-12-23",
-    "label": "Informe Mensual de Derivados BCCh (SIID, noviembre)",
-    "result": "RESULTADO: publicado. La posición NDF neta vendedora de los bancos a no residentes subió a US$23.368M (oct: US$18.122M), es decir, los no residentes ampliaron sus compras netas de dólares a futuro (BCCh/SIID, 23-dic-2026). Sin consenso previo; el dato es anterior al alza de TPM del 15-dic."
-  },
-  {
-    "ticker": "BTC/USD",
-    "date": "2026-12-25",
-    "label": "Vencimiento trimestral de opciones en Deribit",
-    "result": "RESULTADO: vencieron ~195.000 BTC (~US$9.000-9.600M) a las 08:00 UTC, con max pain estimado en $60.000. El precio se sostuvo cerca de $49.900 tras la liquidación y superó $50.000 (~+4% en 24h), sin la sacudida bajista temida (FX Leaders/CryptoTicker, 25-dic-2026)."
-  }
+ {
+  "ticker": "HDSY",
+  "date": "2026-12-28",
+  "label": "BoJ: resumen de opiniones de la reunión de diciembre",
+  "result": "RESULTADO: predominó el apoyo a seguir subiendo tasas por el riesgo del yen débil, con división sobre el ritmo y sin calendario (Minkabu, 28-dic-2026). Sin consenso previo. USD/JPY llegó a 162,43 (+0,31%), máximo desde el 30-jul (TradingKey, 28-dic-2026)."
+ },
+ {
+  "ticker": "MSTR",
+  "date": "2026-12-28",
+  "label": "Próximo 8-K semanal de BTC / ATM (lunes, fecha inferida)",
+  "result": "RESULTADO: se publicó; sin compras ni ventas de BTC (855.000) vs +1.500 la semana previa. Vendió 4,87M acciones MSTR ($300M): $242,6M a recompra de STRC y $57,4M a caja. MSTR cerró el 29-dic en $62,61 (-1,56% diario)."
+ },
+ {
+  "ticker": "MU",
+  "date": "2026-12-28",
+  "label": "Fecha de registro del dividendo trimestral ($0,15)",
+  "result": "RESULTADO: fecha de registro cumplida para el dividendo anunciado de $0,15 (pago previsto 13-ene-2027); evento sin cifra esperada. La acción cayó 1,83% ese día, en un contexto de noticia sobre CXMT, no atribuible al dividendo (FinanceFeeds, dic-2026)."
+ },
+ {
+  "ticker": "BTC/USD",
+  "date": "2026-12-30",
+  "label": "Minutas del FOMC (reunión del 8-9 dic)",
+  "result": "RESULTADO: tono restrictivo: casi todos ven apropiadas más alzas y un par abre la puerta a alzas mayores (no hay consenso numérico para minutas). BTC siguió en ~$48.300 al publicarse (CoinMarketCap, 30-dic) y más de dos horas después subió hasta ~$49.800 sin catalizador claro (FX Leaders)."
+ },
+ {
+  "ticker": "CENCOSUD",
+  "date": "2026-12-30",
+  "label": "Chile: desempleo trimestre sep-nov (INE)",
+  "result": "RESULTADO: desempleo 9,7% vs 9,9% esperado y 10,0% previo, aunque +1,3 pts en 12 meses (INE vía BioBio y Rio Times, 30/12/2026). Cencosud cerró +0,8% en $1.553 y el IPSA +0,66%; no se puede atribuir el alza solo al dato."
+ },
+ {
+  "ticker": "CLSK",
+  "date": "2026-12-30",
+  "label": "Minutas del FOMC (reunión del 8-9 dic)",
+  "result": "RESULTADO: casi todos los participantes ven apropiadas más alzas y la desinflación estancada; algunos admiten pasos mayores a 25 pb; FedWatch da 85% a un alza en enero (Cointelegraph, 30-dic-2026). BTC quedó plano cerca de $48.500; CLSK cerró -7,06% en $4,74 (StockAnalysis), sin poder atribuirlo solo a las minutas."
+ },
+ {
+  "ticker": "MSTR",
+  "date": "2026-12-30",
+  "label": "Minutas del FOMC (reunión del 8-9 dic)",
+  "result": "RESULTADO: tono restrictivo; casi todos ven riesgos de inflación al alza y apuntan a más endurecimiento. BTC superó $49.000 y volvió a ~$48.200; Nasdaq -1,4% y S&P -1,2% al momento del reporte (CoinDesk). MSTR cerró en $62,42 (-0,3%, Massive)."
+ },
+ {
+  "ticker": "USD/CLP",
+  "date": "2026-12-30",
+  "label": "Chile: desempleo trimestre sep-nov (INE)",
+  "result": "RESULTADO: 9,7% vs 9,9% esperado y 10,0% en ago-oct (INE, 30-dic-2026); 1,3 puntos sobre un año antes. Mejor que el consenso; no verifiqué una reacción cambiaria atribuible al dato."
+ }
 ]

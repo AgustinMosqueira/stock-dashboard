@@ -4,207 +4,217 @@
  "statsList": [
   [
    "Precio",
-   "$760.19 (24-dic-2026)"
+   "$712.35 (29-dic-2026)"
   ],
   [
    "Rango 52 sem.",
-   "$221,69 (17-dic-2025) – $1.255,00 (25-jun-2026) (StockAnalysis/Investing.com, dic-2026)"
+   "$284,18 – $1.255,00 (25-jun-2026) (The Motley Fool, 29-dic-2026)"
   ],
   [
    "Market cap",
-   "~$859.000M (estimación propia: ~1.130M de acciones × $760,19; acciones según Trefis/Google Finance, dic-2026)"
+   "~$805.000M (The Motley Fool, 29-dic-2026)"
   ],
   [
    "P/E (trailing y forward)",
-   "TTM ~6,9x (EPS no-GAAP ~$110,7) / ~4,4x sobre guía Q2 anualizada (cálculo propio con cifras de Micron; no es consenso)"
+   "TTM ~6,4x (EPS no-GAAP ~$110,7) / ~4,1x sobre guía Q2 anualizada (cálculo propio con cifras de Micron; no es consenso)"
   ],
   [
    "Target consenso",
-   "Media $1.333,59 (Moderate Buy, 39 Buy/6 Hold) (MarketBeat, 23-dic-2026)"
+   "Media $1.333,59 (Moderate Buy, 39 Buy/6 Hold) (MarketBeat, 27-dic-2026)"
   ],
   [
    "Próx. earnings",
-   "~fin de mar-2027 (Q2 FY2027, fecha no confirmada). Guía: ingresos $68.000M ±1.500M, EPS no-GAAP $43,50 ±1,00, margen ~87% (Micron, 17-dic-2026)"
+   "~fin de mar-2027 (Q2 FY2027, sin confirmar; estimaciones entre 17 y 30-mar). Guía: ingresos $68.000M ±1.500M, EPS no-GAAP $43,50 ±1,00, margen ~87% (Micron, 17-dic-2026)"
   ],
   [
    "Técnico (auto)",
-   "RSI 49.9 · MACD +7.41 / señal -0.90 (TradingView, 24-dic-2026)"
+   "RSI 44.8 · MACD +0.64 / señal +0.38 (TradingView, 29-dic-2026)"
   ]
  ],
  "events": [
   {
-   "date": "2026-12-28",
-   "label": "Fecha de registro del dividendo trimestral ($0,15)",
-   "kind": "corporate",
-   "info": "Dividendo de $0,15 por acción a accionistas registrados al cierre del 28-dic; pago el 13-ene-2027. MarketBeat indica ex-dividendo el mismo día. Impacto en precio marginal (Micron, 17-dic-2026; MarketBeat, 23-dic-2026)."
+   "date": "2027-01-01",
+   "label": "Entrada en vigor de la ley de controles de exportación de chips (fecha aproximada)",
+   "kind": "macro",
+   "info": "Trump anunció que no firmará la Export Controls Modernization Act y dejará que sea ley; se reporta vigencia hacia el 1-ene (CNBC, 27-dic-2026). China prometió contramedidas sin detallar instrumento (The Edge/Free Malaysia Today, 25-dic-2026). Riesgo: represalia que afecte a Micron."
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Empleo EE.UU. (NFP)",
+   "kind": "macro",
+   "time": "10:30",
+   "info": "Informe de diciembre, 8:30 ET (calendario BLS). No verifiqué consenso. Pesa porque las actas de la Fed apuntan a más alzas en 2027 (Yahoo Finance, 30-dic-2026) y MU es de beta alta."
   },
   {
    "date": "2027-01-27",
    "label": "Reunión del FOMC (decisión de tasas)",
    "kind": "macro",
    "time": "16:00",
-   "info": "Reunión del 26-27 ene según calendario de la Fed (comunicado 12-nov-2026). No verifiqué probabilidades de mercado; pesa en MU por su alta volatilidad y sensibilidad al apetito por riesgo."
+   "info": "Reunión del 26-27 ene (calendario Fed, 12-nov-2026). Las actas de diciembre muestran que casi todos ven nuevas alzas graduales; el dot plot proyecta 2-3 en 2027 (Yahoo Finance, 30-dic-2026)."
   },
   {
    "date": "2027-03-30",
    "label": "Earnings Q2 FY2027 (fecha aproximada, no confirmada)",
    "kind": "earnings",
-   "info": "Guía propia: ingresos $68.000M ±1.500M, EPS no-GAAP $43,50 ±1,00, margen bruto ~87%; consenso previo a la guía ~$67.400M / $42,21 (Micron, 17-dic-2026; Investing.com, 18-dic-2026). Foco: margen, precios y HBM4."
+   "info": "Guía: ingresos $68.000M ±1.500M, EPS no-GAAP $43,50 ±1,00, margen ~87% (Micron, 17-dic-2026). Fecha estimada por Investing.com/TipRanks; otras fuentes indican 17 o 24-mar. Foco: margen, precios y HBM4."
   }
  ],
  "sections": {
-  "resumen": "Micron cerró el 24-dic en $760,19 (-5,73% en la semana), pese a un Q1 FY27 récord y guía sobre consenso (Micron, 17-dic-2026). Pesan el temor a un techo de precios, la competencia de CXMT (Nikkei Asia, 15-dic-2026) y la venta de chips del 22-dic. Los múltiplos son bajos (~4,4x sobre la guía anualizada, cálculo propio), propios de un mercado que descuenta el fin del ciclo. La señal sigue en Acumular en zona, con tramos pequeños: volatilidad ~118% y precios de memoria desacelerando.",
-  "fundamental": "- HECHO: Q1 FY27 ingresos $63.610M (consenso ~$62.160M), EPS no-GAAP $39,93 vs $38,44 y margen bruto 87,0% (Micron 8-K; Investing.com, 17/18-dic-2026).\n- HECHO: flujo operativo $48.250M, FCF ajustado $36.520M y recompra ampliada en $36.000M (Micron 8-K, 17-dic-2026).\n- HECHO: 26 contratos take-or-pay con $32.000M en depósitos (Yahoo Finance, 3-dic-2026); la gerencia dice que el mercado ya paga sobre sus techos (24/7 Wall St., 18-dic-2026).\n- HECHO: TrendForce proyecta DRAM convencional +3-8% en 1T27 (tras +10-15% en 4T26) y NAND 0 a -5% (TrendForce, 23-dic-2026).\n- LECTURA: el ciclo aún sube en DRAM, pero cada vez menos; con margen de ~87% queda poco espacio de expansión.",
-  "valuacion": "- HECHO: P/E TTM ~6,9x y ~4,4x sobre la guía Q2 anualizada (cálculo propio).\n- HECHO: consenso medio $1.333,59, +75% sobre el precio (MarketBeat, 23-dic-2026).\n- HECHO: tras el reporte, Morgan Stanley bajó su target a $1.000 desde $1.080 (CryptoBriefing, dic-2026) y TD Cowen a $1.200 desde $1.600 (MarketBeat, 18-dic-2026).\n- LECTURA: es un múltiplo de pico de ciclo; solo resulta barato si las utilidades de 2027 se sostienen más allá.",
-  "tecnico": "- Precio bajo SMA50 ($776) y SMA200 ($810), sobre SMA20 ($744); SMA50 aún bajo SMA200 (TradingView, 24-dic-2026).\n- RSI 49,9; MACD +7,41 sobre señal -0,90: momentum neutral a levemente positivo.\n- Volumen 0,42x el promedio (media sesión): la caída no muestra liquidación masiva.\n- Mes +13,6% (+10,0 puntos vs S&P 500), pero drawdown de 1 año -50,5% y volatilidad 30d ~118%.\n- LECTURA: recuperar $810 confirmaría mejora; perder $744 abre la zona de $700 y luego ~$600.",
-  "catalizadores": "**Catalizadores:**\n- Earnings Q2 FY27 (~fin de mar-2027): guía de $68.000M y margen ~87%.\n- Rampa de HBM4 a inicios de 2027 y HBM4E en muestras (Investing.com, 18-dic-2026).\n- Oferta ajustada: Micron espera DRAM más estrecha en 2027-28 que en 2026 (24/7 Wall St., 18-dic-2026).\n- MATCH Act: aprobada en el Congreso y sin firma confirmada; frenaría equipos para CXMT (NBC News, 22-dic-2026).\n\n**Riesgos (por materialidad):**\n- Giro del ciclo: alzas cada vez menores en 2027 y posibles bajas en 2028 (TrendForce, 23-dic-2026).\n- CXMT ganando participación (Nikkei Asia, 15-dic-2026).\n- Represalias de China a la MATCH Act (Business Standard, 22-dic-2026).\n- Ventas sectoriales violentas con volatilidad ~118%.",
-  "sentimiento": "- HECHO: el 22-dic el índice SOX cayó 4,6% en una venta amplia de chips (NBC News, 22-dic-2026).\n- HECHO: la directora Maryann Wright vendió 5.000 acciones (~$3,9M) entre el 21 y 23-dic (MarketBeat, 23-dic-2026); no hallé ventas del CEO en diciembre.\n- HECHO: Burry mantenía puts strike ~$500 a jun-2027 (Yahoo Finance, nov-2026).\n- LECTURA: sell-side aún alcista aunque recorta targets; hay cautela, no capitulación. En contrario, levemente favorable.",
-  "conclusion": "Negocio en récord y precio ~37% bajo su máximo de cierre ($1.213,56; StockAnalysis): la asimetría es atractiva, pero depende de que 2027 no sea el pico. Acumular escalonado entre $700 y $800, sin perseguir rebotes; invalidar con cierre semanal bajo ~$600, margen bajo 85% o guía bajo consenso. Score de oportunidad 70, señal Acumular en zona. Confianza: media."
+  "resumen": "Micron cerró el 30-dic en $698,22 (-1,98%), octava baja consecutiva (Seeking Alpha, 30-dic-2026). Pesan un TrendForce que proyecta menores alzas de DRAM y caída de NAND, la salida de CXMT de la lista militar del Pentágono y actas de la Fed más duras. El negocio sigue en récord y los múltiplos son bajos, propios de un mercado que descuenta el pico del ciclo. Señal: Acumular en zona, con tramos pequeños y sin asumir que el piso ya está.",
+  "fundamental": "- HECHO: Q1 FY27 ingresos $63.610M (consenso ~$62.160M), EPS no-GAAP $39,93 vs $38,44, margen bruto 87,0% (Micron 8-K; Investing.com, 17/18-dic-2026).\n- HECHO: FCF ajustado $36.520M, recompra ampliada en $36.000M y 26 contratos take-or-pay con $32.000M en depósitos (Micron, 17-dic; Yahoo Finance, 3-dic-2026).\n- HECHO: HBM de 2027 vendido con precio y volumen cerrados; HBM4E en muestras (Seoul Economic Daily/TrendAndTicker, 18-dic-2026).\n- HECHO: TrendForce ve en 1T27 DRAM convencional +3-8%, HBM +10-15% y NAND -3 a -8% (TrendForce, 29-dic-2026).\n- LECTURA: los contratos protegen 2027, pero un margen de ~85% o más depende de precios que ya desaceleran.",
+  "valuacion": "- HECHO: P/E TTM ~6,4x y ~4,1x sobre la guía anualizada (cálculo propio, a $712,35).\n- HECHO: el consenso medio implica +87% (MarketBeat, 27-dic-2026).\n- HECHO: en diciembre hubo recortes de target: Citi y Morgan Stanley a $1.000 (Benzinga/CryptoBriefing) y TD Cowen a $1.200 (MarketBeat, 18-dic-2026).\n- LECTURA: múltiplo de pico de ciclo; es barato solo si las utilidades de 2027 no colapsan en 2028.",
+  "tecnico": "- Precio bajo SMA20 ($750), SMA50 ($769) y SMA200 ($813) (TradingView, 29-dic-2026).\n- RSI 44,8 y MACD apenas sobre su señal: sin sobreventa ni giro.\n- Volumen 0,81x el promedio: baja persistente, sin liquidación masiva.\n- Mes +13,1% y +11,3 puntos vs S&P 500, pero drawdown de 1 año -50,5% y volatilidad ~119% (beta ~2,1).\n- LECTURA: perder $700 expone la zona de ~$600; recuperar $813 cambiaría el carácter.",
+  "catalizadores": "**Catalizadores:**\n- Earnings Q2 FY27 (~fin de mar-2027).\n- Rampa de HBM4 para Nvidia Vera Rubin y desarrollo de HBM4E a medida (TrendAndTicker, 18-dic-2026).\n- Controles de equipos a China: frenarían a CXMT, que depende de litografía DUV (vigencia reportada ~1-ene).\n- Recompra ampliada como soporte.\n\n**Riesgos (por materialidad):**\n- Giro del ciclo de precios en 2027-28.\n- CXMT: ~10% de DRAM (Counterpoint vía iPhone Wired, dic-2026); fuera de la lista 1260H (Federal Register, 29-dic). Apple busca usarla, sin acuerdo confirmado; las agencias federales requerirían waiver desde dic-2027.\n- Represalia de China (CNBC, 27-dic-2026).\n- SK Hynix inició producción masiva de HBM4E (TIKR, 27-dic-2026), presión para contratos 2028.",
+  "sentimiento": "- HECHO: ocho bajas seguidas; CXMT y TrendForce citados como causas (The Motley Fool, 29-dic-2026).\n- HECHO: la directora Wright vendió 5.000 acciones (~$3,9M) el 21-23 dic (Form 4, SEC).\n- HECHO: no hallé ventas del CEO Mehrotra en diciembre; vendió ~$32,8M en junio bajo plan 10b5-1 (Investing.com) y hubo más ventas en julio-agosto (Form 4).\n- LECTURA: sell-side aún alcista aunque recorta; el ánimo se enfría sin capitulación clara. En contrario, algo favorable.",
+  "conclusion": "Negocio en récord y acción ~42% bajo su máximo de cierre ($1.213,56), pero el mercado anticipa el pico y el precio aún no muestra piso. Acumular escalonado entre $600 y $720; invalidar con cierre semanal bajo ~$600, margen bajo 85% o guía bajo consenso. Score de oportunidad 71, señal Acumular en zona. Confianza: media."
  },
  "scores": {
   "tecnica": {
-   "score": 40,
-   "just": "Bajo SMA50 y SMA200, RSI neutral y MACD positivo pero débil. La semana (-5,73%) no confirma cambio de tendencia."
+   "score": 36,
+   "just": "Bajo SMA20, 50 y 200 tras ocho bajas. Solo el volumen vendedor contenido sugiere posible agotamiento; no hay mínimos crecientes ni divergencia verificada."
   },
   "fundamental": {
-   "score": 84,
-   "just": "Trimestre récord, guía sobre consenso, FCF ajustado $36.520M y contratos take-or-pay. Resta la ciclicidad y la desaceleración de precios prevista para 2027."
+   "score": 83,
+   "just": "Trimestre récord, FCF fuerte, HBM 2027 vendido y contratos take-or-pay. Resta la desaceleración de DRAM y la caída prevista de NAND."
   },
   "sentimiento": {
-   "score": 58,
-   "just": "Sell-side alcista con recortes de target, venta sectorial y venta de una directora. Sin euforia ni capitulación; lectura contraria levemente favorable."
+   "score": 61,
+   "just": "Enfriamiento claro, ventas de una directora y recortes de target con sell-side aún alcista. Leído en contrario es moderadamente favorable."
   },
   "riesgo": {
-   "score": 52,
-   "just": "Nota más alta = menor riesgo. Recompra sin dilución y múltiplo bajo dan margen; restan ciclo de memoria, capex, China y volatilidad ~118%."
+   "score": 50,
+   "just": "Nota alta = menor riesgo. Caja y recompra dan margen; restan ciclicidad, capex, CXMT, represalia china y volatilidad ~119%."
   },
   "conviccion": {
    "score": 64,
-   "just": "Target consenso +75% frente a -21% hasta ~$600. Tesis falsable: margen bajo 85% o guía Q3 bajo consenso en marzo."
+   "just": "Asimetría atractiva con tesis falsable: margen bajo 85% o guía Q3 bajo consenso en marzo la rompen."
   }
  },
  "sources": [
-  "StockAnalysis/Public.com (24-dic-2026) - cierre $760,19 y máximo histórico",
-  "Nikkei Asia (15-dic-2026) - precios pico y CXMT",
-  "24/7 Wall St. (18-dic-2026) - precios sobre techos de SCAs y oferta 2027-28",
-  "TrendForce (23-dic-2026) - precios de contrato 1T27",
   "Micron 8-K / press release Q1 FY27 (SEC EDGAR, 17-dic-2026) - resultados, guía, recompra y dividendo",
-  "Micron - Resultados Q4 y año fiscal 2026 (mfn.se/Finviz) - EPS no-GAAP FY26 $75,52",
-  "Investing.com (18-dic-2026) - consenso, HBM4",
-  "MarketBeat (23-dic-2026) - consenso de targets, ventas de Maryann Wright, dividendo",
-  "CryptoBriefing (dic-2026) - Morgan Stanley target $1.000",
-  "NBC News (22-dic-2026) - MATCH Act aprobada y caída del sector",
-  "Business Standard / Malay Mail (22-dic-2026) - ASML advierte sobre MATCH Act; respuesta de China",
-  "Yahoo Finance (abr-2026) - Micron impulsa controles a equipos para China",
-  "StockAnalysis (16-dic-2026) - acuerdo Apple-Micron $8.500M",
+  "Micron - Resultados Q4 y año fiscal 2026 (mfn.se/Finviz) - EPS no-GAAP FY26",
+  "Investing.com (18-dic-2026) - consenso previo",
   "Yahoo Finance/FinanceFeeds (3-dic-2026) - 26 SCAs, $32B depósitos",
-  "Yahoo Finance/Fool.com (nov-2026) - puts de Burry",
-  "Federal Reserve (12-nov-2026) - calendario FOMC 2027",
-  "Trefis / Google Finance (dic-2026) - acciones en circulación",
-  "TradingView (24-dic-2026) - datos técnicos"
+  "Seoul Economic Daily / TrendAndTicker (18-dic-2026) - HBM 2027, HBM4E, NVHBM",
+  "TrendForce vía FinanceFeeds (29-dic-2026) - precios 1T27",
+  "The Motley Fool (29-dic-2026) - racha, market cap, rango 52 sem.",
+  "Seeking Alpha / Yahoo Finance (30-dic-2026) - cierre $698,22",
+  "Yahoo Finance (30-dic-2026) - actas de la Fed",
+  "MarketBeat (27-dic-2026) - consenso de targets",
+  "Benzinga / CryptoBriefing / MarketBeat (dic-2026) - recortes de target",
+  "SEC EDGAR Form 4 (dic-2026) - ventas de Maryann Wright; (jul-oct 2026) Mehrotra",
+  "Investing.com (jun-2026) - venta de Mehrotra bajo 10b5-1",
+  "TIKR (27-dic-2026) - SK Hynix HBM4E",
+  "9to5Mac / Federal Register vía FinanceFeeds (28/29-dic-2026) - CXMT fuera de lista 1260H",
+  "iPhone Wired / Counterpoint (dic-2026) - cuota DRAM de CXMT",
+  "CNBC (27-dic-2026) - ley de exportación de chips y respuesta china",
+  "The Edge / Free Malaysia Today (25-dic-2026) - China promete contramedidas",
+  "BLS y Federal Reserve - calendarios 2027",
+  "TradingView (29-dic-2026) - datos técnicos"
  ],
  "opportunity": {
   "cats": {
    "valuacion_hist": {
-    "score": 76,
-    "just": "~6,9x TTM y ~4,4x sobre guía anualizada (cálculo propio): bajo, aunque típico de utilidades cerca del pico. Sin serie histórica verificada."
+    "score": 79,
+    "just": "~6,4x TTM y ~4,1x sobre guía anualizada (cálculo propio): bajo, aunque típico cerca de utilidades pico. Sin serie histórica verificada."
    },
    "calidad": {
     "score": 74,
-    "just": "Oligopolio con contratos take-or-pay, margen 87% y fuerte FCF; sigue siendo un negocio cíclico e intensivo en capex."
+    "just": "Oligopolio con contratos de largo plazo, margen 87% y fuerte FCF; sigue siendo cíclico e intensivo en capital."
    },
    "asimetria": {
-    "score": 71,
-    "just": "+75% al consenso ($1.333,59) vs -21% hasta la invalidación (~$600): ratio >3:1 nominal, rebajado por alta volatilidad y targets a la baja."
+    "score": 72,
+    "just": "+40% hasta los targets recortados (~$1.000) vs -16% hasta ~$600 (~2,5:1); el consenso medio daría más, pero está a la baja."
    },
    "catalizadores": {
-    "score": 60,
-    "just": "Earnings de marzo, rampa HBM4 y firma de la MATCH Act; los precios de memoria desaceleran en 2027."
+    "score": 55,
+    "just": "El hito decisivo (resultados) es recién a fin de marzo; antes pesan política de China, Fed y precios de memoria."
    },
    "contrarian": {
-    "score": 61,
-    "just": "Operación récord con acción ~37% bajo el máximo y venta sectorial; pesimismo parcial, sin extremo."
+    "score": 66,
+    "just": "Ocho bajas y ~42% bajo el máximo con resultados récord; pesimismo creciente, no extremo, y datos de precios que se moderan."
    }
   },
   "plan": {
    "recomendacion": "Acumular en zona",
-   "zona_compra": "$700-$800 (escalonado)",
+   "zona_compra": "$600-$720 (3 tramos)",
    "invalidacion": "Cierre semanal bajo ~$600, o margen bruto <85% / guía bajo consenso",
    "gatillos": [
-    "Recuperar y sostener SMA200 (~$810) con volumen",
+    "Fin de la racha bajista con mínimo creciente y volumen",
+    "Recuperar y sostener la SMA200 (~$813)",
     "Q2 FY27 con margen ≥87% y guía sobre consenso",
-    "Precios contractuales DRAM 1T27 al alza sin nuevos recortes de proyección"
+    "Sin represalia china que afecte a Micron"
    ],
    "horizonte": "6-18 meses",
-   "tamano": "Posición pequeña-media, en 3 tramos: volatilidad ~118% y drawdowns de -50%",
+   "tamano": "Posición pequeña-media: beta ~2,1, volatilidad ~119% y drawdowns de -50%",
    "confianza": "media"
   }
  },
  "perfil": "Micron es uno de los tres grandes fabricantes mundiales de memoria DRAM, NAND y HBM, junto a Samsung y SK Hynix, y compite crecientemente con el fabricante chino estatal CXMT. Vende principalmente a hyperscalers y fabricantes de GPU/servidores de IA (HBM para aceleradores de cómputo), a fabricantes de móviles y PC, y al sector automotriz/industrial. Sus ingresos dependen críticamente del ciclo de precios de memoria, un commodity con oferta concentrada y demanda muy volátil: los superciclos alcistas (como el actual, impulsado por infraestructura de IA) pueden revertirse abruptamente si la oferta se normaliza o si la demanda de datacenters se modera. Requiere capex muy intensivo (nuevas fabs y nodos de proceso cuestan decenas de miles de millones de dólares) con largos plazos de retorno. Está expuesta a riesgo geopolítico relevante: restricciones de EE.UU. a tecnología de litografía hacia China, posibles represalias chinas, y la carrera de CXMT por cerrar la brecha tecnológica y de capacidad, todo lo cual puede alterar la estructura de pricing global de la industria de memoria en los próximos años.",
  "technical": {
-  "price": 760.19,
-  "change_1d_pct": -1.41,
-  "change_1w_pct": -5.73,
-  "rsi": 49.9,
-  "macd": 7.4054,
-  "macd_signal": -0.9024,
-  "sma20": 744.0783,
-  "sma50": 776.2409,
-  "sma200": 810.0384,
-  "ema12": 767.5253,
-  "ema26": 760.1199,
-  "pct_vs_sma20": 2.17,
-  "pct_vs_sma50": -2.07,
-  "pct_vs_sma200": -6.15,
-  "volume_today": 15600932,
-  "volume_avg20": 37455067.0,
-  "volume_ratio": 0.42,
-  "volatility_30d": 118.43,
-  "sharpe": -0.66,
-  "sortino": -0.52,
+  "price": 712.35,
+  "change_1d_pct": -4.54,
+  "change_1w_pct": -6.29,
+  "rsi": 44.8,
+  "macd": 0.6378,
+  "macd_signal": 0.3757,
+  "sma20": 750.1382,
+  "sma50": 769.2115,
+  "sma200": 813.174,
+  "ema12": 756.2685,
+  "ema26": 755.6308,
+  "pct_vs_sma20": -5.04,
+  "pct_vs_sma50": -7.39,
+  "pct_vs_sma200": -12.4,
+  "volume_today": 28870841,
+  "volume_avg20": 35489290.0,
+  "volume_ratio": 0.81,
+  "volatility_30d": 118.66,
+  "sharpe": -0.67,
+  "sortino": -0.55,
   "max_drawdown_1y": -50.46,
-  "price_percentile_1y": 49.3,
-  "vs_benchmark_30d_pct": 9.96,
-  "perf_1m_pct": 13.56,
-  "perf_ytd_pct": 157.58
+  "price_percentile_1y": 44.1,
+  "vs_benchmark_30d_pct": 11.25,
+  "perf_1m_pct": 13.05,
+  "perf_ytd_pct": 141.37
  },
  "risk": {
-  "volatility_30d": 118.43,
-  "sharpe": -0.66,
-  "sortino": -0.52,
+  "volatility_30d": 118.66,
+  "sharpe": -0.67,
+  "sortino": -0.55,
   "max_drawdown_1y": -50.46,
-  "n_days": 389,
+  "n_days": 392,
   "window": 30
  },
  "benchmark": {
   "ticker": "SP:SPX",
   "label": "S&P 500",
-  "relative_performance_30d": 9.96,
-  "relative_performance_ytd": 149.54,
-  "price_percentile_1y": 49.3,
+  "relative_performance_30d": 11.25,
+  "relative_performance_ytd": 133.88,
+  "price_percentile_1y": 44.1,
   "partial": false
  },
  "sourcesMeta": {
   "price": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "rsi_macd": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "smas_volume": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "benchmark": {
    "origin": "TradingView scanner",
    "symbol": "SP:SPX",
-   "fetched_at": "2026-12-24T23:44:00-03:00"
+   "fetched_at": "2026-12-29T23:56:39-03:00"
   },
   "risk_metrics": {
    "origin": "data/history/MU.json",
-   "n_days": 389
+   "n_days": 392
   }
  },
  "metricChanges": [
@@ -238,15 +248,17 @@
   }
  ],
  "trend": {
-  "piso": 0,
+  "piso": 1,
   "techo": 0,
   "max": 7,
-  "senales_piso": [],
+  "senales_piso": [
+   "secado del volumen vendedor"
+  ],
   "senales_techo": []
  },
  "change": {
-  "day": -1.41,
-  "week": -5.73
+  "day": -4.54,
+  "week": -6.29
  },
- "reportDate": "25 de diciembre de 2026"
+ "reportDate": "30 de diciembre de 2026"
 }
