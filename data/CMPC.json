@@ -4,7 +4,7 @@
  "statsList": [
   [
    "Precio",
-   "$909,0 CLP (29-dic-2026)"
+   "$923,0 CLP (30-dic-2026)"
   ],
   [
    "Rango 52 sem.",
@@ -28,7 +28,7 @@
   ],
   [
    "Técnico (auto)",
-   "RSI 44.4 · MACD -10.17 / señal -5.61 (TradingView, 29-dic-2026)"
+   "RSI 49.8 · MACD -8.62 / señal -6.21 (TradingView, 30-dic-2026)"
   ]
  ],
  "events": [
@@ -36,13 +36,15 @@
    "date": "2027-01-04",
    "label": "Chile: IMACEC de noviembre",
    "kind": "macro",
-   "info": "Fecha inferida (primer día hábil del mes; el calendario consultado no muestra el día). Octubre cayó -1,7% anual (BCCh, 1-dic-2026). Sin consenso hallado para noviembre; impacto en CMPC acotado, por ser exportadora."
+   "time": "08:30",
+   "info": "Octubre cayó -1,7% anual. Las proyecciones van de -0,3% a +0,7% y la mediana de la encuesta del BCCh es 0% (La Tercera, 31/12/2026). Impacto acotado en CMPC, por ser exportadora."
   },
   {
    "date": "2027-01-26",
    "label": "Reunión de Política Monetaria del Banco Central de Chile (TPM)",
    "kind": "macro",
-   "info": "RPM del 25-26 de enero (calendario BCCh). En diciembre subió la TPM 25 pb a 4,75% con un voto por 50 pb (BCCh, 15-dic-2026). Sin consenso verificado para enero."
+   "info": "RPM del 25-26 de enero (calendario BCCh). En diciembre subió la TPM 25 pb a 4,75% con un voto por 50 pb (BCCh, 15-dic-2026). Sin consenso verificado para enero.",
+   "time": "18:00"
   },
   {
    "date": "2027-01-27",
@@ -59,18 +61,18 @@
   }
  ],
  "sections": {
-  "resumen": "CMPC cerró en $909 el 29-dic (-36% YTD, percentil 5 del año), con un salto de 3,8% y volumen 1,7 veces el promedio. La fibra corta en China mejora tras las alzas de Suzano, pero la oferta nueva de 2027 limita el recorrido. El punto crítico es el balance: 4,23x deuda neta/EBITDA y BBB-/Baa3, al borde del grado de inversión. La empresa apunta a ~3x al 1T2027; Goldman proyecta 5,3x en 2027. El 28-ene dará la primera prueba. Esperar gatillo.",
-  "fundamental": "- HECHO: 3T26 con EBITDA ajustado de US$252M (-7% trimestral) y deuda neta de US$5.052M (llamada 3T26; El Fondo, 1/12/2026).\n- HECHO: desinversiones por US$955M; Argentina (US$170M) ya cerrada. Faltan Maule (US$365M) y Corrugados (US$420M) (El Fondo, 1/12/2026; Emol, 21/10/2026).\n- HECHO: meta de US$300-400M de mayor caja y rentabilidad a 2030; Natureza (~US$4.600M) sigue sin decisión (El Fondo, 1/12/2026).\n- HECHO: el gerente general de Softys (~30% del EBITDA) saldrá en abril de 2027, sin sucesor (ad-hoc-news, 30/12/2026).\n- LECTURA: las ventas bajan deuda; falta que el EBITDA acompañe.",
-  "valuacion": "- HECHO: P/B ~0,23x y EV/EBITDA ~7,97x (stockanalysis.com, 30/12/2026).\n- HECHO: target promedio $1.184 y consenso 'Hold' de 13 analistas, ~30% sobre $909 (stockanalysis.com, 30/12/2026).\n- HECHO: MBI Sobreponderar con $1.790 (DF, 11/12/2026); Itaú BBA Subponderar con $1.030 (DF, 27/8/2026).\n- LECTURA: descuento severo sobre libros; por EV/EBITDA la ganga es menos clara mientras la deuda pese.",
-  "tecnico": "- HECHO: RSI 44,4; MACD -10,2 bajo su señal -5,6 (TradingView, 29/12/2026).\n- HECHO: -2,3% vs SMA20, -2,0% vs SMA50 y -12,3% vs SMA200.\n- HECHO: +3,8% en el día con volumen 1,73x; el 30-dic marcaba $923 a las 15:55 (Bloomberg Línea).\n- HECHO: el dashboard registra señales de piso 3/7: mínimos crecientes, giro del histograma MACD y base sobre el mínimo anual.\n- LECTURA: primer indicio de cambio de carácter; falta reconquistar la SMA50 (~$928) y sostenerla.",
-  "catalizadores": "**Catalizadores:**\n- Resultados 4T26 (28-ene-2027) con ruta visible hacia ~3x.\n- Cierre de Maule y Corrugados (1S2027, sujeto a aprobaciones).\n- Fibra corta en China a US$620-640/t a inicios de 2027, según Itaú BBA y XP (Portal Celulose, 10/12/2026).\n- Vuelta a outlook estable si se concretan las ventas, escenario que plantea JPMorgan (DF, 11/12/2026).\n\n**Riesgos (por materialidad):**\n- Pérdida del grado de inversión si el ratio sigue sobre 3,5x.\n- Celulosa a la baja en 2S2027: Sucuriú (3,5 Mt) y más oferta asiática (Portal Celulose, 10/12/2026).\n- Natureza: capex alto frente a un balance estrecho.\n- Relevo simultáneo en CMPC (30-abr) y Softys.",
+  "resumen": "CMPC cerró 2026 en $923 (30-dic; -34,7% en el año, percentil 7,7), con volumen 2,9 veces el promedio. La fibra corta mejora en China, pero la oferta nueva de 2027 limita el recorrido. El punto crítico es el balance: 4,23x deuda neta/EBITDA y BBB-/Baa3, al borde del grado de inversión. La empresa apunta a ~3x al 1T2027; Goldman proyecta 5,3x en 2027. El 28-ene dará la primera prueba. Esperar gatillo.",
+  "fundamental": "- HECHO: 3T26 con EBITDA ajustado de US$252M (-7% trimestral) y deuda neta de US$5.052M (llamada 3T26; El Fondo, 1/12/2026).\n- HECHO: desinversiones por US$955M; Argentina (US$170M) ya cerrada. Faltan Maule (US$365M) y Corrugados (US$420M), sujetos a la FNE (Emol, 16/11/2026; DF, 2026).\n- HECHO: meta de US$300-400M de mayor caja y rentabilidad a 2030; Natureza (~US$4.600M) sigue sin decisión (El Fondo, 1/12/2026).\n- HECHO: Suzano llevó la fibra corta en Asia a ~US$610-630/t en noviembre y anunció nuevas alzas en diciembre (Portal Celulose, 10/12/2026).\n- LECTURA: las ventas bajan deuda; falta que el EBITDA acompañe.",
+  "valuacion": "- HECHO: P/B ~0,23x y EV/EBITDA ~7,97x (stockanalysis.com, 30/12/2026).\n- HECHO: target promedio $1.184 y consenso 'Hold' de 13 analistas, ~28% sobre $923 (stockanalysis.com, 30/12/2026).\n- HECHO: MBI Sobreponderar con $1.790 (DF, 11/12/2026); Itaú BBA Subponderar con $1.030 (DF, 27/8/2026).\n- LECTURA: descuento severo sobre libros; por EV/EBITDA la ganga es menos clara mientras la deuda pese.",
+  "tecnico": "- HECHO: cierre de $923 (+1,5% día, +2,0% semana); RSI 49,8 y MACD -8,6 bajo su señal -6,2 (TradingView, 30/12/2026).\n- HECHO: -0,7% vs SMA20 (~929), -0,4% vs SMA50 (~927) y -10,8% vs SMA200.\n- HECHO: volumen 2,86x el promedio; en 30 días rinde en línea con ECH.\n- HECHO: señales de piso 3/7: mínimos crecientes, histograma MACD girando y base sobre el mínimo anual.\n- LECTURA: indicio de cambio de carácter; falta cerrar sobre las SMA20 y SMA50 (~$930) y sostenerlo.",
+  "catalizadores": "**Catalizadores:**\n- Resultados 4T26 (28-ene-2027) con ruta visible hacia ~3x.\n- Cierre de Maule y Corrugados (2027, sujeto a aprobaciones).\n- Fibra corta en China a US$620-640/t a inicios de 2027, según Itaú BBA y XP (Portal Celulose, 10/12/2026).\n- Vuelta a outlook estable si se concretan las ventas, escenario que plantea JPMorgan (DF, 11/12/2026).\n\n**Riesgos (por materialidad):**\n- Pérdida del grado de inversión si el ratio sigue sobre 3,5x.\n- Celulosa a la baja en 2S2027 por Sucuriú y más oferta asiática (Portal Celulose, 10/12/2026).\n- Natureza: capex alto frente a un balance estrecho.\n- Relevo de gerentes generales en CMPC y Softys en abril de 2027 (La Tercera, dic-2026).",
   "sentimiento": "- HECHO: corredoras divididas, de Subponderar (Itaú) a Sobreponderar (MBI), con consenso 'Hold'.\n- HECHO: Goldman proyecta 5,3x de deuda/EBITDA en 2027, muy sobre la guía de la empresa (DF, 11/12/2026).\n- HECHO: S&P bajó a BBB- (La Tercera, feb-2026), Fitch también (abr-2026) y Moody's puso Baa3 en perspectiva negativa (La Tercera, jun-2026).\n- LECTURA: pesimismo alto sin capitulación clara; moderada señal contraria. No se verificó la postura vigente de Credicorp ni BICE.",
-  "conclusion": "Esperar gatillo: compuesto de oportunidad 59, confianza media. La acción está barata sobre libros, la celulosa ayuda y asoman señales de piso, pero 4,23x y el rating al límite exigen pruebas. La tesis se valida si el 4T26 (28-ene) muestra el ratio bajando hacia 3x; se invalida con la pérdida del grado de inversión."
+  "conclusion": "Esperar gatillo: compuesto de oportunidad 58, confianza media. La acción está barata sobre libros, la celulosa ayuda y asoman señales de piso, pero 4,23x y el rating al límite exigen pruebas. La tesis se valida si el 4T26 (28-ene) muestra el ratio bajando hacia 3x; se invalida con la pérdida del grado de inversión."
  },
  "scores": {
   "tecnica": {
-   "score": 43,
-   "just": "Señales de piso (mínimos crecientes, base sobre el mínimo anual) y rebote con volumen 1,73x. Sigue bajo todas las medias y con MACD bajo su señal."
+   "score": 47,
+   "just": "Señales de piso 3/7 y cierre pegado a las SMA20 y SMA50 con volumen 2,86x. Aún bajo las medias y con MACD bajo su señal."
   },
   "fundamental": {
    "score": 44,
@@ -94,31 +96,33 @@
   "DF - La encrucijada de CMPC: Natureza contra el reloj (11-dic-2026)",
   "DF - Itaú BBA revisa acciones de celulosa y baja a CMPC (27-ago-2026)",
   "Portal Celulose - Celulose de fibra curta deve iniciar 2027 em alta (10-dic-2026)",
-  "ad-hoc-news - Empresas CMPC stock faces Softys CEO change (30-dic-2026)",
   "Emol - CMPC acuerda vender ~60 mil hectáreas forestales (21-oct-2026)",
   "Portal Frutícola - CMPC vende corrugados a Smurfit Westrock (24-sep-2026)",
   "La Tercera - CMPC a un escalón de perder el grado de inversión (feb-2026)",
   "La Tercera - La presión financiera sobre CMPC de cara a Natureza (2026)",
   "stockanalysis.com - CMPC múltiplos y consenso (consultado 30-dic-2026)",
-  "Bloomberg Línea - Cotización CMPC (30-dic-2026)",
   "Banco Central de Chile - Comunicado RPM diciembre 2026 (15-dic-2026)",
   "Banco Central de Chile - Calendario de política monetaria 2027; Imacec octubre 2026",
   "Advisor Perspectives - Fed's Interest Rate Decision (9-dic-2026)",
-  "TradingView - Técnico CMPC (29-dic-2026)"
+  "TradingView - Técnico CMPC (30-dic-2026)",
+  "La Tercera - Gonzalo Darraidou dejará Softys (dic-2026)",
+  "Emol - CMPC concreta venta forestal en Argentina (16-nov-2026)",
+  "DF - CMPC vende 60 mil hectáreas en el Maule (2026)",
+  "La Tercera - Imacec podría volver a caer en noviembre (31-dic-2026)"
  ],
  "opportunity": {
   "cats": {
    "valuacion_hist": {
-    "score": 66,
-    "just": "P/B ~0,23x y percentil 5 del año: barata sobre libros. EV/EBITDA ~8x es menos excepcional con esta deuda."
+    "score": 65,
+    "just": "P/B ~0,23x y percentil 7,7 del año: barata sobre libros. EV/EBITDA ~8x es menos excepcional con esta deuda."
    },
    "calidad": {
     "score": 45,
     "just": "Activos forestales y de celulosa sólidos y Softys diversifica, con balance tensionado y alta ciclicidad."
    },
    "asimetria": {
-    "score": 63,
-    "just": "~30% al target promedio y ~13% a Itaú, contra un mínimo de cierre en $884; bajo él pesa el riesgo de rating."
+    "score": 61,
+    "just": "~28% al target promedio y ~12% a Itaú, contra un mínimo de cierre en $884; bajo él pesa el riesgo de rating."
    },
    "catalizadores": {
     "score": 58,
@@ -136,7 +140,7 @@
    "gatillos": [
     "Deuda neta/EBITDA bajo 4,23x en el 4T26 (28-ene-2027) y meta ~3x al 1T2027 reafirmada",
     "Fibra corta en China sostenida en US$620/t o más",
-    "Cierres semanales sobre la SMA50 (~$928) con volumen",
+    "Cierres semanales sobre las SMA20/SMA50 (~$930) con volumen",
     "Avance del cierre de Maule y Corrugados, o outlook de vuelta a estable"
    ],
    "horizonte": "6-18 meses",
@@ -146,69 +150,69 @@
  },
  "perfil": "Empresas CMPC es un conglomerado forestal, de celulosa y packaging del grupo Matte, con operaciones integradas desde plantaciones forestales hasta productos de consumo masivo. Sus principales segmentos son Celulosa (venta de BHKP/BSKP a mercados globales, especialmente China), Softys (tissue y productos de higiene en Latinoamérica) y Biopackaging (papeles y envases, en transición tras la venta de su negocio de Corrugados a Smurfit Westrock). La compañía tiene fuerte dependencia del precio internacional de la celulosa de fibra corta (BHKP) cotizada en China, lo que genera alta ciclicidad en sus resultados. Mantiene un apalancamiento elevado que la ha llevado a estar en el límite inferior del grado de inversión crediticio, por lo que ejecuta un plan de desinversiones de activos no estratégicos (bosques, Corrugados) para reducir deuda. Opera bajo estrictas regulaciones ambientales y forestales en Chile, Brasil, Argentina y otros mercados donde tiene presencia industrial y forestal.",
  "technical": {
-  "price": 909,
-  "change_1d_pct": 3.77,
-  "change_1w_pct": 0.44,
-  "rsi": 44.4,
-  "macd": -10.172,
-  "macd_signal": -5.6064,
-  "sma20": 930.439,
-  "sma50": 927.8598,
-  "sma200": 1036.2066,
-  "ema12": 913.0186,
-  "ema26": 923.1907,
-  "pct_vs_sma20": -2.3,
-  "pct_vs_sma50": -2.03,
-  "pct_vs_sma200": -12.28,
-  "volume_today": 3042392,
-  "volume_avg20": 1761690.0,
-  "volume_ratio": 1.73,
-  "volatility_30d": 22.96,
-  "sharpe": -1.23,
-  "sortino": -1.06,
+  "price": 923,
+  "change_1d_pct": 1.54,
+  "change_1w_pct": 1.99,
+  "rsi": 49.8,
+  "macd": -8.6223,
+  "macd_signal": -6.2096,
+  "sma20": 929.2385,
+  "sma50": 927.1198,
+  "sma200": 1034.5466,
+  "ema12": 914.5542,
+  "ema26": 923.1765,
+  "pct_vs_sma20": -0.67,
+  "pct_vs_sma50": -0.44,
+  "pct_vs_sma200": -10.78,
+  "volume_today": 5403819,
+  "volume_avg20": 1886224.0,
+  "volume_ratio": 2.86,
+  "volatility_30d": 23.25,
+  "sharpe": -0.37,
+  "sortino": -0.32,
   "max_drawdown_1y": -40.85,
-  "price_percentile_1y": 5.4,
-  "vs_benchmark_30d_pct": -1.82,
-  "perf_1m_pct": -3.3,
-  "perf_ytd_pct": -35.71
+  "price_percentile_1y": 7.7,
+  "vs_benchmark_30d_pct": 0.04,
+  "perf_1m_pct": -2.02,
+  "perf_ytd_pct": -34.72
  },
  "risk": {
-  "volatility_30d": 22.96,
-  "sharpe": -1.23,
-  "sortino": -1.06,
+  "volatility_30d": 23.25,
+  "sharpe": -0.37,
+  "sortino": -0.32,
   "max_drawdown_1y": -40.85,
-  "n_days": 400,
+  "n_days": 401,
   "window": 30
  },
  "benchmark": {
   "ticker": "CBOE:ECH",
   "label": "ECH (proxy Chile/IPSA)",
-  "relative_performance_30d": -1.82,
-  "relative_performance_ytd": -19.52,
-  "price_percentile_1y": 5.4,
+  "relative_performance_30d": 0.04,
+  "relative_performance_ytd": -19.15,
+  "price_percentile_1y": 7.7,
   "partial": false
  },
  "sourcesMeta": {
   "price": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-29T23:56:39-03:00"
+   "fetched_at": "2026-12-30T23:58:16-03:00"
   },
   "rsi_macd": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-29T23:56:39-03:00"
+   "fetched_at": "2026-12-30T23:58:16-03:00"
   },
   "smas_volume": {
    "origin": "TradingView scanner",
-   "fetched_at": "2026-12-29T23:56:39-03:00"
+   "fetched_at": "2026-12-30T23:58:16-03:00"
   },
   "benchmark": {
    "origin": "TradingView scanner",
    "symbol": "CBOE:ECH",
-   "fetched_at": "2026-12-29T23:56:39-03:00"
+   "fetched_at": "2026-12-30T23:58:16-03:00"
   },
   "risk_metrics": {
    "origin": "data/history/CMPC.json",
-   "n_days": 400
+   "n_days": 401
   }
  },
  "metricChanges": [
@@ -239,8 +243,8 @@
   "senales_techo": []
  },
  "change": {
-  "day": 3.77,
-  "week": 0.44
+  "day": 1.54,
+  "week": 1.99
  },
  "reportDate": "30 de diciembre de 2026"
 }

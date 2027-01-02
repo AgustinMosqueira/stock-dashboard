@@ -1510,5 +1510,40 @@
 "metric": "rsi",
 "from": 42.26,
 "to": 58.1
+},
+{
+"ticker": "ALGO/USD",
+"date": "2027-01-01",
+"metric": "percentil_1y",
+"from": 68.9,
+"to": 45.9
+},
+{
+"ticker": "ALGO/USD",
+"date": "2027-01-01",
+"metric": "precio_pct",
+"from": 0.12,
+"to": 0.1
+},
+{
+"ticker": "HBAR/USD",
+"date": "2027-01-01",
+"metric": "precio_pct",
+"from": 0.05,
+"to": 0.04
+},
+{
+"ticker": "LINK/USD",
+"date": "2027-01-01",
+"metric": "precio_pct",
+"from": 7.84,
+"to": 7.18
+},
+{
+"ticker": "ONDO/USD",
+"date": "2027-01-01",
+"metric": "precio_pct",
+"from": 0.15,
+"to": 0.13
 }
 ]
